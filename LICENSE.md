@@ -1,11 +1,13 @@
-## License
+# License 
 
-The data, computer code, and documentation contained in the package were created by CBO employees in their official capacity. Therefore, they are not subject to copyright and are in the public domain in the United States. Users may copy, modify, distribute, and perform the package because it is in the public domain. CBO requests that those modifying the code clearly identify and accurately attribute authorship for all modifications.
+## Purpose
+The Congressional Budget Office (CBO) makes the materials included in this repository publicly available to promote transparency and understanding of its work. CBO produced these materials and verified the accuracy of the results only for its own analyses and publications. CBO makes no representations regarding other uses.
+
+## License
+As a work of the United States Government, these materials are in the public domain within the United States under [17 U.S.C. § 105](https://uscode.house.gov/view.xhtml?req=(title:17%20section:105%20edition:prelim)). The United States Government waives any other intellectual property rights in these materials worldwide. This means that these materials are available for all purposes without charge.
 
 ## Disclaimer
+Users run and modify these materials as-is and at their own risk. CBO and the United States government will not be liable for any claims or damages relating to these materials.
 
-CBO is providing the package "as is" and disclaims any and all warranties, express or implied, including without limitation any implied warranty of merchantability or fitness for a particular purpose. Users assume the entire risk related to their use of the package, including updates. In no event will CBO be liable to any party for any direct, indirect, incidental, consequential, special, or exemplary damages or lost profit related to the package, including installation or use of the package, any related data, or other materials accompanying the package.
-
-## Disclosures
-
-CBO has verified the accuracy of the results produced when using the package for its own analyses and publications but not for other purposes. Using the package with other data or for other purposes may not produce accurate results.
+## Citation
+CBO requests that those modifying these materials clearly identify and accurately attribute authorship of the modifications.

@@ -1,5 +1,9 @@
 # Change Log
 
+## Version 0.13.0 -- 2026-12-14
+* Updating outlay, revenue, deficit, and GDP actuals through 2025 to reflect historical information available as of December 2026.
+* Corrected input data in `baselines.csv`, regarding deficits in the April 2018 baseline.
+
 ## Version 0.12.0 -- 2026-02-12
 * Outlay, revenue, deficit, and debt baseline and baseline changes are through the February 2026 baseline. Outlay, revenue, deficit, and debt actuals are through 2025. Error statistics are through 2025.
 * Actual GDP data are through 2025 and reflect historical information available as of December 2025.

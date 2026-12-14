@@ -4,7 +4,7 @@ The code and data in this repository allow users to replicate the evaluations CB
 The most recent reports on those topics are:
 * [*An Evaluation of CBO’s Projections of Deficits and Debt From 1984 to 2023*](https://www.cbo.gov/publication/60664)
 * [*An Evaluation of CBO's Projections of Outlays from 1984 to 2021*](https://www.cbo.gov/publication/58613) 
-* [*An Evaluation of CBO's Past Revenue Projections*](https://www.cbo.gov/publication/56499) 
+* [*An Evaluation of CBO’s Projections of Revenues From 1982 to 2025*](https://www.cbo.gov/publication/62552) 
 * [*The Accuracy of CBO’s Budget Projections for Fiscal Year 2025*](https://www.cbo.gov/publication/61916)
 
 ## How to Install the Code and Data
@@ -131,5 +131,12 @@ For more details, see [*The Accuracy of CBO’s Budget Projections for Fiscal Ye
 CBO published three different discretionary baselines in July 2000. For purposes of evaluation reports, the agency's uses the July 2000 discretionary baseline that assumed “Discretionary Spending Equals CBO’s Estimates of the Statutory Caps Through 2002 and Grows at the Rate of Inflation Thereafter”
 [*Reported in Table 1-4*](https://www.cbo.gov/sites/default/files/106th-congress-1999-2000/reports/eb0700.pdf)
 
+## Acknowledgments
+CBO's evaluate budget projections code was developed by **Aaron Feinstein**.
+
+CBO staff used generative artificial intelligence tools to help write or review the code and documentation in this repository. Staff reviewed all materials here and CBO is responsible for the final work. Results and analytic appropriateness were verified only for the analyses identified in this repository.
+
+
 ## Contact
-Questions about the code and data in this repository may be directed to CBO's Office of Communications at communications@cbo.gov.
+Questions may be directed to CBO's Office of Communications at communications@cbo.gov. CBO will respond to inquiries as its workload permits.
+

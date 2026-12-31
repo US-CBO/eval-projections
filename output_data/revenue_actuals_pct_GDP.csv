@@ -43,6 +43,7 @@ revenue,Corporate Income Taxes,Corporate Income Taxes,2022,424.9,25572.0,1.7
 revenue,Corporate Income Taxes,Corporate Income Taxes,2023,419.6,27403.3,1.5
 revenue,Corporate Income Taxes,Corporate Income Taxes,2024,529.9,29014.7,1.8
 revenue,Corporate Income Taxes,Corporate Income Taxes,2025,452.1,30478.1,1.5
+revenue,Corporate Income Taxes,Corporate Income Taxes,2026,381.4,32247.0,1.2
 revenue,Customs Duties,Customs Duties,1982,8.9,3313.3,0.3
 revenue,Customs Duties,Customs Duties,1983,8.7,3536.0,0.2
 revenue,Customs Duties,Customs Duties,1984,11.4,3949.2,0.3
@@ -87,6 +88,7 @@ revenue,Customs Duties,Customs Duties,2022,99.9,25572.0,0.4
 revenue,Customs Duties,Customs Duties,2023,80.3,27403.3,0.3
 revenue,Customs Duties,Customs Duties,2024,77.0,29014.7,0.3
 revenue,Customs Duties,Customs Duties,2025,194.9,30478.1,0.6
+revenue,Customs Duties,Customs Duties,2026,173.2,32247.0,0.5
 revenue,Estate and Gift Taxes,Estate and Gift Taxes,1982,8.0,3313.3,0.2
 revenue,Estate and Gift Taxes,Estate and Gift Taxes,1983,6.1,3536.0,0.2
 revenue,Estate and Gift Taxes,Estate and Gift Taxes,1984,6.0,3949.2,0.2
@@ -131,6 +133,7 @@ revenue,Estate and Gift Taxes,Estate and Gift Taxes,2022,32.5,25572.0,0.1
 revenue,Estate and Gift Taxes,Estate and Gift Taxes,2023,33.7,27403.3,0.1
 revenue,Estate and Gift Taxes,Estate and Gift Taxes,2024,31.6,29014.7,0.1
 revenue,Estate and Gift Taxes,Estate and Gift Taxes,2025,29.5,30478.1,0.1
+revenue,Estate and Gift Taxes,Estate and Gift Taxes,2026,38.7,32247.0,0.1
 revenue,Excise Taxes,Excise Taxes,1982,36.3,3313.3,1.1
 revenue,Excise Taxes,Excise Taxes,1983,35.3,3536.0,1.0
 revenue,Excise Taxes,Excise Taxes,1984,37.4,3949.2,0.9
@@ -175,6 +178,7 @@ revenue,Excise Taxes,Excise Taxes,2022,87.7,25572.0,0.3
 revenue,Excise Taxes,Excise Taxes,2023,75.8,27403.3,0.3
 revenue,Excise Taxes,Excise Taxes,2024,101.4,29014.7,0.3
 revenue,Excise Taxes,Excise Taxes,2025,105.9,30478.1,0.3
+revenue,Excise Taxes,Excise Taxes,2026,106.0,32247.0,0.3
 revenue,Individual Income Taxes,Individual Income Taxes,1982,297.7,3313.3,9.0
 revenue,Individual Income Taxes,Individual Income Taxes,1983,288.9,3536.0,8.2
 revenue,Individual Income Taxes,Individual Income Taxes,1984,298.4,3949.2,7.6
@@ -219,6 +223,7 @@ revenue,Individual Income Taxes,Individual Income Taxes,2022,2632.1,25572.0,10.3
 revenue,Individual Income Taxes,Individual Income Taxes,2023,2176.5,27403.3,7.9
 revenue,Individual Income Taxes,Individual Income Taxes,2024,2426.1,29014.7,8.4
 revenue,Individual Income Taxes,Individual Income Taxes,2025,2656.0,30478.1,8.7
+revenue,Individual Income Taxes,Individual Income Taxes,2026,2845.5,32247.0,8.8
 revenue,Miscellaneous Receipts,Miscellaneous Receipts,1982,16.2,3313.3,0.5
 revenue,Miscellaneous Receipts,Miscellaneous Receipts,1983,15.6,3536.0,0.4
 revenue,Miscellaneous Receipts,Miscellaneous Receipts,1984,17.0,3949.2,0.4
@@ -263,6 +268,7 @@ revenue,Miscellaneous Receipts,Miscellaneous Receipts,2022,136.6,25572.0,0.5
 revenue,Miscellaneous Receipts,Miscellaneous Receipts,2023,40.6,27403.3,0.1
 revenue,Miscellaneous Receipts,Miscellaneous Receipts,2024,44.9,29014.7,0.2
 revenue,Miscellaneous Receipts,Miscellaneous Receipts,2025,49.7,30478.1,0.2
+revenue,Miscellaneous Receipts,Miscellaneous Receipts,2026,46.7,32247.0,0.1
 revenue,Payroll Taxes,Payroll Taxes,1982,201.5,3313.3,6.1
 revenue,Payroll Taxes,Payroll Taxes,1983,209.0,3536.0,5.9
 revenue,Payroll Taxes,Payroll Taxes,1984,239.4,3949.2,6.1
@@ -307,6 +313,7 @@ revenue,Payroll Taxes,Payroll Taxes,2022,1483.5,25572.0,5.8
 revenue,Payroll Taxes,Payroll Taxes,2023,1614.5,27403.3,5.9
 revenue,Payroll Taxes,Payroll Taxes,2024,1708.9,29014.7,5.9
 revenue,Payroll Taxes,Payroll Taxes,2025,1748.3,30478.1,5.7
+revenue,Payroll Taxes,Payroll Taxes,2026,1811.8,32247.0,5.6
 revenue,Total,Total,1982,617.8,3313.3,18.6
 revenue,Total,Total,1983,600.6,3536.0,17.0
 revenue,Total,Total,1984,666.4,3949.2,16.9
@@ -351,3 +358,4 @@ revenue,Total,Total,2022,4897.3,25572.0,19.2
 revenue,Total,Total,2023,4440.9,27403.3,16.2
 revenue,Total,Total,2024,4919.9,29014.7,17.0
 revenue,Total,Total,2025,5236.4,30478.1,17.2
+revenue,Total,Total,2026,5403.3,32247.0,16.8

@@ -1,5 +1,10 @@
 # Change Log
 
+## Version 0.14.0 -- 2026-12-31
+* Updated data to replicate the review of budget projections discussed in [*The Accuracy of CBO’s Budget Projections for Fiscal Year 2026*](https://www.cbo.gov/publication/62933)
+* Outlay, revenue, deficit, and debt baseline and baseline changes are through the end of 2026. Outlay, revenue, deficit, and debt actuals are through 2026. Error statistics are through 2026.
+* Actual GDP data are through 2026 and reflect historical information available as of December 2026.
+
 ## Version 0.13.0 -- 2026-12-14
 * Updating outlay, revenue, deficit, and GDP actuals through 2025 to reflect historical information available as of December 2026.
 * Corrected input data in `baselines.csv`, regarding deficits in the April 2018 baseline.

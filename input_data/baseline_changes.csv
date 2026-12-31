@@ -1202,6 +1202,7 @@ deficit,Total,Total,2026-02-01,Technical,2032,276.727
 deficit,Total,Total,2026-02-01,Technical,2033,261.167
 deficit,Total,Total,2026-02-01,Technical,2034,248.227
 deficit,Total,Total,2026-02-01,Technical,2035,262.751
+deficit,Total,Total,2026-12-01,Legislative,2026,-31.12
 outlay,Discretionary,Defense Discretionary,1998-08-01,Economic,1998,0.0
 outlay,Discretionary,Defense Discretionary,1998-08-01,Economic,1999,0.0
 outlay,Discretionary,Defense Discretionary,1998-08-01,Economic,2000,0.0
@@ -3535,6 +3536,7 @@ outlay,Discretionary,Defense Discretionary,2026-02-01,Technical,2032,1.939
 outlay,Discretionary,Defense Discretionary,2026-02-01,Technical,2033,1.032
 outlay,Discretionary,Defense Discretionary,2026-02-01,Technical,2034,1.08
 outlay,Discretionary,Defense Discretionary,2026-02-01,Technical,2035,1.124
+outlay,Discretionary,Defense Discretionary,2026-12-01,Legislative,2026,16.822
 outlay,Discretionary,Nondefense Discretionary,1998-08-01,Economic,1998,0.0
 outlay,Discretionary,Nondefense Discretionary,1998-08-01,Economic,1999,0.0
 outlay,Discretionary,Nondefense Discretionary,1998-08-01,Economic,2000,0.0
@@ -5880,6 +5882,7 @@ outlay,Discretionary,Nondefense Discretionary,2026-02-01,Technical,2032,0.835
 outlay,Discretionary,Nondefense Discretionary,2026-02-01,Technical,2033,0.284
 outlay,Discretionary,Nondefense Discretionary,2026-02-01,Technical,2034,-0.432
 outlay,Discretionary,Nondefense Discretionary,2026-02-01,Technical,2035,0.327
+outlay,Discretionary,Nondefense Discretionary,2026-12-01,Legislative,2026,-0.757
 outlay,Discretionary,Total Discretionary,1992-08-01,Economic,1992,0.0
 outlay,Discretionary,Total Discretionary,1992-08-01,Economic,1993,0.0
 outlay,Discretionary,Total Discretionary,1992-08-01,Economic,1994,-0.515
@@ -8608,6 +8611,7 @@ outlay,Discretionary,Total Discretionary,2026-02-01,Technical,2032,2.774
 outlay,Discretionary,Total Discretionary,2026-02-01,Technical,2033,1.316
 outlay,Discretionary,Total Discretionary,2026-02-01,Technical,2034,0.648
 outlay,Discretionary,Total Discretionary,2026-02-01,Technical,2035,1.451
+outlay,Discretionary,Total Discretionary,2026-12-01,Legislative,2026,16.065
 outlay,Mandatory,Fannie Freddie,2008-09-01,Technical,2009,20.0
 outlay,Mandatory,Fannie Freddie,2008-09-01,Technical,2010,5.0
 outlay,Mandatory,Fannie Freddie,2009-01-01,Technical,2009,217.7
@@ -9013,6 +9017,7 @@ outlay,Mandatory,Fannie Freddie,2026-02-01,Technical,2032,-0.129
 outlay,Mandatory,Fannie Freddie,2026-02-01,Technical,2033,0.17
 outlay,Mandatory,Fannie Freddie,2026-02-01,Technical,2034,-0.539
 outlay,Mandatory,Fannie Freddie,2026-02-01,Technical,2035,-0.689
+outlay,Mandatory,Fannie Freddie,2026-12-01,Legislative,2026,0.0
 outlay,Mandatory,Medicaid,1992-08-01,Economic,1992,0.0
 outlay,Mandatory,Medicaid,1992-08-01,Economic,1993,0.0
 outlay,Mandatory,Medicaid,1992-08-01,Economic,1994,0.0
@@ -11754,6 +11759,7 @@ outlay,Mandatory,Medicaid,2026-02-01,Technical,2032,79.49
 outlay,Mandatory,Medicaid,2026-02-01,Technical,2033,90.91
 outlay,Mandatory,Medicaid,2026-02-01,Technical,2034,104.396
 outlay,Mandatory,Medicaid,2026-02-01,Technical,2035,118.682
+outlay,Mandatory,Medicaid,2026-12-01,Legislative,2026,1.175
 outlay,Mandatory,Medicare,1992-08-01,Economic,1992,0.0
 outlay,Mandatory,Medicare,1992-08-01,Economic,1993,-0.725
 outlay,Mandatory,Medicare,1992-08-01,Economic,1994,-1.375
@@ -14451,6 +14457,7 @@ outlay,Mandatory,Medicare,2026-02-01,Technical,2032,101.413
 outlay,Mandatory,Medicare,2026-02-01,Technical,2033,121.818
 outlay,Mandatory,Medicare,2026-02-01,Technical,2034,120.706
 outlay,Mandatory,Medicare,2026-02-01,Technical,2035,117.414
+outlay,Mandatory,Medicare,2026-12-01,Legislative,2026,2.099
 outlay,Mandatory,Other Mandatory,1992-08-01,Economic,1992,1.709
 outlay,Mandatory,Other Mandatory,1992-08-01,Economic,1993,1.802
 outlay,Mandatory,Other Mandatory,1992-08-01,Economic,1994,-0.707
@@ -17224,6 +17231,7 @@ outlay,Mandatory,Other Mandatory,2026-02-01,Technical,2032,43.463
 outlay,Mandatory,Other Mandatory,2026-02-01,Technical,2033,44.759
 outlay,Mandatory,Other Mandatory,2026-02-01,Technical,2034,69.814
 outlay,Mandatory,Other Mandatory,2026-02-01,Technical,2035,63.823
+outlay,Mandatory,Other Mandatory,2026-12-01,Legislative,2026,8.735
 outlay,Mandatory,Social Security,1992-08-01,Economic,1992,0.0
 outlay,Mandatory,Social Security,1992-08-01,Economic,1993,-0.198
 outlay,Mandatory,Social Security,1992-08-01,Economic,1994,-0.691
@@ -19951,6 +19959,7 @@ outlay,Mandatory,Social Security,2026-02-01,Technical,2032,-12.744
 outlay,Mandatory,Social Security,2026-02-01,Technical,2033,-14.094
 outlay,Mandatory,Social Security,2026-02-01,Technical,2034,-15.389
 outlay,Mandatory,Social Security,2026-02-01,Technical,2035,-16.463
+outlay,Mandatory,Social Security,2026-12-01,Legislative,2026,0.0
 outlay,Mandatory,Total Mandatory,1992-08-01,Economic,1992,1.709
 outlay,Mandatory,Total Mandatory,1992-08-01,Economic,1993,0.879
 outlay,Mandatory,Total Mandatory,1992-08-01,Economic,1994,-2.773
@@ -22724,6 +22733,7 @@ outlay,Mandatory,Total Mandatory,2026-02-01,Technical,2032,211.622
 outlay,Mandatory,Total Mandatory,2026-02-01,Technical,2033,243.393
 outlay,Mandatory,Total Mandatory,2026-02-01,Technical,2034,279.527
 outlay,Mandatory,Total Mandatory,2026-02-01,Technical,2035,283.456
+outlay,Mandatory,Total Mandatory,2026-12-01,Legislative,2026,12.009
 outlay,Net Interest,Net Interest,1992-08-01,Economic,1992,-1.599
 outlay,Net Interest,Net Interest,1992-08-01,Economic,1993,-11.388
 outlay,Net Interest,Net Interest,1992-08-01,Economic,1994,-10.443
@@ -25443,6 +25453,7 @@ outlay,Net Interest,Net Interest,2026-02-01,Technical,2032,-67.145
 outlay,Net Interest,Net Interest,2026-02-01,Technical,2033,-79.081
 outlay,Net Interest,Net Interest,2026-02-01,Technical,2034,-86.315
 outlay,Net Interest,Net Interest,2026-02-01,Technical,2035,-95.728
+outlay,Net Interest,Net Interest,2026-12-01,Legislative,2026,0.329
 outlay,Total,Total,1984-08-01,Economic,1984,0.597
 outlay,Total,Total,1984-08-01,Economic,1985,6.634
 outlay,Total,Total,1984-08-01,Economic,1986,8.284
@@ -27623,6 +27634,7 @@ outlay,Total,Total,2026-02-01,Technical,2032,147.251
 outlay,Total,Total,2026-02-01,Technical,2033,165.628
 outlay,Total,Total,2026-02-01,Technical,2034,193.86
 outlay,Total,Total,2026-02-01,Technical,2035,189.179
+outlay,Total,Total,2026-12-01,Legislative,2026,28.403
 revenue,Corporate Income Taxes,Corporate Income Taxes,1983-02-01,Legislative,1982,0.0
 revenue,Corporate Income Taxes,Corporate Income Taxes,1983-02-01,Legislative,1983,7.0
 revenue,Corporate Income Taxes,Corporate Income Taxes,1983-02-01,Legislative,1984,16.0
@@ -28701,6 +28713,7 @@ revenue,Corporate Income Taxes,Corporate Income Taxes,2026-02-01,Technical,2032,
 revenue,Corporate Income Taxes,Corporate Income Taxes,2026-02-01,Technical,2033,2.181
 revenue,Corporate Income Taxes,Corporate Income Taxes,2026-02-01,Technical,2034,9.078
 revenue,Corporate Income Taxes,Corporate Income Taxes,2026-02-01,Technical,2035,9.787
+revenue,Corporate Income Taxes,Corporate Income Taxes,2026-12-01,Legislative,2026,-1.214
 revenue,Customs Duties,Customs Duties,1983-02-01,Legislative,1982,0.0
 revenue,Customs Duties,Customs Duties,1983-02-01,Legislative,1983,0.0
 revenue,Customs Duties,Customs Duties,1983-02-01,Legislative,1984,0.0
@@ -29761,6 +29774,7 @@ revenue,Customs Duties,Customs Duties,2026-02-01,Technical,2032,334.095
 revenue,Customs Duties,Customs Duties,2026-02-01,Technical,2033,330.486
 revenue,Customs Duties,Customs Duties,2026-02-01,Technical,2034,330.948
 revenue,Customs Duties,Customs Duties,2026-02-01,Technical,2035,340.472
+revenue,Customs Duties,Customs Duties,2026-12-01,Legislative,2026,-0.27
 revenue,Estate and Gift Taxes,Estate and Gift Taxes,1983-02-01,Legislative,1982,0.0
 revenue,Estate and Gift Taxes,Estate and Gift Taxes,1983-02-01,Legislative,1983,0.0
 revenue,Estate and Gift Taxes,Estate and Gift Taxes,1983-02-01,Legislative,1984,0.0
@@ -30820,6 +30834,7 @@ revenue,Estate and Gift Taxes,Estate and Gift Taxes,2026-02-01,Technical,2032,-3
 revenue,Estate and Gift Taxes,Estate and Gift Taxes,2026-02-01,Technical,2033,-3.552
 revenue,Estate and Gift Taxes,Estate and Gift Taxes,2026-02-01,Technical,2034,-3.443
 revenue,Estate and Gift Taxes,Estate and Gift Taxes,2026-02-01,Technical,2035,-3.474
+revenue,Estate and Gift Taxes,Estate and Gift Taxes,2026-12-01,Legislative,2026,0.0
 revenue,Excise Taxes,Excise Taxes,1983-02-01,Legislative,1982,0.0
 revenue,Excise Taxes,Excise Taxes,1983-02-01,Legislative,1983,6.0
 revenue,Excise Taxes,Excise Taxes,1983-02-01,Legislative,1984,9.0
@@ -31879,6 +31894,7 @@ revenue,Excise Taxes,Excise Taxes,2026-02-01,Technical,2032,13.039
 revenue,Excise Taxes,Excise Taxes,2026-02-01,Technical,2033,13.778
 revenue,Excise Taxes,Excise Taxes,2026-02-01,Technical,2034,14.641
 revenue,Excise Taxes,Excise Taxes,2026-02-01,Technical,2035,15.649
+revenue,Excise Taxes,Excise Taxes,2026-12-01,Legislative,2026,0.0
 revenue,Individual Income Taxes,Individual Income Taxes,1983-02-01,Legislative,1982,0.0
 revenue,Individual Income Taxes,Individual Income Taxes,1983-02-01,Legislative,1983,5.0
 revenue,Individual Income Taxes,Individual Income Taxes,1983-02-01,Legislative,1984,13.0
@@ -32965,6 +32981,7 @@ revenue,Individual Income Taxes,Individual Income Taxes,2026-02-01,Technical,203
 revenue,Individual Income Taxes,Individual Income Taxes,2026-02-01,Technical,2033,106.067
 revenue,Individual Income Taxes,Individual Income Taxes,2026-02-01,Technical,2034,112.617
 revenue,Individual Income Taxes,Individual Income Taxes,2026-02-01,Technical,2035,110.894
+revenue,Individual Income Taxes,Individual Income Taxes,2026-12-01,Legislative,2026,-1.233
 revenue,Miscellaneous Receipts,Miscellaneous Receipts,1983-02-01,Legislative,1982,0.0
 revenue,Miscellaneous Receipts,Miscellaneous Receipts,1983-02-01,Legislative,1983,0.0
 revenue,Miscellaneous Receipts,Miscellaneous Receipts,1983-02-01,Legislative,1984,0.0
@@ -34044,6 +34061,7 @@ revenue,Miscellaneous Receipts,Miscellaneous Receipts,2026-02-01,Technical,2032,
 revenue,Miscellaneous Receipts,Miscellaneous Receipts,2026-02-01,Technical,2033,-10.496
 revenue,Miscellaneous Receipts,Miscellaneous Receipts,2026-02-01,Technical,2034,-10.779
 revenue,Miscellaneous Receipts,Miscellaneous Receipts,2026-02-01,Technical,2035,-11.642
+revenue,Miscellaneous Receipts,Miscellaneous Receipts,2026-12-01,Legislative,2026,-0.003
 revenue,Payroll Taxes,Payroll Taxes,1983-02-01,Legislative,1982,0.0
 revenue,Payroll Taxes,Payroll Taxes,1983-02-01,Legislative,1983,2.0
 revenue,Payroll Taxes,Payroll Taxes,1983-02-01,Legislative,1984,3.0
@@ -35103,6 +35121,7 @@ revenue,Payroll Taxes,Payroll Taxes,2026-02-01,Technical,2032,-12.25
 revenue,Payroll Taxes,Payroll Taxes,2026-02-01,Technical,2033,-11.669
 revenue,Payroll Taxes,Payroll Taxes,2026-02-01,Technical,2034,-10.975
 revenue,Payroll Taxes,Payroll Taxes,2026-02-01,Technical,2035,-9.756
+revenue,Payroll Taxes,Payroll Taxes,2026-12-01,Legislative,2026,0.003
 revenue,Total,Total,1983-02-01,Legislative,1982,0.0
 revenue,Total,Total,1983-02-01,Legislative,1983,20.0
 revenue,Total,Total,1983-02-01,Legislative,1984,42.0
@@ -36186,3 +36205,4 @@ revenue,Total,Total,2026-02-01,Technical,2032,423.978
 revenue,Total,Total,2026-02-01,Technical,2033,426.795
 revenue,Total,Total,2026-02-01,Technical,2034,442.087
 revenue,Total,Total,2026-02-01,Technical,2035,451.93
+revenue,Total,Total,2026-12-01,Legislative,2026,-2.717

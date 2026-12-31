@@ -73,6 +73,7 @@ revenue,Total,Total,2023-05-01,True,False,2023,1,4814.710,4440.948,27403.325,0.0
 revenue,Total,Total,2024-02-01,False,True,2024,1,4935.006,4919.884,29014.700,-1.273,4933.733,13.849,0.281,-0.004,0.048
 revenue,Total,Total,2024-06-01,True,False,2024,1,4889.761,4919.884,29014.700,0.000,4889.761,-30.123,-0.612,0.000,-0.104
 revenue,Total,Total,2025-01-01,True,True,2025,1,5162.893,5236.421,30478.075,-131.384,5031.509,-204.912,-3.913,-0.431,-0.672
+revenue,Total,Total,2026-02-01,True,True,2026,1,5595.916,5403.328,32247.000,-2.717,5593.199,189.871,3.514,-0.008,0.589
 revenue,Total,Total,1982-02-01,False,True,1983,2,652.000,600.562,3536.000,20.000,672.000,71.438,11.895,0.566,2.020
 revenue,Total,Total,1983-02-01,False,True,1984,2,653.000,666.438,3949.175,4.900,657.900,-8.538,-1.281,0.124,-0.216
 revenue,Total,Total,1984-02-01,True,True,1985,2,732.900,734.037,4265.125,10.147,743.047,9.010,1.227,0.238,0.211
@@ -146,6 +147,7 @@ revenue,Total,Total,2023-02-01,False,True,2024,2,4838.431,4919.884,29014.700,-1.
 revenue,Total,Total,2023-05-01,True,False,2024,2,4847.506,4919.884,29014.700,-1.396,4846.110,-73.774,-1.500,-0.005,-0.254
 revenue,Total,Total,2024-02-01,False,True,2025,2,4996.131,5236.421,30478.075,-134.991,4861.140,-375.281,-7.167,-0.443,-1.231
 revenue,Total,Total,2024-06-01,True,False,2025,2,5037.628,5236.421,30478.075,-137.315,4900.313,-336.108,-6.419,-0.451,-1.103
+revenue,Total,Total,2025-01-01,True,True,2026,2,5580.340,5403.328,32247.000,-464.709,5115.631,-287.697,-5.324,-1.441,-0.892
 revenue,Total,Total,1982-02-01,False,True,1984,3,701.000,666.438,3949.175,46.900,747.900,81.462,12.223,1.188,2.063
 revenue,Total,Total,1983-02-01,False,True,1985,3,715.000,734.037,4265.125,17.147,732.147,-1.890,-0.257,0.402,-0.044
 revenue,Total,Total,1984-02-01,True,True,1986,3,794.800,769.155,4526.250,17.859,812.659,43.504,5.656,0.395,0.961
@@ -217,6 +219,8 @@ revenue,Total,Total,2021-07-01,True,False,2023,3,4597.494,4440.948,27403.325,27.
 revenue,Total,Total,2022-05-01,True,True,2024,3,4923.885,4919.884,29014.700,16.836,4940.721,20.837,0.424,0.058,0.072
 revenue,Total,Total,2023-02-01,False,True,2025,3,4966.390,5236.421,30478.075,-135.198,4831.192,-405.229,-7.739,-0.444,-1.330
 revenue,Total,Total,2023-05-01,True,False,2025,3,4974.461,5236.421,30478.075,-135.198,4839.263,-397.158,-7.585,-0.444,-1.303
+revenue,Total,Total,2024-02-01,False,True,2026,3,5350.574,5403.328,32247.000,-474.150,4876.424,-526.904,-9.751,-1.470,-1.634
+revenue,Total,Total,2024-06-01,True,False,2026,3,5393.600,5403.328,32247.000,-470.428,4923.172,-480.156,-8.886,-1.459,-1.489
 revenue,Total,Total,1982-02-01,False,True,1985,4,763.000,734.037,4265.125,63.147,826.147,92.110,12.548,1.481,2.160
 revenue,Total,Total,1983-02-01,False,True,1986,4,768.000,769.155,4526.250,25.859,793.859,24.704,3.212,0.571,0.546
 revenue,Total,Total,1984-02-01,True,True,1987,4,863.400,854.287,4767.650,41.907,905.307,51.020,5.972,0.879,1.070
@@ -286,6 +290,8 @@ revenue,Total,Total,2020-03-01,True,False,2023,4,4204.865,4440.948,27403.325,197
 revenue,Total,Total,2021-02-01,False,True,2024,4,4352.275,4919.884,29014.700,23.985,4376.260,-543.624,-11.050,0.083,-1.874
 revenue,Total,Total,2021-07-01,True,False,2024,4,4670.585,4919.884,29014.700,19.860,4690.445,-229.439,-4.664,0.068,-0.791
 revenue,Total,Total,2022-05-01,True,True,2025,4,4981.519,5236.421,30478.075,-133.575,4847.944,-388.477,-7.419,-0.438,-1.275
+revenue,Total,Total,2023-02-01,False,True,2026,4,5309.864,5403.328,32247.000,-474.413,4835.451,-567.877,-10.510,-1.471,-1.761
+revenue,Total,Total,2023-05-01,True,False,2026,4,5316.869,5403.328,32247.000,-474.413,4842.456,-560.872,-10.380,-1.471,-1.739
 revenue,Total,Total,1982-02-01,False,True,1986,5,818.000,769.155,4526.250,76.859,894.859,125.704,16.343,1.698,2.777
 revenue,Total,Total,1983-02-01,False,True,1987,5,822.000,854.287,4767.650,51.907,873.907,19.620,2.297,1.089,0.412
 revenue,Total,Total,1984-02-01,True,True,1988,5,945.000,909.238,5138.550,43.850,988.850,79.612,8.756,0.853,1.549
@@ -354,6 +360,7 @@ revenue,Total,Total,2020-01-01,False,True,2024,5,4381.812,4919.884,29014.700,20.
 revenue,Total,Total,2020-03-01,True,False,2024,5,4381.395,4919.884,29014.700,20.014,4401.409,-518.475,-10.538,0.069,-1.787
 revenue,Total,Total,2021-02-01,False,True,2025,5,4506.656,5236.421,30478.075,-124.413,4382.243,-854.178,-16.312,-0.408,-2.803
 revenue,Total,Total,2021-07-01,True,False,2025,5,4733.571,5236.421,30478.075,-129.245,4604.326,-632.095,-12.071,-0.424,-2.074
+revenue,Total,Total,2022-05-01,True,True,2026,5,5279.723,5403.328,32247.000,-481.540,4798.183,-605.145,-11.199,-1.493,-1.877
 revenue,Total,Total,1982-02-01,False,True,1987,6,882.000,854.287,4767.650,109.907,991.907,137.620,16.109,2.305,2.887
 revenue,Total,Total,1983-02-01,False,True,1988,6,878.000,909.238,5138.550,65.850,943.850,34.612,3.807,1.281,0.674
 revenue,Total,Total,1984-02-01,True,True,1989,6,1015.600,991.104,5554.675,43.141,1058.741,67.637,6.824,0.777,1.218
@@ -420,6 +427,8 @@ revenue,Total,Total,2019-01-01,False,True,2024,6,4448.137,4919.884,29014.700,-15
 revenue,Total,Total,2019-05-01,True,False,2024,6,4439.066,4919.884,29014.700,-16.043,4423.023,-496.861,-10.099,-0.055,-1.712
 revenue,Total,Total,2020-01-01,False,True,2025,6,4562.486,5236.421,30478.075,-124.146,4438.340,-798.081,-15.241,-0.407,-2.619
 revenue,Total,Total,2020-03-01,True,False,2025,6,4562.207,5236.421,30478.075,-124.596,4437.611,-798.810,-15.255,-0.409,-2.621
+revenue,Total,Total,2021-02-01,False,True,2026,6,4817.287,5403.328,32247.000,-452.702,4364.585,-1038.743,-19.224,-1.404,-3.221
+revenue,Total,Total,2021-07-01,True,False,2026,6,4984.255,5403.328,32247.000,-476.722,4507.533,-895.795,-16.579,-1.478,-2.778
 revenue,Total,Total,1992-01-01,False,True,1998,7,1579.900,1721.728,8930.800,49.052,1628.952,-92.776,-5.389,0.549,-1.039
 revenue,Total,Total,1993-01-01,False,True,1999,7,1539.582,1827.452,9479.625,-6.794,1532.788,-294.664,-16.124,-0.072,-3.108
 revenue,Total,Total,1993-03-01,True,False,1999,7,1538.302,1827.452,9479.625,-6.794,1531.508,-295.944,-16.194,-0.072,-3.122
@@ -470,6 +479,8 @@ revenue,Total,Total,2018-04-01,False,True,2024,7,4444.106,4919.884,29014.700,-16
 revenue,Total,Total,2018-05-01,True,False,2024,7,4448.089,4919.884,29014.700,-16.020,4432.069,-487.815,-9.915,-0.055,-1.681
 revenue,Total,Total,2019-01-01,False,True,2025,7,4646.952,5236.421,30478.075,-166.807,4480.145,-756.276,-14.443,-0.547,-2.481
 revenue,Total,Total,2019-05-01,True,False,2025,7,4636.942,5236.421,30478.075,-166.831,4470.111,-766.310,-14.634,-0.547,-2.514
+revenue,Total,Total,2020-01-01,False,True,2026,7,4850.917,5403.328,32247.000,-448.472,4402.445,-1000.883,-18.523,-1.391,-3.104
+revenue,Total,Total,2020-03-01,True,False,2026,7,4850.595,5403.328,32247.000,-448.932,4401.663,-1001.665,-18.538,-1.392,-3.106
 revenue,Total,Total,1992-01-01,False,True,1999,8,1667.300,1827.452,9479.625,-6.794,1660.506,-166.946,-9.135,-0.072,-1.761
 revenue,Total,Total,1993-01-01,False,True,2000,8,1599.886,2025.191,10117.075,-14.503,1585.383,-439.808,-21.717,-0.143,-4.347
 revenue,Total,Total,1993-03-01,True,False,2000,8,1598.488,2025.191,10117.075,-14.503,1583.985,-441.206,-21.786,-0.143,-4.361
@@ -518,6 +529,8 @@ revenue,Total,Total,2017-01-01,False,True,2024,8,4526.760,4919.884,29014.700,-16
 revenue,Total,Total,2017-06-01,True,False,2024,8,4545.277,4919.884,29014.700,-164.164,4381.113,-538.771,-10.951,-0.566,-1.857
 revenue,Total,Total,2018-04-01,False,True,2025,8,4662.760,5236.421,30478.075,-166.834,4495.926,-740.495,-14.141,-0.547,-2.430
 revenue,Total,Total,2018-05-01,True,False,2025,8,4667.172,5236.421,30478.075,-166.834,4500.338,-736.083,-14.057,-0.547,-2.415
+revenue,Total,Total,2019-01-01,False,True,2026,8,4955.504,5403.328,32247.000,-494.135,4461.369,-941.959,-17.433,-1.532,-2.921
+revenue,Total,Total,2019-05-01,True,False,2026,8,4945.854,5403.328,32247.000,-494.184,4451.670,-951.658,-17.612,-1.532,-2.951
 revenue,Total,Total,1992-01-01,False,True,2000,9,1757.500,2025.191,10117.075,-14.503,1742.997,-282.194,-13.934,-0.143,-2.789
 revenue,Total,Total,1993-01-01,False,True,2001,9,1664.469,1991.082,10525.725,-99.616,1564.853,-426.229,-21.407,-0.946,-4.049
 revenue,Total,Total,1993-03-01,True,False,2001,9,1662.942,1991.082,10525.725,-99.616,1563.326,-427.756,-21.484,-0.946,-4.064
@@ -564,6 +577,8 @@ revenue,Total,Total,2016-01-01,False,True,2024,9,4610.072,4919.884,29014.700,-16
 revenue,Total,Total,2016-03-01,True,False,2024,9,4614.710,4919.884,29014.700,-163.978,4450.732,-469.152,-9.536,-0.565,-1.617
 revenue,Total,Total,2017-01-01,False,True,2025,9,4724.410,5236.421,30478.075,-312.445,4411.965,-824.456,-15.745,-1.025,-2.705
 revenue,Total,Total,2017-06-01,True,False,2025,9,4742.331,5236.421,30478.075,-312.445,4429.886,-806.535,-15.402,-1.025,-2.646
+revenue,Total,Total,2018-04-01,False,True,2026,9,5001.622,5403.328,32247.000,-494.163,4507.459,-895.869,-16.580,-1.532,-2.778
+revenue,Total,Total,2018-05-01,True,False,2026,9,5002.937,5403.328,32247.000,-494.163,4508.774,-894.554,-16.556,-1.532,-2.774
 revenue,Total,Total,1992-01-01,False,True,2001,10,1853.600,1991.082,10525.725,-99.616,1753.984,-237.098,-11.908,-0.946,-2.253
 revenue,Total,Total,1993-01-01,False,True,2002,10,1732.813,1853.136,10828.875,-101.416,1631.397,-221.739,-11.966,-0.937,-2.048
 revenue,Total,Total,1993-03-01,True,False,2002,10,1731.145,1853.136,10828.875,-101.416,1629.729,-223.407,-12.056,-0.937,-2.063
@@ -608,6 +623,8 @@ revenue,Total,Total,2015-01-01,False,True,2024,10,4803.620,4919.884,29014.700,-1
 revenue,Total,Total,2015-03-01,True,False,2024,10,4805.917,4919.884,29014.700,-192.401,4613.516,-306.368,-6.227,-0.663,-1.056
 revenue,Total,Total,2016-01-01,False,True,2025,10,4817.631,5236.421,30478.075,-312.221,4505.410,-731.011,-13.960,-1.024,-2.398
 revenue,Total,Total,2016-03-01,True,False,2025,10,4825.223,5236.421,30478.075,-312.222,4513.001,-723.420,-13.815,-1.024,-2.374
+revenue,Total,Total,2017-01-01,False,True,2026,10,4931.436,5403.328,32247.000,-553.722,4377.714,-1025.614,-18.981,-1.717,-3.180
+revenue,Total,Total,2017-06-01,True,False,2026,10,4948.032,5403.328,32247.000,-553.722,4394.310,-1009.018,-18.674,-1.717,-3.129
 revenue,Total,Total,1992-01-01,False,True,2002,11,1955.000,1853.136,10828.875,-101.416,1853.584,0.448,0.024,-0.937,0.004
 revenue,Total,Total,1993-01-01,False,True,2003,11,1804.319,1782.314,11278.750,-208.667,1595.652,-186.662,-10.473,-1.850,-1.655
 revenue,Total,Total,1993-03-01,True,False,2003,11,1802.497,1782.314,11278.750,-208.667,1593.830,-188.484,-10.575,-1.850,-1.671
@@ -650,6 +667,8 @@ revenue,Total,Total,2014-02-01,False,True,2024,11,4926.144,4919.884,29014.700,-1
 revenue,Total,Total,2014-04-01,True,False,2024,11,4917.716,4919.884,29014.700,-197.444,4720.272,-199.612,-4.057,-0.680,-0.688
 revenue,Total,Total,2015-01-01,False,True,2025,11,5029.396,5236.421,30478.075,-347.520,4681.876,-554.545,-10.590,-1.140,-1.819
 revenue,Total,Total,2015-03-01,True,False,2025,11,5030.129,5236.421,30478.075,-347.591,4682.538,-553.883,-10.578,-1.140,-1.817
+revenue,Total,Total,2016-01-01,False,True,2026,11,5034.638,5403.328,32247.000,-553.431,4481.207,-922.121,-17.066,-1.716,-2.860
+revenue,Total,Total,2016-03-01,True,False,2026,11,5041.580,5403.328,32247.000,-553.431,4488.149,-915.179,-16.937,-1.716,-2.838
 revenue,Individual Income Taxes,Individual Income Taxes,1982-02-01,False,True,1982,1,300.000,297.744,3313.350,0.000,300.000,2.256,0.758,0.000,0.068
 revenue,Individual Income Taxes,Individual Income Taxes,1983-02-01,False,True,1983,1,286.000,288.938,3536.000,0.000,286.000,-2.938,-1.017,0.000,-0.083
 revenue,Individual Income Taxes,Individual Income Taxes,1984-02-01,True,True,1984,1,293.600,298.415,3949.175,0.700,294.300,-4.115,-1.379,0.018,-0.104
@@ -721,6 +740,7 @@ revenue,Individual Income Taxes,Individual Income Taxes,2023-05-01,True,False,20
 revenue,Individual Income Taxes,Individual Income Taxes,2024-02-01,False,True,2024,1,2469.000,2426.067,29014.700,-0.637,2468.363,42.296,1.743,-0.002,0.146
 revenue,Individual Income Taxes,Individual Income Taxes,2024-06-01,True,False,2024,1,2446.664,2426.067,29014.700,0.000,2446.664,20.597,0.849,0.000,0.071
 revenue,Individual Income Taxes,Individual Income Taxes,2025-01-01,True,True,2025,1,2621.342,2656.044,30478.075,-52.200,2569.142,-86.902,-3.272,-0.171,-0.285
+revenue,Individual Income Taxes,Individual Income Taxes,2026-02-01,True,True,2026,1,2751.291,2845.527,32247.000,-1.233,2750.058,-95.469,-3.355,-0.004,-0.296
 revenue,Individual Income Taxes,Individual Income Taxes,1982-02-01,False,True,1983,2,303.000,288.938,3536.000,5.000,308.000,19.062,6.597,0.141,0.539
 revenue,Individual Income Taxes,Individual Income Taxes,1983-02-01,False,True,1984,2,295.000,298.415,3949.175,-0.800,294.200,-4.215,-1.412,-0.020,-0.107
 revenue,Individual Income Taxes,Individual Income Taxes,1984-02-01,True,True,1985,2,328.700,334.531,4265.125,6.348,335.048,0.517,0.155,0.149,0.012
@@ -791,6 +811,7 @@ revenue,Individual Income Taxes,Individual Income Taxes,2023-02-01,False,True,20
 revenue,Individual Income Taxes,Individual Income Taxes,2023-05-01,True,False,2024,2,2474.638,2426.067,29014.700,-0.699,2473.939,47.872,1.973,-0.002,0.165
 revenue,Individual Income Taxes,Individual Income Taxes,2024-02-01,False,True,2025,2,2520.360,2656.044,30478.075,-58.621,2461.739,-194.305,-7.316,-0.192,-0.638
 revenue,Individual Income Taxes,Individual Income Taxes,2024-06-01,True,False,2025,2,2549.865,2656.044,30478.075,-57.283,2492.582,-163.462,-6.154,-0.188,-0.536
+revenue,Individual Income Taxes,Individual Income Taxes,2025-01-01,True,True,2026,2,2968.420,2845.527,32247.000,-362.294,2606.126,-239.401,-8.413,-1.123,-0.742
 revenue,Individual Income Taxes,Individual Income Taxes,1982-02-01,False,True,1984,3,316.000,298.415,3949.175,12.200,328.200,29.785,9.981,0.309,0.754
 revenue,Individual Income Taxes,Individual Income Taxes,1983-02-01,False,True,1985,3,321.000,334.531,4265.125,7.748,328.748,-5.783,-1.729,0.182,-0.136
 revenue,Individual Income Taxes,Individual Income Taxes,1984-02-01,True,True,1986,3,361.600,348.959,4526.250,8.194,369.794,20.835,5.971,0.181,0.460
@@ -859,6 +880,8 @@ revenue,Individual Income Taxes,Individual Income Taxes,2021-07-01,True,False,20
 revenue,Individual Income Taxes,Individual Income Taxes,2022-05-01,True,True,2024,3,2541.695,2426.067,29014.700,-11.931,2529.764,103.697,4.274,-0.041,0.357
 revenue,Individual Income Taxes,Individual Income Taxes,2023-02-01,False,True,2025,3,2510.951,2656.044,30478.075,-58.725,2452.226,-203.818,-7.674,-0.193,-0.669
 revenue,Individual Income Taxes,Individual Income Taxes,2023-05-01,True,False,2025,3,2516.848,2656.044,30478.075,-58.725,2458.123,-197.921,-7.452,-0.193,-0.649
+revenue,Individual Income Taxes,Individual Income Taxes,2024-02-01,False,True,2026,3,2788.673,2845.527,32247.000,-367.255,2421.418,-424.109,-14.904,-1.139,-1.315
+revenue,Individual Income Taxes,Individual Income Taxes,2024-06-01,True,False,2026,3,2841.002,2845.527,32247.000,-365.393,2475.609,-369.918,-13.000,-1.133,-1.147
 revenue,Individual Income Taxes,Individual Income Taxes,1982-02-01,False,True,1985,4,344.000,334.531,4265.125,19.748,363.748,29.217,8.734,0.463,0.685
 revenue,Individual Income Taxes,Individual Income Taxes,1983-02-01,False,True,1986,4,346.000,348.959,4526.250,10.294,356.294,7.335,2.102,0.227,0.162
 revenue,Individual Income Taxes,Individual Income Taxes,1984-02-01,True,True,1987,4,396.000,392.557,4767.650,-2.772,393.228,0.671,0.171,-0.058,0.014
@@ -925,6 +948,8 @@ revenue,Individual Income Taxes,Individual Income Taxes,2020-03-01,True,False,20
 revenue,Individual Income Taxes,Individual Income Taxes,2021-02-01,False,True,2024,4,2138.526,2426.067,29014.700,-10.310,2128.216,-297.851,-12.277,-0.036,-1.027
 revenue,Individual Income Taxes,Individual Income Taxes,2021-07-01,True,False,2024,4,2353.336,2426.067,29014.700,-11.149,2342.187,-83.880,-3.457,-0.038,-0.289
 revenue,Individual Income Taxes,Individual Income Taxes,2022-05-01,True,True,2025,4,2539.121,2656.044,30478.075,-71.513,2467.608,-188.436,-7.095,-0.235,-0.618
+revenue,Individual Income Taxes,Individual Income Taxes,2023-02-01,False,True,2026,4,2764.112,2845.527,32247.000,-367.387,2396.725,-448.802,-15.772,-1.139,-1.392
+revenue,Individual Income Taxes,Individual Income Taxes,2023-05-01,True,False,2026,4,2768.291,2845.527,32247.000,-367.387,2400.904,-444.623,-15.625,-1.139,-1.379
 revenue,Individual Income Taxes,Individual Income Taxes,1982-02-01,False,True,1986,5,367.000,348.959,4526.250,25.294,392.294,43.335,12.418,0.559,0.957
 revenue,Individual Income Taxes,Individual Income Taxes,1983-02-01,False,True,1987,5,372.000,392.557,4767.650,0.328,372.328,-20.229,-5.153,0.007,-0.424
 revenue,Individual Income Taxes,Individual Income Taxes,1984-02-01,True,True,1988,5,437.700,401.181,5138.550,-10.529,427.171,25.990,6.478,-0.205,0.506
@@ -990,6 +1015,7 @@ revenue,Individual Income Taxes,Individual Income Taxes,2020-01-01,False,True,20
 revenue,Individual Income Taxes,Individual Income Taxes,2020-03-01,True,False,2024,5,2178.390,2426.067,29014.700,-13.665,2164.725,-261.342,-10.772,-0.047,-0.901
 revenue,Individual Income Taxes,Individual Income Taxes,2021-02-01,False,True,2025,5,2227.561,2656.044,30478.075,-68.272,2159.289,-496.755,-18.703,-0.224,-1.630
 revenue,Individual Income Taxes,Individual Income Taxes,2021-07-01,True,False,2025,5,2383.175,2656.044,30478.075,-69.575,2313.600,-342.444,-12.893,-0.228,-1.124
+revenue,Individual Income Taxes,Individual Income Taxes,2022-05-01,True,True,2026,5,2770.943,2845.527,32247.000,-381.197,2389.746,-455.781,-16.017,-1.182,-1.413
 revenue,Individual Income Taxes,Individual Income Taxes,1982-02-01,False,True,1987,6,396.000,392.557,4767.650,18.328,414.328,21.771,5.546,0.384,0.457
 revenue,Individual Income Taxes,Individual Income Taxes,1983-02-01,False,True,1988,6,400.000,401.181,5138.550,-6.629,393.371,-7.810,-1.947,-0.129,-0.152
 revenue,Individual Income Taxes,Individual Income Taxes,1984-02-01,True,True,1989,6,477.900,445.690,5554.675,-10.087,467.813,22.123,4.964,-0.182,0.398
@@ -1053,6 +1079,8 @@ revenue,Individual Income Taxes,Individual Income Taxes,2019-01-01,False,True,20
 revenue,Individual Income Taxes,Individual Income Taxes,2019-05-01,True,False,2024,6,2175.953,2426.067,29014.700,-15.049,2160.904,-265.163,-10.930,-0.052,-0.914
 revenue,Individual Income Taxes,Individual Income Taxes,2020-01-01,False,True,2025,6,2267.302,2656.044,30478.075,-71.690,2195.612,-460.432,-17.335,-0.235,-1.511
 revenue,Individual Income Taxes,Individual Income Taxes,2020-03-01,True,False,2025,6,2266.451,2656.044,30478.075,-71.690,2194.761,-461.283,-17.367,-0.235,-1.513
+revenue,Individual Income Taxes,Individual Income Taxes,2021-02-01,False,True,2026,6,2479.105,2845.527,32247.000,-358.463,2120.642,-724.885,-25.475,-1.112,-2.248
+revenue,Individual Income Taxes,Individual Income Taxes,2021-07-01,True,False,2026,6,2585.646,2845.527,32247.000,-378.846,2206.800,-638.727,-22.447,-1.175,-1.981
 revenue,Individual Income Taxes,Individual Income Taxes,1992-01-01,False,True,1998,7,718.184,828.586,8930.800,22.824,741.008,-87.578,-10.570,0.256,-0.981
 revenue,Individual Income Taxes,Individual Income Taxes,1993-01-01,False,True,1999,7,690.302,879.480,9479.625,-22.412,667.890,-211.590,-24.059,-0.236,-2.232
 revenue,Individual Income Taxes,Individual Income Taxes,1993-03-01,True,False,1999,7,690.302,879.480,9479.625,-22.412,667.890,-211.590,-24.059,-0.236,-2.232
@@ -1103,6 +1131,8 @@ revenue,Individual Income Taxes,Individual Income Taxes,2018-04-01,False,True,20
 revenue,Individual Income Taxes,Individual Income Taxes,2018-05-01,True,False,2024,7,2201.868,2426.067,29014.700,-15.071,2186.797,-239.270,-9.862,-0.052,-0.825
 revenue,Individual Income Taxes,Individual Income Taxes,2019-01-01,False,True,2025,7,2289.579,2656.044,30478.075,-74.778,2214.801,-441.243,-16.613,-0.245,-1.448
 revenue,Individual Income Taxes,Individual Income Taxes,2019-05-01,True,False,2025,7,2280.961,2656.044,30478.075,-74.778,2206.183,-449.861,-16.937,-0.245,-1.476
+revenue,Individual Income Taxes,Individual Income Taxes,2020-01-01,False,True,2026,7,2484.611,2845.527,32247.000,-361.168,2123.443,-722.084,-25.376,-1.120,-2.239
+revenue,Individual Income Taxes,Individual Income Taxes,2020-03-01,True,False,2026,7,2483.573,2845.527,32247.000,-361.168,2122.405,-723.122,-25.413,-1.120,-2.242
 revenue,Individual Income Taxes,Individual Income Taxes,1992-01-01,False,True,1999,8,760.853,879.480,9479.625,-22.412,738.441,-141.039,-16.037,-0.236,-1.488
 revenue,Individual Income Taxes,Individual Income Taxes,1993-01-01,False,True,2000,8,720.314,1004.462,10117.075,-34.442,685.872,-318.590,-31.717,-0.340,-3.149
 revenue,Individual Income Taxes,Individual Income Taxes,1993-03-01,True,False,2000,8,720.314,1004.462,10117.075,-34.442,685.872,-318.590,-31.717,-0.340,-3.149
@@ -1151,6 +1181,8 @@ revenue,Individual Income Taxes,Individual Income Taxes,2017-01-01,False,True,20
 revenue,Individual Income Taxes,Individual Income Taxes,2017-06-01,True,False,2024,8,2354.548,2426.067,29014.700,-165.519,2189.029,-237.038,-9.770,-0.570,-0.817
 revenue,Individual Income Taxes,Individual Income Taxes,2018-04-01,False,True,2025,8,2316.140,2656.044,30478.075,-74.802,2241.338,-414.706,-15.614,-0.245,-1.361
 revenue,Individual Income Taxes,Individual Income Taxes,2018-05-01,True,False,2025,8,2319.151,2656.044,30478.075,-74.802,2244.349,-411.695,-15.500,-0.245,-1.351
+revenue,Individual Income Taxes,Individual Income Taxes,2019-01-01,False,True,2026,8,2520.752,2845.527,32247.000,-364.569,2156.183,-689.344,-24.226,-1.131,-2.138
+revenue,Individual Income Taxes,Individual Income Taxes,2019-05-01,True,False,2026,8,2512.332,2845.527,32247.000,-364.569,2147.763,-697.764,-24.521,-1.131,-2.164
 revenue,Individual Income Taxes,Individual Income Taxes,1992-01-01,False,True,2000,9,805.796,1004.462,10117.075,-34.442,771.354,-233.108,-23.207,-0.340,-2.304
 revenue,Individual Income Taxes,Individual Income Taxes,1993-01-01,False,True,2001,9,751.684,994.339,10525.725,-77.268,674.416,-319.923,-32.174,-0.734,-3.039
 revenue,Individual Income Taxes,Individual Income Taxes,1993-03-01,True,False,2001,9,751.684,994.339,10525.725,-77.268,674.416,-319.923,-32.174,-0.734,-3.039
@@ -1197,6 +1229,8 @@ revenue,Individual Income Taxes,Individual Income Taxes,2016-01-01,False,True,20
 revenue,Individual Income Taxes,Individual Income Taxes,2016-03-01,True,False,2024,9,2411.625,2426.067,29014.700,-165.435,2246.190,-179.877,-7.414,-0.570,-0.620
 revenue,Individual Income Taxes,Individual Income Taxes,2017-01-01,False,True,2025,9,2470.417,2656.044,30478.075,-225.635,2244.782,-411.262,-15.484,-0.740,-1.349
 revenue,Individual Income Taxes,Individual Income Taxes,2017-06-01,True,False,2025,9,2469.462,2656.044,30478.075,-225.635,2243.827,-412.217,-15.520,-0.740,-1.353
+revenue,Individual Income Taxes,Individual Income Taxes,2018-04-01,False,True,2026,9,2574.130,2845.527,32247.000,-364.592,2209.538,-635.989,-22.350,-1.131,-1.972
+revenue,Individual Income Taxes,Individual Income Taxes,2018-05-01,True,False,2026,9,2574.508,2845.527,32247.000,-364.592,2209.916,-635.611,-22.337,-1.131,-1.971
 revenue,Individual Income Taxes,Individual Income Taxes,1992-01-01,False,True,2001,10,853.961,994.339,10525.725,-77.268,776.693,-217.646,-21.889,-0.734,-2.068
 revenue,Individual Income Taxes,Individual Income Taxes,1993-01-01,False,True,2002,10,785.589,858.345,10828.875,-114.965,670.624,-187.721,-21.870,-1.062,-1.734
 revenue,Individual Income Taxes,Individual Income Taxes,1993-03-01,True,False,2002,10,785.589,858.345,10828.875,-114.965,670.624,-187.721,-21.870,-1.062,-1.734
@@ -1241,6 +1275,8 @@ revenue,Individual Income Taxes,Individual Income Taxes,2015-01-01,False,True,20
 revenue,Individual Income Taxes,Individual Income Taxes,2015-03-01,True,False,2024,10,2484.996,2426.067,29014.700,-177.756,2307.240,-118.827,-4.898,-0.613,-0.410
 revenue,Individual Income Taxes,Individual Income Taxes,2016-01-01,False,True,2025,10,2528.540,2656.044,30478.075,-225.523,2303.017,-353.027,-13.291,-0.740,-1.158
 revenue,Individual Income Taxes,Individual Income Taxes,2016-03-01,True,False,2025,10,2536.237,2656.044,30478.075,-225.529,2310.708,-345.336,-13.002,-0.740,-1.133
+revenue,Individual Income Taxes,Individual Income Taxes,2017-01-01,False,True,2026,10,2590.161,2845.527,32247.000,-405.516,2184.645,-660.882,-23.225,-1.258,-2.049
+revenue,Individual Income Taxes,Individual Income Taxes,2017-06-01,True,False,2026,10,2588.413,2845.527,32247.000,-405.516,2182.897,-662.630,-23.287,-1.258,-2.055
 revenue,Individual Income Taxes,Individual Income Taxes,1992-01-01,False,True,2002,11,905.050,858.345,10828.875,-114.965,790.085,-68.260,-7.953,-1.062,-0.630
 revenue,Individual Income Taxes,Individual Income Taxes,1993-01-01,False,True,2003,11,821.313,793.699,11278.750,-173.186,648.127,-145.572,-18.341,-1.536,-1.291
 revenue,Individual Income Taxes,Individual Income Taxes,1993-03-01,True,False,2003,11,821.313,793.699,11278.750,-173.186,648.127,-145.572,-18.341,-1.536,-1.291
@@ -1283,6 +1319,8 @@ revenue,Individual Income Taxes,Individual Income Taxes,2014-02-01,False,True,20
 revenue,Individual Income Taxes,Individual Income Taxes,2014-04-01,True,False,2024,11,2529.469,2426.067,29014.700,-178.445,2351.024,-75.043,-3.093,-0.615,-0.259
 revenue,Individual Income Taxes,Individual Income Taxes,2015-01-01,False,True,2025,11,2605.949,2656.044,30478.075,-239.807,2366.142,-289.902,-10.915,-0.787,-0.951
 revenue,Individual Income Taxes,Individual Income Taxes,2015-03-01,True,False,2025,11,2614.023,2656.044,30478.075,-239.807,2374.216,-281.828,-10.611,-0.787,-0.925
+revenue,Individual Income Taxes,Individual Income Taxes,2016-01-01,False,True,2026,11,2657.352,2845.527,32247.000,-405.362,2251.990,-593.537,-20.859,-1.257,-1.841
+revenue,Individual Income Taxes,Individual Income Taxes,2016-03-01,True,False,2026,11,2663.915,2845.527,32247.000,-405.369,2258.546,-586.981,-20.628,-1.257,-1.820
 revenue,Payroll Taxes,Payroll Taxes,1982-02-01,False,True,1982,1,209.000,201.498,3313.350,0.000,209.000,7.502,3.723,0.000,0.226
 revenue,Payroll Taxes,Payroll Taxes,1983-02-01,False,True,1983,1,212.000,208.994,3536.000,0.000,212.000,3.006,1.438,0.000,0.085
 revenue,Payroll Taxes,Payroll Taxes,1984-02-01,True,True,1984,1,237.300,239.376,3949.175,-0.100,237.200,-2.176,-0.909,-0.003,-0.055
@@ -1354,6 +1392,7 @@ revenue,Payroll Taxes,Payroll Taxes,2023-05-01,True,False,2023,1,1562.308,1614.4
 revenue,Payroll Taxes,Payroll Taxes,2024-02-01,False,True,2024,1,1663.451,1708.926,29014.700,0.000,1663.451,-45.475,-2.661,0.000,-0.157
 revenue,Payroll Taxes,Payroll Taxes,2024-06-01,True,False,2024,1,1678.453,1708.926,29014.700,0.000,1678.453,-30.473,-1.783,0.000,-0.105
 revenue,Payroll Taxes,Payroll Taxes,2025-01-01,True,True,2025,1,1758.622,1748.294,30478.075,0.025,1758.647,10.353,0.592,0.000,0.034
+revenue,Payroll Taxes,Payroll Taxes,2026-02-01,True,True,2026,1,1825.573,1811.795,32247.000,0.003,1825.576,13.781,0.761,0.000,0.043
 revenue,Payroll Taxes,Payroll Taxes,1982-02-01,False,True,1983,2,227.000,208.994,3536.000,2.000,229.000,20.006,9.573,0.057,0.566
 revenue,Payroll Taxes,Payroll Taxes,1983-02-01,False,True,1984,2,232.000,239.376,3949.175,6.100,238.100,-1.276,-0.533,0.154,-0.032
 revenue,Payroll Taxes,Payroll Taxes,1984-02-01,True,True,1985,2,268.600,265.163,4265.125,-0.078,268.522,3.359,1.267,-0.002,0.079
@@ -1424,6 +1463,7 @@ revenue,Payroll Taxes,Payroll Taxes,2023-02-01,False,True,2024,2,1632.919,1708.9
 revenue,Payroll Taxes,Payroll Taxes,2023-05-01,True,False,2024,2,1632.919,1708.926,29014.700,0.000,1632.919,-76.007,-4.448,0.000,-0.262
 revenue,Payroll Taxes,Payroll Taxes,2024-02-01,False,True,2025,2,1734.414,1748.294,30478.075,0.025,1734.439,-13.855,-0.792,0.000,-0.045
 revenue,Payroll Taxes,Payroll Taxes,2024-06-01,True,False,2025,2,1737.193,1748.294,30478.075,0.025,1737.218,-11.076,-0.634,0.000,-0.036
+revenue,Payroll Taxes,Payroll Taxes,2025-01-01,True,True,2026,2,1840.255,1811.795,32247.000,-0.271,1839.984,28.189,1.556,-0.001,0.087
 revenue,Payroll Taxes,Payroll Taxes,1982-02-01,False,True,1984,3,250.000,239.376,3949.175,9.100,259.100,19.724,8.240,0.230,0.499
 revenue,Payroll Taxes,Payroll Taxes,1983-02-01,False,True,1985,3,258.000,265.163,4265.125,5.922,263.922,-1.241,-0.468,0.139,-0.029
 revenue,Payroll Taxes,Payroll Taxes,1984-02-01,True,True,1986,3,295.600,283.901,4526.250,-0.006,295.594,11.693,4.119,-0.000,0.258
@@ -1492,6 +1532,8 @@ revenue,Payroll Taxes,Payroll Taxes,2021-07-01,True,False,2023,3,1503.952,1614.4
 revenue,Payroll Taxes,Payroll Taxes,2022-05-01,True,True,2024,3,1624.982,1708.926,29014.700,0.230,1625.212,-83.714,-4.899,0.001,-0.289
 revenue,Payroll Taxes,Payroll Taxes,2023-02-01,False,True,2025,3,1702.795,1748.294,30478.075,0.025,1702.820,-45.474,-2.601,0.000,-0.149
 revenue,Payroll Taxes,Payroll Taxes,2023-05-01,True,False,2025,3,1702.795,1748.294,30478.075,0.025,1702.820,-45.474,-2.601,0.000,-0.149
+revenue,Payroll Taxes,Payroll Taxes,2024-02-01,False,True,2026,3,1811.687,1811.795,32247.000,-0.270,1811.417,-0.378,-0.021,-0.001,-0.001
+revenue,Payroll Taxes,Payroll Taxes,2024-06-01,True,False,2026,3,1814.246,1811.795,32247.000,-0.270,1813.976,2.181,0.120,-0.001,0.007
 revenue,Payroll Taxes,Payroll Taxes,1982-02-01,False,True,1985,4,282.000,265.163,4265.125,9.922,291.922,26.759,10.092,0.233,0.627
 revenue,Payroll Taxes,Payroll Taxes,1983-02-01,False,True,1986,4,283.000,283.901,4526.250,5.694,288.694,4.793,1.688,0.126,0.106
 revenue,Payroll Taxes,Payroll Taxes,1984-02-01,True,True,1987,4,319.600,303.318,4767.650,1.044,320.644,17.326,5.712,0.022,0.363
@@ -1558,6 +1600,8 @@ revenue,Payroll Taxes,Payroll Taxes,2020-03-01,True,False,2023,4,1463.715,1614.4
 revenue,Payroll Taxes,Payroll Taxes,2021-02-01,False,True,2024,4,1506.782,1708.926,29014.700,0.816,1507.598,-201.328,-11.781,0.003,-0.694
 revenue,Payroll Taxes,Payroll Taxes,2021-07-01,True,False,2024,4,1549.562,1708.926,29014.700,0.123,1549.685,-159.241,-9.318,0.000,-0.549
 revenue,Payroll Taxes,Payroll Taxes,2022-05-01,True,True,2025,4,1669.042,1748.294,30478.075,0.923,1669.965,-78.329,-4.480,0.003,-0.257
+revenue,Payroll Taxes,Payroll Taxes,2023-02-01,False,True,2026,4,1778.408,1811.795,32247.000,-0.270,1778.138,-33.657,-1.858,-0.001,-0.104
+revenue,Payroll Taxes,Payroll Taxes,2023-05-01,True,False,2026,4,1778.408,1811.795,32247.000,-0.270,1778.138,-33.657,-1.858,-0.001,-0.104
 revenue,Payroll Taxes,Payroll Taxes,1982-02-01,False,True,1986,5,313.000,283.901,4526.250,8.694,321.694,37.793,13.312,0.192,0.835
 revenue,Payroll Taxes,Payroll Taxes,1983-02-01,False,True,1987,5,303.000,303.318,4767.650,7.944,310.944,7.626,2.514,0.167,0.160
 revenue,Payroll Taxes,Payroll Taxes,1984-02-01,True,True,1988,5,354.400,334.335,5138.550,3.304,357.704,23.369,6.990,0.064,0.455
@@ -1623,6 +1667,7 @@ revenue,Payroll Taxes,Payroll Taxes,2020-01-01,False,True,2024,5,1523.158,1708.9
 revenue,Payroll Taxes,Payroll Taxes,2020-03-01,True,False,2024,5,1523.158,1708.926,29014.700,0.498,1523.656,-185.270,-10.841,0.002,-0.639
 revenue,Payroll Taxes,Payroll Taxes,2021-02-01,False,True,2025,5,1558.302,1748.294,30478.075,1.593,1559.895,-188.399,-10.776,0.005,-0.618
 revenue,Payroll Taxes,Payroll Taxes,2021-07-01,True,False,2025,5,1588.488,1748.294,30478.075,0.814,1589.302,-158.992,-9.094,0.003,-0.522
+revenue,Payroll Taxes,Payroll Taxes,2022-05-01,True,True,2026,5,1725.508,1811.795,32247.000,0.230,1725.738,-86.057,-4.750,0.001,-0.267
 revenue,Payroll Taxes,Payroll Taxes,1982-02-01,False,True,1987,6,339.000,303.318,4767.650,10.944,349.944,46.626,15.372,0.230,0.978
 revenue,Payroll Taxes,Payroll Taxes,1983-02-01,False,True,1988,6,326.000,334.335,5138.550,22.404,348.404,14.069,4.208,0.436,0.274
 revenue,Payroll Taxes,Payroll Taxes,1984-02-01,True,True,1989,6,382.100,359.416,5554.675,3.489,385.589,26.173,7.282,0.063,0.471
@@ -1686,6 +1731,8 @@ revenue,Payroll Taxes,Payroll Taxes,2019-01-01,False,True,2024,6,1505.944,1708.9
 revenue,Payroll Taxes,Payroll Taxes,2019-05-01,True,False,2024,6,1504.408,1708.926,29014.700,-2.861,1501.547,-207.379,-12.135,-0.010,-0.715
 revenue,Payroll Taxes,Payroll Taxes,2020-01-01,False,True,2025,6,1583.605,1748.294,30478.075,1.367,1584.972,-163.322,-9.342,0.004,-0.536
 revenue,Payroll Taxes,Payroll Taxes,2020-03-01,True,False,2025,6,1583.605,1748.294,30478.075,1.367,1584.972,-163.322,-9.342,0.004,-0.536
+revenue,Payroll Taxes,Payroll Taxes,2021-02-01,False,True,2026,6,1618.947,1811.795,32247.000,0.986,1619.933,-191.862,-10.590,0.003,-0.595
+revenue,Payroll Taxes,Payroll Taxes,2021-07-01,True,False,2026,6,1643.563,1811.795,32247.000,0.125,1643.688,-168.107,-9.278,0.000,-0.521
 revenue,Payroll Taxes,Payroll Taxes,1992-01-01,False,True,1998,7,601.037,571.831,8930.800,9.673,610.710,38.879,6.799,0.108,0.435
 revenue,Payroll Taxes,Payroll Taxes,1993-01-01,False,True,1999,7,581.380,611.833,9479.625,1.288,582.668,-29.165,-4.767,0.014,-0.308
 revenue,Payroll Taxes,Payroll Taxes,1993-03-01,True,False,1999,7,581.380,611.833,9479.625,1.288,582.668,-29.165,-4.767,0.014,-0.308
@@ -1736,6 +1783,8 @@ revenue,Payroll Taxes,Payroll Taxes,2018-04-01,False,True,2024,7,1518.734,1708.9
 revenue,Payroll Taxes,Payroll Taxes,2018-05-01,True,False,2024,7,1518.734,1708.926,29014.700,-2.872,1515.862,-193.064,-11.297,-0.010,-0.665
 revenue,Payroll Taxes,Payroll Taxes,2019-01-01,False,True,2025,7,1568.499,1748.294,30478.075,-3.090,1565.409,-182.885,-10.461,-0.010,-0.600
 revenue,Payroll Taxes,Payroll Taxes,2019-05-01,True,False,2025,7,1566.923,1748.294,30478.075,-3.090,1563.833,-184.461,-10.551,-0.010,-0.605
+revenue,Payroll Taxes,Payroll Taxes,2020-01-01,False,True,2026,7,1642.366,1811.795,32247.000,1.116,1643.482,-168.313,-9.290,0.003,-0.522
+revenue,Payroll Taxes,Payroll Taxes,2020-03-01,True,False,2026,7,1642.366,1811.795,32247.000,1.116,1643.482,-168.313,-9.290,0.003,-0.522
 revenue,Payroll Taxes,Payroll Taxes,1992-01-01,False,True,1999,8,633.158,611.833,9479.625,1.288,634.446,22.613,3.696,0.014,0.239
 revenue,Payroll Taxes,Payroll Taxes,1993-01-01,False,True,2000,8,605.536,652.852,10117.075,1.734,607.270,-45.582,-6.982,0.017,-0.451
 revenue,Payroll Taxes,Payroll Taxes,1993-03-01,True,False,2000,8,605.536,652.852,10117.075,1.734,607.270,-45.582,-6.982,0.017,-0.451
@@ -1784,6 +1833,8 @@ revenue,Payroll Taxes,Payroll Taxes,2017-01-01,False,True,2024,8,1467.922,1708.9
 revenue,Payroll Taxes,Payroll Taxes,2017-06-01,True,False,2024,8,1472.605,1708.926,29014.700,4.651,1477.256,-231.670,-13.556,0.016,-0.798
 revenue,Payroll Taxes,Payroll Taxes,2018-04-01,False,True,2025,8,1582.536,1748.294,30478.075,-3.102,1579.434,-168.860,-9.659,-0.010,-0.554
 revenue,Payroll Taxes,Payroll Taxes,2018-05-01,True,False,2025,8,1582.536,1748.294,30478.075,-3.102,1579.434,-168.860,-9.659,-0.010,-0.554
+revenue,Payroll Taxes,Payroll Taxes,2019-01-01,False,True,2026,8,1630.649,1811.795,32247.000,-3.482,1627.167,-184.628,-10.190,-0.011,-0.573
+revenue,Payroll Taxes,Payroll Taxes,2019-05-01,True,False,2026,8,1628.787,1811.795,32247.000,-3.482,1625.305,-186.490,-10.293,-0.011,-0.578
 revenue,Payroll Taxes,Payroll Taxes,1992-01-01,False,True,2000,9,667.164,652.852,10117.075,1.734,668.898,16.046,2.458,0.017,0.159
 revenue,Payroll Taxes,Payroll Taxes,1993-01-01,False,True,2001,9,630.969,693.967,10525.725,1.795,632.764,-61.203,-8.819,0.017,-0.581
 revenue,Payroll Taxes,Payroll Taxes,1993-03-01,True,False,2001,9,630.969,693.967,10525.725,1.795,632.764,-61.203,-8.819,0.017,-0.581
@@ -1830,6 +1881,8 @@ revenue,Payroll Taxes,Payroll Taxes,2016-01-01,False,True,2024,9,1471.096,1708.9
 revenue,Payroll Taxes,Payroll Taxes,2016-03-01,True,False,2024,9,1472.984,1708.926,29014.700,4.721,1477.705,-231.221,-13.530,0.016,-0.797
 revenue,Payroll Taxes,Payroll Taxes,2017-01-01,False,True,2025,9,1524.574,1748.294,30478.075,3.850,1528.424,-219.870,-12.576,0.013,-0.721
 revenue,Payroll Taxes,Payroll Taxes,2017-06-01,True,False,2025,9,1529.785,1748.294,30478.075,3.850,1533.635,-214.659,-12.278,0.013,-0.704
+revenue,Payroll Taxes,Payroll Taxes,2018-04-01,False,True,2026,9,1646.410,1811.795,32247.000,-3.495,1642.915,-168.880,-9.321,-0.011,-0.524
+revenue,Payroll Taxes,Payroll Taxes,2018-05-01,True,False,2026,9,1646.410,1811.795,32247.000,-3.495,1642.915,-168.880,-9.321,-0.011,-0.524
 revenue,Payroll Taxes,Payroll Taxes,1992-01-01,False,True,2001,10,703.035,693.967,10525.725,1.795,704.830,10.863,1.565,0.017,0.103
 revenue,Payroll Taxes,Payroll Taxes,1993-01-01,False,True,2002,10,657.510,700.760,10828.875,0.978,658.488,-42.272,-6.032,0.009,-0.390
 revenue,Payroll Taxes,Payroll Taxes,1993-03-01,True,False,2002,10,657.510,700.760,10828.875,0.978,658.488,-42.272,-6.032,0.009,-0.390
@@ -1874,6 +1927,8 @@ revenue,Payroll Taxes,Payroll Taxes,2015-01-01,False,True,2024,10,1508.179,1708.
 revenue,Payroll Taxes,Payroll Taxes,2015-03-01,True,False,2024,10,1509.646,1708.926,29014.700,5.834,1515.480,-193.446,-11.320,0.020,-0.667
 revenue,Payroll Taxes,Payroll Taxes,2016-01-01,False,True,2025,10,1531.386,1748.294,30478.075,3.936,1535.322,-212.972,-12.182,0.013,-0.699
 revenue,Payroll Taxes,Payroll Taxes,2016-03-01,True,False,2025,10,1532.149,1748.294,30478.075,3.935,1536.084,-212.210,-12.138,0.013,-0.696
+revenue,Payroll Taxes,Payroll Taxes,2017-01-01,False,True,2026,10,1582.742,1811.795,32247.000,2.913,1585.655,-226.140,-12.482,0.009,-0.701
+revenue,Payroll Taxes,Payroll Taxes,2017-06-01,True,False,2026,10,1587.910,1811.795,32247.000,2.913,1590.823,-220.972,-12.196,0.009,-0.685
 revenue,Payroll Taxes,Payroll Taxes,1992-01-01,False,True,2002,11,740.699,700.760,10828.875,0.978,741.677,40.917,5.839,0.009,0.378
 revenue,Payroll Taxes,Payroll Taxes,1993-01-01,False,True,2003,11,684.841,712.978,11278.750,-1.801,683.040,-29.938,-4.199,-0.016,-0.265
 revenue,Payroll Taxes,Payroll Taxes,1993-03-01,True,False,2003,11,684.841,712.978,11278.750,-1.801,683.040,-29.938,-4.199,-0.016,-0.265
@@ -1916,6 +1971,8 @@ revenue,Payroll Taxes,Payroll Taxes,2014-02-01,False,True,2024,11,1558.869,1708.
 revenue,Payroll Taxes,Payroll Taxes,2014-04-01,True,False,2024,11,1557.976,1708.926,29014.700,5.608,1563.584,-145.342,-8.505,0.019,-0.501
 revenue,Payroll Taxes,Payroll Taxes,2015-01-01,False,True,2025,11,1572.872,1748.294,30478.075,5.121,1577.993,-170.301,-9.741,0.017,-0.559
 revenue,Payroll Taxes,Payroll Taxes,2015-03-01,True,False,2025,11,1574.193,1748.294,30478.075,5.121,1579.314,-168.980,-9.665,0.017,-0.554
+revenue,Payroll Taxes,Payroll Taxes,2016-01-01,False,True,2026,11,1592.596,1811.795,32247.000,3.026,1595.622,-216.173,-11.931,0.009,-0.670
+revenue,Payroll Taxes,Payroll Taxes,2016-03-01,True,False,2026,11,1592.105,1811.795,32247.000,3.025,1595.130,-216.665,-11.959,0.009,-0.672
 revenue,Corporate Income Taxes,Corporate Income Taxes,1982-02-01,False,True,1982,1,50.000,49.207,3313.350,0.000,50.000,0.793,1.612,0.000,0.024
 revenue,Corporate Income Taxes,Corporate Income Taxes,1983-02-01,False,True,1983,1,40.000,37.022,3536.000,0.000,40.000,2.978,8.044,0.000,0.084
 revenue,Corporate Income Taxes,Corporate Income Taxes,1984-02-01,True,True,1984,1,62.300,56.893,3949.175,0.700,63.000,6.107,10.734,0.018,0.155
@@ -1987,6 +2044,7 @@ revenue,Corporate Income Taxes,Corporate Income Taxes,2023-05-01,True,False,2023
 revenue,Corporate Income Taxes,Corporate Income Taxes,2024-02-01,False,True,2024,1,568.707,529.867,29014.700,-0.636,568.071,38.204,7.210,-0.002,0.132
 revenue,Corporate Income Taxes,Corporate Income Taxes,2024-06-01,True,False,2024,1,525.402,529.867,29014.700,0.000,525.402,-4.465,-0.843,0.000,-0.015
 revenue,Corporate Income Taxes,Corporate Income Taxes,2025-01-01,True,True,2025,1,523.681,452.089,30478.075,-78.659,445.022,-7.067,-1.563,-0.258,-0.023
+revenue,Corporate Income Taxes,Corporate Income Taxes,2026-02-01,True,True,2026,1,403.979,381.415,32247.000,-1.214,402.765,21.350,5.598,-0.004,0.066
 revenue,Corporate Income Taxes,Corporate Income Taxes,1982-02-01,False,True,1983,2,51.000,37.022,3536.000,7.000,58.000,20.978,56.664,0.198,0.593
 revenue,Corporate Income Taxes,Corporate Income Taxes,1983-02-01,False,True,1984,2,56.000,56.893,3949.175,0.000,56.000,-0.893,-1.570,0.000,-0.023
 revenue,Corporate Income Taxes,Corporate Income Taxes,1984-02-01,True,True,1985,2,64.800,61.331,4265.125,3.506,68.306,6.975,11.373,0.082,0.164
@@ -2057,6 +2115,7 @@ revenue,Corporate Income Taxes,Corporate Income Taxes,2023-02-01,False,True,2024
 revenue,Corporate Income Taxes,Corporate Income Taxes,2023-05-01,True,False,2024,2,478.517,529.867,29014.700,-0.698,477.819,-52.048,-9.823,-0.002,-0.179
 revenue,Corporate Income Taxes,Corporate Income Taxes,2024-02-01,False,True,2025,2,494.094,452.089,30478.075,-80.851,413.243,-38.846,-8.593,-0.265,-0.127
 revenue,Corporate Income Taxes,Corporate Income Taxes,2024-06-01,True,False,2025,2,490.086,452.089,30478.075,-79.513,410.573,-41.516,-9.183,-0.261,-0.136
+revenue,Corporate Income Taxes,Corporate Income Taxes,2025-01-01,True,True,2026,2,495.147,381.415,32247.000,-99.464,395.683,14.268,3.741,-0.308,0.044
 revenue,Corporate Income Taxes,Corporate Income Taxes,1982-02-01,False,True,1984,3,62.000,56.893,3949.175,16.000,78.000,21.107,37.099,0.405,0.534
 revenue,Corporate Income Taxes,Corporate Income Taxes,1983-02-01,False,True,1985,3,65.000,61.331,4265.125,3.106,68.106,6.775,11.047,0.073,0.159
 revenue,Corporate Income Taxes,Corporate Income Taxes,1984-02-01,True,True,1986,3,71.100,63.143,4526.250,5.722,76.822,13.679,21.664,0.126,0.302
@@ -2125,6 +2184,8 @@ revenue,Corporate Income Taxes,Corporate Income Taxes,2021-07-01,True,False,2023
 revenue,Corporate Income Taxes,Corporate Income Taxes,2022-05-01,True,True,2024,3,478.021,529.867,29014.700,19.052,497.073,-32.794,-6.189,0.066,-0.113
 revenue,Corporate Income Taxes,Corporate Income Taxes,2023-02-01,False,True,2025,3,488.591,452.089,30478.075,-80.955,407.636,-44.453,-9.833,-0.266,-0.146
 revenue,Corporate Income Taxes,Corporate Income Taxes,2023-05-01,True,False,2025,3,488.591,452.089,30478.075,-80.955,407.636,-44.453,-9.833,-0.266,-0.146
+revenue,Corporate Income Taxes,Corporate Income Taxes,2024-02-01,False,True,2026,3,491.443,381.415,32247.000,-103.956,387.487,6.072,1.592,-0.322,0.019
+revenue,Corporate Income Taxes,Corporate Income Taxes,2024-06-01,True,False,2026,3,470.452,381.415,32247.000,-102.094,368.358,-13.057,-3.423,-0.317,-0.040
 revenue,Corporate Income Taxes,Corporate Income Taxes,1982-02-01,False,True,1985,4,63.000,61.331,4265.125,22.106,85.106,23.775,38.765,0.518,0.557
 revenue,Corporate Income Taxes,Corporate Income Taxes,1983-02-01,False,True,1986,4,74.000,63.143,4526.250,5.922,79.922,16.779,26.573,0.131,0.371
 revenue,Corporate Income Taxes,Corporate Income Taxes,1984-02-01,True,True,1987,4,81.300,83.926,4767.650,36.604,117.904,33.978,40.486,0.768,0.713
@@ -2191,6 +2252,8 @@ revenue,Corporate Income Taxes,Corporate Income Taxes,2020-03-01,True,False,2023
 revenue,Corporate Income Taxes,Corporate Income Taxes,2021-02-01,False,True,2024,4,328.433,529.867,29014.700,21.724,350.157,-179.710,-33.916,0.075,-0.619
 revenue,Corporate Income Taxes,Corporate Income Taxes,2021-07-01,True,False,2024,4,389.551,529.867,29014.700,19.131,408.682,-121.185,-22.871,0.066,-0.418
 revenue,Corporate Income Taxes,Corporate Income Taxes,2022-05-01,True,True,2025,4,483.158,452.089,30478.075,-77.168,405.990,-46.099,-10.197,-0.253,-0.151
+revenue,Corporate Income Taxes,Corporate Income Taxes,2023-02-01,False,True,2026,4,494.542,381.415,32247.000,-104.088,390.454,9.039,2.370,-0.323,0.028
+revenue,Corporate Income Taxes,Corporate Income Taxes,2023-05-01,True,False,2026,4,494.542,381.415,32247.000,-104.088,390.454,9.039,2.370,-0.323,0.028
 revenue,Corporate Income Taxes,Corporate Income Taxes,1982-02-01,False,True,1986,5,64.000,63.143,4526.250,31.922,95.922,32.779,51.912,0.705,0.724
 revenue,Corporate Income Taxes,Corporate Income Taxes,1983-02-01,False,True,1987,5,83.000,83.926,4767.650,36.604,119.604,35.678,42.511,0.768,0.748
 revenue,Corporate Income Taxes,Corporate Income Taxes,1984-02-01,True,True,1988,5,84.900,94.508,5138.550,42.266,127.166,32.658,34.556,0.823,0.636
@@ -2256,6 +2319,7 @@ revenue,Corporate Income Taxes,Corporate Income Taxes,2020-01-01,False,True,2024
 revenue,Corporate Income Taxes,Corporate Income Taxes,2020-03-01,True,False,2024,5,362.428,529.867,29014.700,21.904,384.332,-145.535,-27.466,0.075,-0.502
 revenue,Corporate Income Taxes,Corporate Income Taxes,2021-02-01,False,True,2025,5,355.434,452.089,30478.075,-74.219,281.215,-170.874,-37.797,-0.244,-0.561
 revenue,Corporate Income Taxes,Corporate Income Taxes,2021-07-01,True,False,2025,5,402.431,452.089,30478.075,-76.969,325.462,-126.627,-28.009,-0.253,-0.415
+revenue,Corporate Income Taxes,Corporate Income Taxes,2022-05-01,True,True,2026,5,472.994,381.415,32247.000,-109.279,363.715,-17.700,-4.641,-0.339,-0.055
 revenue,Corporate Income Taxes,Corporate Income Taxes,1982-02-01,False,True,1987,6,73.000,83.926,4767.650,68.604,141.604,57.678,68.725,1.439,1.210
 revenue,Corporate Income Taxes,Corporate Income Taxes,1983-02-01,False,True,1988,6,88.000,94.508,5138.550,41.266,129.266,34.758,36.778,0.803,0.676
 revenue,Corporate Income Taxes,Corporate Income Taxes,1984-02-01,True,True,1989,6,85.100,103.291,5554.675,42.295,127.395,24.104,23.336,0.761,0.434
@@ -2319,6 +2383,8 @@ revenue,Corporate Income Taxes,Corporate Income Taxes,2019-01-01,False,True,2024
 revenue,Corporate Income Taxes,Corporate Income Taxes,2019-05-01,True,False,2024,6,398.512,529.867,29014.700,21.868,420.380,-109.487,-20.663,0.075,-0.377
 revenue,Corporate Income Taxes,Corporate Income Taxes,2020-01-01,False,True,2025,6,386.152,452.089,30478.075,-70.232,315.920,-136.169,-30.120,-0.230,-0.447
 revenue,Corporate Income Taxes,Corporate Income Taxes,2020-03-01,True,False,2025,6,386.152,452.089,30478.075,-70.232,315.920,-136.169,-30.120,-0.230,-0.447
+revenue,Corporate Income Taxes,Corporate Income Taxes,2021-02-01,False,True,2026,6,365.297,381.415,32247.000,-106.274,259.023,-122.392,-32.089,-0.330,-0.380
+revenue,Corporate Income Taxes,Corporate Income Taxes,2021-07-01,True,False,2026,6,401.021,381.415,32247.000,-109.050,291.971,-89.444,-23.451,-0.338,-0.277
 revenue,Corporate Income Taxes,Corporate Income Taxes,1992-01-01,False,True,1998,7,140.013,188.677,8930.800,8.227,148.240,-40.437,-21.432,0.092,-0.453
 revenue,Corporate Income Taxes,Corporate Income Taxes,1993-01-01,False,True,1999,7,149.915,184.680,9479.625,2.360,152.275,-32.405,-17.547,0.025,-0.342
 revenue,Corporate Income Taxes,Corporate Income Taxes,1993-03-01,True,False,1999,7,149.915,184.680,9479.625,2.360,152.275,-32.405,-17.547,0.025,-0.342
@@ -2369,6 +2435,8 @@ revenue,Corporate Income Taxes,Corporate Income Taxes,2018-04-01,False,True,2024
 revenue,Corporate Income Taxes,Corporate Income Taxes,2018-05-01,True,False,2024,7,420.589,529.867,29014.700,21.867,442.456,-87.411,-16.497,0.075,-0.301
 revenue,Corporate Income Taxes,Corporate Income Taxes,2019-01-01,False,True,2025,7,428.082,452.089,30478.075,-70.267,357.815,-94.274,-20.853,-0.231,-0.309
 revenue,Corporate Income Taxes,Corporate Income Taxes,2019-05-01,True,False,2025,7,428.082,452.089,30478.075,-70.267,357.815,-94.274,-20.853,-0.231,-0.309
+revenue,Corporate Income Taxes,Corporate Income Taxes,2020-01-01,False,True,2026,7,384.913,381.415,32247.000,-99.318,285.595,-95.820,-25.122,-0.308,-0.297
+revenue,Corporate Income Taxes,Corporate Income Taxes,2020-03-01,True,False,2026,7,384.913,381.415,32247.000,-99.318,285.595,-95.820,-25.122,-0.308,-0.297
 revenue,Corporate Income Taxes,Corporate Income Taxes,1992-01-01,False,True,1999,8,147.684,184.680,9479.625,2.360,150.044,-34.636,-18.755,0.025,-0.365
 revenue,Corporate Income Taxes,Corporate Income Taxes,1993-01-01,False,True,2000,8,152.638,207.289,10117.075,2.802,155.440,-51.849,-25.013,0.028,-0.512
 revenue,Corporate Income Taxes,Corporate Income Taxes,1993-03-01,True,False,2000,8,152.638,207.289,10117.075,2.802,155.440,-51.849,-25.013,0.028,-0.512
@@ -2417,6 +2485,8 @@ revenue,Corporate Income Taxes,Corporate Income Taxes,2017-01-01,False,True,2024
 revenue,Corporate Income Taxes,Corporate Income Taxes,2017-06-01,True,False,2024,8,405.058,529.867,29014.700,31.644,436.702,-93.165,-17.583,0.109,-0.321
 revenue,Corporate Income Taxes,Corporate Income Taxes,2018-04-01,False,True,2025,8,446.538,452.089,30478.075,-70.268,376.270,-75.819,-16.771,-0.231,-0.249
 revenue,Corporate Income Taxes,Corporate Income Taxes,2018-05-01,True,False,2025,8,446.538,452.089,30478.075,-70.268,376.270,-75.819,-16.771,-0.231,-0.249
+revenue,Corporate Income Taxes,Corporate Income Taxes,2019-01-01,False,True,2026,8,427.453,381.415,32247.000,-99.305,328.148,-53.267,-13.966,-0.308,-0.165
+revenue,Corporate Income Taxes,Corporate Income Taxes,2019-05-01,True,False,2026,8,427.453,381.415,32247.000,-99.305,328.148,-53.267,-13.966,-0.308,-0.165
 revenue,Corporate Income Taxes,Corporate Income Taxes,1992-01-01,False,True,2000,9,154.735,207.289,10117.075,2.802,157.537,-49.752,-24.001,0.028,-0.492
 revenue,Corporate Income Taxes,Corporate Income Taxes,1993-01-01,False,True,2001,9,156.414,151.075,10525.725,-33.164,123.250,-27.825,-18.418,-0.315,-0.264
 revenue,Corporate Income Taxes,Corporate Income Taxes,1993-03-01,True,False,2001,9,156.414,151.075,10525.725,-33.164,123.250,-27.825,-18.418,-0.315,-0.264
@@ -2463,6 +2533,8 @@ revenue,Corporate Income Taxes,Corporate Income Taxes,2016-01-01,False,True,2024
 revenue,Corporate Income Taxes,Corporate Income Taxes,2016-03-01,True,False,2024,9,416.723,529.867,29014.700,31.644,448.367,-81.500,-15.381,0.109,-0.281
 revenue,Corporate Income Taxes,Corporate Income Taxes,2017-01-01,False,True,2025,9,407.818,452.089,30478.075,-56.139,351.679,-100.410,-22.210,-0.184,-0.329
 revenue,Corporate Income Taxes,Corporate Income Taxes,2017-06-01,True,False,2025,9,415.581,452.089,30478.075,-56.139,359.442,-92.647,-20.493,-0.184,-0.304
+revenue,Corporate Income Taxes,Corporate Income Taxes,2018-04-01,False,True,2026,9,449.047,381.415,32247.000,-99.306,349.741,-31.674,-8.304,-0.308,-0.098
+revenue,Corporate Income Taxes,Corporate Income Taxes,2018-05-01,True,False,2026,9,449.047,381.415,32247.000,-99.306,349.741,-31.674,-8.304,-0.308,-0.098
 revenue,Corporate Income Taxes,Corporate Income Taxes,1992-01-01,False,True,2001,10,161.787,151.075,10525.725,-33.164,128.623,-22.452,-14.861,-0.315,-0.213
 revenue,Corporate Income Taxes,Corporate Income Taxes,1993-01-01,False,True,2002,10,159.866,148.044,10828.875,-1.015,158.851,10.807,7.300,-0.009,0.100
 revenue,Corporate Income Taxes,Corporate Income Taxes,1993-03-01,True,False,2002,10,159.866,148.044,10828.875,-1.015,158.851,10.807,7.300,-0.009,0.100
@@ -2507,6 +2579,8 @@ revenue,Corporate Income Taxes,Corporate Income Taxes,2015-01-01,False,True,2024
 revenue,Corporate Income Taxes,Corporate Income Taxes,2015-03-01,True,False,2024,10,488.431,529.867,29014.700,8.877,497.308,-32.559,-6.145,0.031,-0.112
 revenue,Corporate Income Taxes,Corporate Income Taxes,2016-01-01,False,True,2025,10,421.007,452.089,30478.075,-56.138,364.869,-87.220,-19.293,-0.184,-0.286
 revenue,Corporate Income Taxes,Corporate Income Taxes,2016-03-01,True,False,2025,10,428.567,452.089,30478.075,-56.139,372.428,-79.661,-17.621,-0.184,-0.261
+revenue,Corporate Income Taxes,Corporate Income Taxes,2017-01-01,False,True,2026,10,422.236,381.415,32247.000,-108.339,313.897,-67.518,-17.702,-0.336,-0.209
+revenue,Corporate Income Taxes,Corporate Income Taxes,2017-06-01,True,False,2026,10,427.951,381.415,32247.000,-108.339,319.612,-61.803,-16.204,-0.336,-0.192
 revenue,Corporate Income Taxes,Corporate Income Taxes,1992-01-01,False,True,2002,11,168.838,148.044,10828.875,-1.015,167.823,19.779,13.360,-0.009,0.183
 revenue,Corporate Income Taxes,Corporate Income Taxes,1993-01-01,False,True,2003,11,163.683,131.778,11278.750,-42.172,121.511,-10.267,-7.791,-0.374,-0.091
 revenue,Corporate Income Taxes,Corporate Income Taxes,1993-03-01,True,False,2003,11,163.683,131.778,11278.750,-42.172,121.511,-10.267,-7.791,-0.374,-0.091
@@ -2549,6 +2623,8 @@ revenue,Corporate Income Taxes,Corporate Income Taxes,2014-02-01,False,True,2024
 revenue,Corporate Income Taxes,Corporate Income Taxes,2014-04-01,True,False,2024,11,487.327,529.867,29014.700,4.398,491.725,-38.142,-7.198,0.015,-0.131
 revenue,Corporate Income Taxes,Corporate Income Taxes,2015-01-01,False,True,2025,11,505.592,452.089,30478.075,-84.469,421.123,-30.966,-6.850,-0.277,-0.102
 revenue,Corporate Income Taxes,Corporate Income Taxes,2015-03-01,True,False,2025,11,505.592,452.089,30478.075,-84.469,421.123,-30.966,-6.850,-0.277,-0.102
+revenue,Corporate Income Taxes,Corporate Income Taxes,2016-01-01,False,True,2026,11,434.118,381.415,32247.000,-108.338,325.780,-55.635,-14.586,-0.336,-0.173
+revenue,Corporate Income Taxes,Corporate Income Taxes,2016-03-01,True,False,2026,11,443.639,381.415,32247.000,-108.339,335.300,-46.115,-12.091,-0.336,-0.143
 revenue,Customs Duties,Customs Duties,1982-02-01,False,True,1982,1,8.800,8.854,3313.350,0.000,8.800,-0.054,-0.610,0.000,-0.002
 revenue,Customs Duties,Customs Duties,1983-02-01,False,True,1983,1,9.400,8.655,3536.000,0.000,9.400,0.745,8.608,0.000,0.021
 revenue,Customs Duties,Customs Duties,1984-02-01,True,True,1984,1,10.200,11.370,3949.175,0.000,10.200,-1.170,-10.290,0.000,-0.030
@@ -2620,6 +2696,7 @@ revenue,Customs Duties,Customs Duties,2023-05-01,True,False,2023,1,98.747,80.338
 revenue,Customs Duties,Customs Duties,2024-02-01,False,True,2024,1,79.610,77.036,29014.700,0.000,79.610,2.574,3.341,0.000,0.009
 revenue,Customs Duties,Customs Duties,2024-06-01,True,False,2024,1,73.379,77.036,29014.700,0.000,73.379,-3.657,-4.747,0.000,-0.013
 revenue,Customs Duties,Customs Duties,2025-01-01,True,True,2025,1,80.454,194.866,30478.075,0.000,80.454,-114.412,-58.713,0.000,-0.375
+revenue,Customs Duties,Customs Duties,2026-02-01,True,True,2026,1,418.388,173.219,32247.000,-0.270,418.118,244.899,141.381,-0.001,0.759
 revenue,Customs Duties,Customs Duties,1982-02-01,False,True,1983,2,9.100,8.655,3536.000,0.000,9.100,0.445,5.142,0.000,0.013
 revenue,Customs Duties,Customs Duties,1983-02-01,False,True,1984,2,9.700,11.370,3949.175,0.000,9.700,-1.670,-14.688,0.000,-0.042
 revenue,Customs Duties,Customs Duties,1984-02-01,True,True,1985,2,11.300,12.079,4265.125,-0.244,11.056,-1.023,-8.469,-0.006,-0.024
@@ -2690,6 +2767,7 @@ revenue,Customs Duties,Customs Duties,2023-02-01,False,True,2024,2,96.874,77.036
 revenue,Customs Duties,Customs Duties,2023-05-01,True,False,2024,2,96.874,77.036,29014.700,0.000,96.874,19.838,25.752,0.000,0.068
 revenue,Customs Duties,Customs Duties,2024-02-01,False,True,2025,2,82.943,194.866,30478.075,0.000,82.943,-111.923,-57.436,0.000,-0.367
 revenue,Customs Duties,Customs Duties,2024-06-01,True,False,2025,2,76.187,194.866,30478.075,0.000,76.187,-118.679,-60.903,0.000,-0.389
+revenue,Customs Duties,Customs Duties,2025-01-01,True,True,2026,2,83.642,173.219,32247.000,-0.270,83.372,-89.847,-51.869,-0.001,-0.279
 revenue,Customs Duties,Customs Duties,1982-02-01,False,True,1984,3,9.400,11.370,3949.175,0.000,9.400,-1.970,-17.326,0.000,-0.050
 revenue,Customs Duties,Customs Duties,1983-02-01,False,True,1985,3,10.000,12.079,4265.125,-0.244,9.756,-2.323,-19.232,-0.006,-0.054
 revenue,Customs Duties,Customs Duties,1984-02-01,True,True,1986,3,11.600,13.327,4526.250,-0.327,11.273,-2.054,-15.412,-0.007,-0.045
@@ -2758,6 +2836,8 @@ revenue,Customs Duties,Customs Duties,2021-07-01,True,False,2023,3,88.951,80.338
 revenue,Customs Duties,Customs Duties,2022-05-01,True,True,2024,3,100.393,77.036,29014.700,0.000,100.393,23.357,30.320,0.000,0.081
 revenue,Customs Duties,Customs Duties,2023-02-01,False,True,2025,3,98.478,194.866,30478.075,0.000,98.478,-96.388,-49.464,0.000,-0.316
 revenue,Customs Duties,Customs Duties,2023-05-01,True,False,2025,3,98.478,194.866,30478.075,0.000,98.478,-96.388,-49.464,0.000,-0.316
+revenue,Customs Duties,Customs Duties,2024-02-01,False,True,2026,3,87.138,173.219,32247.000,-0.270,86.868,-86.351,-49.851,-0.001,-0.268
+revenue,Customs Duties,Customs Duties,2024-06-01,True,False,2026,3,79.779,173.219,32247.000,-0.270,79.509,-93.710,-54.099,-0.001,-0.291
 revenue,Customs Duties,Customs Duties,1982-02-01,False,True,1985,4,9.700,12.079,4265.125,-0.244,9.456,-2.623,-21.715,-0.006,-0.061
 revenue,Customs Duties,Customs Duties,1983-02-01,False,True,1986,4,10.300,13.327,4526.250,-0.327,9.973,-3.354,-25.167,-0.007,-0.074
 revenue,Customs Duties,Customs Duties,1984-02-01,True,True,1987,4,11.800,15.085,4767.650,0.120,11.920,-3.165,-20.981,0.003,-0.066
@@ -2824,6 +2904,8 @@ revenue,Customs Duties,Customs Duties,2020-03-01,True,False,2023,4,97.744,80.338
 revenue,Customs Duties,Customs Duties,2021-02-01,False,True,2024,4,92.218,77.036,29014.700,0.199,92.417,15.381,19.966,0.001,0.053
 revenue,Customs Duties,Customs Duties,2021-07-01,True,False,2024,4,89.777,77.036,29014.700,0.199,89.976,12.940,16.797,0.001,0.045
 revenue,Customs Duties,Customs Duties,2022-05-01,True,True,2025,4,100.893,194.866,30478.075,0.000,100.893,-93.973,-48.224,0.000,-0.308
+revenue,Customs Duties,Customs Duties,2023-02-01,False,True,2026,4,101.000,173.219,32247.000,-0.270,100.730,-72.489,-41.848,-0.001,-0.225
+revenue,Customs Duties,Customs Duties,2023-05-01,True,False,2026,4,101.000,173.219,32247.000,-0.270,100.730,-72.489,-41.848,-0.001,-0.225
 revenue,Customs Duties,Customs Duties,1982-02-01,False,True,1986,5,10.000,13.327,4526.250,-0.327,9.673,-3.654,-27.418,-0.007,-0.081
 revenue,Customs Duties,Customs Duties,1983-02-01,False,True,1987,5,10.600,15.085,4767.650,0.120,10.720,-4.365,-28.936,0.003,-0.092
 revenue,Customs Duties,Customs Duties,1984-02-01,True,True,1988,5,12.200,16.198,5138.550,-0.509,11.691,-4.507,-27.824,-0.010,-0.088
@@ -2889,6 +2971,7 @@ revenue,Customs Duties,Customs Duties,2020-01-01,False,True,2024,5,99.872,77.036
 revenue,Customs Duties,Customs Duties,2020-03-01,True,False,2024,5,100.232,77.036,29014.700,0.376,100.608,23.572,30.599,0.001,0.081
 revenue,Customs Duties,Customs Duties,2021-02-01,False,True,2025,5,94.711,194.866,30478.075,0.186,94.897,-99.969,-51.301,0.001,-0.328
 revenue,Customs Duties,Customs Duties,2021-07-01,True,False,2025,5,90.485,194.866,30478.075,0.186,90.671,-104.195,-53.470,0.001,-0.342
+revenue,Customs Duties,Customs Duties,2022-05-01,True,True,2026,5,101.920,173.219,32247.000,-0.270,101.650,-71.569,-41.317,-0.001,-0.222
 revenue,Customs Duties,Customs Duties,1982-02-01,False,True,1987,6,10.300,15.085,4767.650,0.120,10.420,-4.665,-30.925,0.003,-0.098
 revenue,Customs Duties,Customs Duties,1983-02-01,False,True,1988,6,10.900,16.198,5138.550,-0.509,10.391,-5.807,-35.850,-0.010,-0.113
 revenue,Customs Duties,Customs Duties,1984-02-01,True,True,1989,6,12.800,16.334,5554.675,-0.992,11.808,-4.526,-27.709,-0.018,-0.081
@@ -2952,6 +3035,8 @@ revenue,Customs Duties,Customs Duties,2019-01-01,False,True,2024,6,90.412,77.036
 revenue,Customs Duties,Customs Duties,2019-05-01,True,False,2024,6,90.412,77.036,29014.700,0.736,91.148,14.112,18.319,0.003,0.049
 revenue,Customs Duties,Customs Duties,2020-01-01,False,True,2025,6,101.674,194.866,30478.075,0.861,102.535,-92.331,-47.382,0.003,-0.303
 revenue,Customs Duties,Customs Duties,2020-03-01,True,False,2025,6,102.124,194.866,30478.075,0.411,102.535,-92.331,-47.382,0.001,-0.303
+revenue,Customs Duties,Customs Duties,2021-02-01,False,True,2026,6,97.119,173.219,32247.000,-0.095,97.024,-76.195,-43.988,-0.000,-0.236
+revenue,Customs Duties,Customs Duties,2021-07-01,True,False,2026,6,91.531,173.219,32247.000,-0.095,91.436,-81.783,-47.214,-0.000,-0.254
 revenue,Customs Duties,Customs Duties,1992-01-01,False,True,1998,7,24.933,18.297,8930.800,-5.341,19.592,1.295,7.078,-0.060,0.015
 revenue,Customs Duties,Customs Duties,1993-01-01,False,True,1999,7,26.161,18.336,9479.625,-5.295,20.866,2.530,13.798,-0.056,0.027
 revenue,Customs Duties,Customs Duties,1993-03-01,True,False,1999,7,26.161,18.336,9479.625,-5.295,20.866,2.530,13.798,-0.056,0.027
@@ -3002,6 +3087,8 @@ revenue,Customs Duties,Customs Duties,2018-04-01,False,True,2024,7,50.783,77.036
 revenue,Customs Duties,Customs Duties,2018-05-01,True,False,2024,7,50.783,77.036,29014.700,0.736,51.519,-25.517,-33.123,0.003,-0.088
 revenue,Customs Duties,Customs Duties,2019-01-01,False,True,2025,7,93.321,194.866,30478.075,0.861,94.182,-100.684,-51.668,0.003,-0.330
 revenue,Customs Duties,Customs Duties,2019-05-01,True,False,2025,7,93.321,194.866,30478.075,0.861,94.182,-100.684,-51.668,0.003,-0.330
+revenue,Customs Duties,Customs Duties,2020-01-01,False,True,2026,7,104.273,173.219,32247.000,0.623,104.896,-68.323,-39.443,0.002,-0.212
+revenue,Customs Duties,Customs Duties,2020-03-01,True,False,2026,7,104.733,173.219,32247.000,0.163,104.896,-68.323,-39.443,0.001,-0.212
 revenue,Customs Duties,Customs Duties,1992-01-01,False,True,1999,8,26.267,18.336,9479.625,-5.295,20.972,2.636,14.376,-0.056,0.028
 revenue,Customs Duties,Customs Duties,1993-01-01,False,True,2000,8,27.531,19.914,10117.075,-0.628,26.903,6.989,35.096,-0.006,0.069
 revenue,Customs Duties,Customs Duties,1993-03-01,True,False,2000,8,27.531,19.914,10117.075,-0.628,26.903,6.989,35.096,-0.006,0.069
@@ -3050,6 +3137,8 @@ revenue,Customs Duties,Customs Duties,2017-01-01,False,True,2024,8,47.857,77.036
 revenue,Customs Duties,Customs Duties,2017-06-01,True,False,2024,8,49.461,77.036,29014.700,0.736,50.197,-26.839,-34.840,0.003,-0.093
 revenue,Customs Duties,Customs Duties,2018-04-01,False,True,2025,8,52.355,194.866,30478.075,0.861,53.216,-141.650,-72.691,0.003,-0.465
 revenue,Customs Duties,Customs Duties,2018-05-01,True,False,2025,8,52.355,194.866,30478.075,0.861,53.216,-141.650,-72.691,0.003,-0.465
+revenue,Customs Duties,Customs Duties,2019-01-01,False,True,2026,8,96.849,173.219,32247.000,0.623,97.472,-75.747,-43.729,0.002,-0.235
+revenue,Customs Duties,Customs Duties,2019-05-01,True,False,2026,8,96.849,173.219,32247.000,0.623,97.472,-75.747,-43.729,0.002,-0.235
 revenue,Customs Duties,Customs Duties,1992-01-01,False,True,2000,9,27.673,19.914,10117.075,-0.628,27.045,7.131,35.809,-0.006,0.070
 revenue,Customs Duties,Customs Duties,1993-01-01,False,True,2001,9,28.892,19.369,10525.725,-1.114,27.778,8.409,43.415,-0.011,0.080
 revenue,Customs Duties,Customs Duties,1993-03-01,True,False,2001,9,28.892,19.369,10525.725,-1.114,27.778,8.409,43.415,-0.011,0.080
@@ -3096,6 +3185,8 @@ revenue,Customs Duties,Customs Duties,2016-01-01,False,True,2024,9,51.307,77.036
 revenue,Customs Duties,Customs Duties,2016-03-01,True,False,2024,9,51.417,77.036,29014.700,0.736,52.153,-24.883,-32.300,0.003,-0.086
 revenue,Customs Duties,Customs Duties,2017-01-01,False,True,2025,9,49.927,194.866,30478.075,0.861,50.788,-144.078,-73.937,0.003,-0.473
 revenue,Customs Duties,Customs Duties,2017-06-01,True,False,2025,9,51.808,194.866,30478.075,0.861,52.669,-142.197,-72.972,0.003,-0.467
+revenue,Customs Duties,Customs Duties,2018-04-01,False,True,2026,9,54.476,173.219,32247.000,0.623,55.099,-118.120,-68.191,0.002,-0.366
+revenue,Customs Duties,Customs Duties,2018-05-01,True,False,2026,9,54.476,173.219,32247.000,0.623,55.099,-118.120,-68.191,0.002,-0.366
 revenue,Customs Duties,Customs Duties,1992-01-01,False,True,2001,10,29.154,19.369,10525.725,-1.114,28.040,8.671,44.767,-0.011,0.082
 revenue,Customs Duties,Customs Duties,1993-01-01,False,True,2002,10,30.336,18.602,10828.875,-1.305,29.031,10.429,56.064,-0.012,0.096
 revenue,Customs Duties,Customs Duties,1993-03-01,True,False,2002,10,30.336,18.602,10828.875,-1.305,29.031,10.429,56.064,-0.012,0.096
@@ -3140,6 +3231,8 @@ revenue,Customs Duties,Customs Duties,2015-01-01,False,True,2024,10,59.006,77.03
 revenue,Customs Duties,Customs Duties,2015-03-01,True,False,2024,10,59.006,77.036,29014.700,0.065,59.071,-17.965,-23.320,0.000,-0.062
 revenue,Customs Duties,Customs Duties,2016-01-01,False,True,2025,10,54.130,194.866,30478.075,0.829,54.959,-139.907,-71.797,0.003,-0.459
 revenue,Customs Duties,Customs Duties,2016-03-01,True,False,2025,10,54.271,194.866,30478.075,0.861,55.132,-139.734,-71.708,0.003,-0.458
+revenue,Customs Duties,Customs Duties,2017-01-01,False,True,2026,10,52.291,173.219,32247.000,0.623,52.914,-120.305,-69.453,0.002,-0.373
+revenue,Customs Duties,Customs Duties,2017-06-01,True,False,2026,10,54.695,173.219,32247.000,0.623,55.318,-117.901,-68.065,0.002,-0.366
 revenue,Customs Duties,Customs Duties,1992-01-01,False,True,2002,11,30.714,18.602,10828.875,-1.305,29.409,10.807,58.096,-0.012,0.100
 revenue,Customs Duties,Customs Duties,1993-01-01,False,True,2003,11,31.852,19.862,11278.750,-1.496,30.356,10.494,52.835,-0.013,0.093
 revenue,Customs Duties,Customs Duties,1993-03-01,True,False,2003,11,31.852,19.862,11278.750,-1.496,30.356,10.494,52.835,-0.013,0.093
@@ -3182,6 +3275,8 @@ revenue,Customs Duties,Customs Duties,2014-02-01,False,True,2024,11,60.323,77.03
 revenue,Customs Duties,Customs Duties,2014-04-01,True,False,2024,11,60.323,77.036,29014.700,0.065,60.388,-16.648,-21.611,0.000,-0.057
 revenue,Customs Duties,Customs Duties,2015-01-01,False,True,2025,11,62.741,194.866,30478.075,0.149,62.890,-131.976,-67.727,0.000,-0.433
 revenue,Customs Duties,Customs Duties,2015-03-01,True,False,2025,11,62.741,194.866,30478.075,0.149,62.890,-131.976,-67.727,0.000,-0.433
+revenue,Customs Duties,Customs Duties,2016-01-01,False,True,2026,11,57.813,173.219,32247.000,0.588,58.401,-114.818,-66.285,0.002,-0.356
+revenue,Customs Duties,Customs Duties,2016-03-01,True,False,2026,11,57.957,173.219,32247.000,0.623,58.580,-114.639,-66.182,0.002,-0.356
 revenue,Excise Taxes,Excise Taxes,1982-02-01,False,True,1982,1,41.000,36.311,3313.350,0.000,41.000,4.689,12.913,0.000,0.142
 revenue,Excise Taxes,Excise Taxes,1983-02-01,False,True,1983,1,37.000,35.300,3536.000,0.000,37.000,1.700,4.816,0.000,0.048
 revenue,Excise Taxes,Excise Taxes,1984-02-01,True,True,1984,1,37.700,37.361,3949.175,-0.400,37.300,-0.061,-0.163,-0.010,-0.002
@@ -3253,6 +3348,7 @@ revenue,Excise Taxes,Excise Taxes,2023-05-01,True,False,2023,1,90.506,75.802,274
 revenue,Excise Taxes,Excise Taxes,2024-02-01,False,True,2024,1,85.136,101.426,29014.700,0.000,85.136,-16.290,-16.061,0.000,-0.056
 revenue,Excise Taxes,Excise Taxes,2024-06-01,True,False,2024,1,89.162,101.426,29014.700,0.000,89.162,-12.264,-12.092,0.000,-0.042
 revenue,Excise Taxes,Excise Taxes,2025-01-01,True,True,2025,1,91.841,105.937,30478.075,-0.020,91.821,-14.116,-13.325,-0.000,-0.046
+revenue,Excise Taxes,Excise Taxes,2026-02-01,True,True,2026,1,108.344,105.995,32247.000,0.000,108.344,2.349,2.216,0.000,0.007
 revenue,Excise Taxes,Excise Taxes,1982-02-01,False,True,1983,2,40.000,35.300,3536.000,6.000,46.000,10.700,30.312,0.170,0.303
 revenue,Excise Taxes,Excise Taxes,1983-02-01,False,True,1984,2,41.000,37.361,3949.175,-0.400,40.600,3.239,8.669,-0.010,0.082
 revenue,Excise Taxes,Excise Taxes,1984-02-01,True,True,1985,2,37.600,35.992,4265.125,0.600,38.200,2.208,6.135,0.014,0.052
@@ -3323,6 +3419,7 @@ revenue,Excise Taxes,Excise Taxes,2023-02-01,False,True,2024,2,101.100,101.426,2
 revenue,Excise Taxes,Excise Taxes,2023-05-01,True,False,2024,2,101.100,101.426,29014.700,0.000,101.100,-0.326,-0.321,0.000,-0.001
 revenue,Excise Taxes,Excise Taxes,2024-02-01,False,True,2025,2,92.345,105.937,30478.075,-0.020,92.325,-13.612,-12.849,-0.000,-0.045
 revenue,Excise Taxes,Excise Taxes,2024-06-01,True,False,2025,2,96.433,105.937,30478.075,-0.020,96.413,-9.524,-8.990,-0.000,-0.031
+revenue,Excise Taxes,Excise Taxes,2025-01-01,True,True,2026,2,97.258,105.995,32247.000,0.589,97.847,-8.148,-7.687,0.002,-0.025
 revenue,Excise Taxes,Excise Taxes,1982-02-01,False,True,1984,3,40.000,37.361,3949.175,8.600,48.600,11.239,30.082,0.218,0.285
 revenue,Excise Taxes,Excise Taxes,1983-02-01,False,True,1985,3,42.000,35.992,4265.125,0.600,42.600,6.608,18.360,0.014,0.155
 revenue,Excise Taxes,Excise Taxes,1984-02-01,True,True,1986,3,32.700,32.919,4526.250,4.011,36.711,3.792,11.519,0.089,0.084
@@ -3391,6 +3488,8 @@ revenue,Excise Taxes,Excise Taxes,2021-07-01,True,False,2023,3,87.538,75.802,274
 revenue,Excise Taxes,Excise Taxes,2022-05-01,True,True,2024,3,93.706,101.426,29014.700,9.485,103.191,1.765,1.740,0.033,0.006
 revenue,Excise Taxes,Excise Taxes,2023-02-01,False,True,2025,3,100.248,105.937,30478.075,-0.020,100.228,-5.709,-5.389,-0.000,-0.019
 revenue,Excise Taxes,Excise Taxes,2023-05-01,True,False,2025,3,100.248,105.937,30478.075,-0.020,100.228,-5.709,-5.389,-0.000,-0.019
+revenue,Excise Taxes,Excise Taxes,2024-02-01,False,True,2026,3,96.718,105.995,32247.000,0.589,97.307,-8.688,-8.197,0.002,-0.027
+revenue,Excise Taxes,Excise Taxes,2024-06-01,True,False,2026,3,98.984,105.995,32247.000,0.589,99.573,-6.422,-6.059,0.002,-0.020
 revenue,Excise Taxes,Excise Taxes,1982-02-01,False,True,1985,4,40.000,35.992,4265.125,10.600,50.600,14.608,40.587,0.249,0.342
 revenue,Excise Taxes,Excise Taxes,1983-02-01,False,True,1986,4,36.000,32.919,4526.250,4.011,40.011,7.092,21.544,0.089,0.157
 revenue,Excise Taxes,Excise Taxes,1984-02-01,True,True,1987,4,31.900,32.457,4767.650,6.904,38.804,6.347,19.555,0.145,0.133
@@ -3457,6 +3556,8 @@ revenue,Excise Taxes,Excise Taxes,2020-03-01,True,False,2023,4,90.882,75.802,274
 revenue,Excise Taxes,Excise Taxes,2021-02-01,False,True,2024,4,90.107,101.426,29014.700,11.428,101.535,0.109,0.107,0.039,0.000
 revenue,Excise Taxes,Excise Taxes,2021-07-01,True,False,2024,4,91.194,101.426,29014.700,11.428,102.622,1.196,1.179,0.039,0.004
 revenue,Excise Taxes,Excise Taxes,2022-05-01,True,True,2025,4,92.660,105.937,30478.075,9.705,102.365,-3.572,-3.372,0.032,-0.012
+revenue,Excise Taxes,Excise Taxes,2023-02-01,False,True,2026,4,100.895,105.995,32247.000,0.589,101.484,-4.511,-4.256,0.002,-0.014
+revenue,Excise Taxes,Excise Taxes,2023-05-01,True,False,2026,4,100.895,105.995,32247.000,0.589,101.484,-4.511,-4.256,0.002,-0.014
 revenue,Excise Taxes,Excise Taxes,1982-02-01,False,True,1986,5,40.000,32.919,4526.250,10.011,50.011,17.092,51.921,0.221,0.378
 revenue,Excise Taxes,Excise Taxes,1983-02-01,False,True,1987,5,35.000,32.457,4767.650,6.904,41.904,9.447,29.106,0.145,0.198
 revenue,Excise Taxes,Excise Taxes,1984-02-01,True,True,1988,5,32.500,35.227,5138.550,7.971,40.471,5.244,14.886,0.155,0.102
@@ -3522,6 +3623,7 @@ revenue,Excise Taxes,Excise Taxes,2020-01-01,False,True,2024,5,91.380,101.426,29
 revenue,Excise Taxes,Excise Taxes,2020-03-01,True,False,2024,5,91.380,101.426,29014.700,10.342,101.722,0.296,0.292,0.036,0.001
 revenue,Excise Taxes,Excise Taxes,2021-02-01,False,True,2025,5,89.606,105.937,30478.075,11.701,101.307,-4.630,-4.371,0.038,-0.015
 revenue,Excise Taxes,Excise Taxes,2021-07-01,True,False,2025,5,90.524,105.937,30478.075,11.701,102.225,-3.712,-3.504,0.038,-0.012
+revenue,Excise Taxes,Excise Taxes,2022-05-01,True,True,2026,5,92.604,105.995,32247.000,10.864,103.468,-2.527,-2.384,0.034,-0.008
 revenue,Excise Taxes,Excise Taxes,1982-02-01,False,True,1987,6,39.000,32.457,4767.650,12.904,51.904,19.447,59.916,0.271,0.408
 revenue,Excise Taxes,Excise Taxes,1983-02-01,False,True,1988,6,36.000,35.227,5138.550,7.971,43.971,8.744,24.822,0.155,0.170
 revenue,Excise Taxes,Excise Taxes,1984-02-01,True,True,1989,6,33.200,34.386,5554.675,7.651,40.851,6.465,18.801,0.138,0.116
@@ -3585,6 +3687,8 @@ revenue,Excise Taxes,Excise Taxes,2019-01-01,False,True,2024,6,133.185,101.426,2
 revenue,Excise Taxes,Excise Taxes,2019-05-01,True,False,2024,6,136.392,101.426,29014.700,-22.457,113.935,12.509,12.333,-0.077,0.043
 revenue,Excise Taxes,Excise Taxes,2020-01-01,False,True,2025,6,91.861,105.937,30478.075,10.508,102.369,-3.568,-3.368,0.034,-0.012
 revenue,Excise Taxes,Excise Taxes,2020-03-01,True,False,2025,6,91.861,105.937,30478.075,10.508,102.369,-3.568,-3.368,0.034,-0.012
+revenue,Excise Taxes,Excise Taxes,2021-02-01,False,True,2026,6,90.134,105.995,32247.000,12.913,103.047,-2.948,-2.781,0.040,-0.009
+revenue,Excise Taxes,Excise Taxes,2021-07-01,True,False,2026,6,90.995,105.995,32247.000,12.913,103.908,-2.087,-1.969,0.040,-0.006
 revenue,Excise Taxes,Excise Taxes,1992-01-01,False,True,1998,7,50.969,57.673,8930.800,11.492,62.461,4.788,8.302,0.129,0.054
 revenue,Excise Taxes,Excise Taxes,1993-01-01,False,True,1999,7,48.964,70.414,9479.625,16.025,64.989,-5.425,-7.704,0.169,-0.057
 revenue,Excise Taxes,Excise Taxes,1993-03-01,True,False,1999,7,48.964,70.414,9479.625,16.025,64.989,-5.425,-7.704,0.169,-0.057
@@ -3635,6 +3739,8 @@ revenue,Excise Taxes,Excise Taxes,2018-04-01,False,True,2024,7,118.898,101.426,2
 revenue,Excise Taxes,Excise Taxes,2018-05-01,True,False,2024,7,118.973,101.426,29014.700,-22.457,96.516,-4.910,-4.841,-0.077,-0.017
 revenue,Excise Taxes,Excise Taxes,2019-01-01,False,True,2025,7,123.136,105.937,30478.075,-24.948,98.188,-7.749,-7.315,-0.082,-0.025
 revenue,Excise Taxes,Excise Taxes,2019-05-01,True,False,2025,7,127.066,105.937,30478.075,-24.948,102.118,-3.819,-3.605,-0.082,-0.013
+revenue,Excise Taxes,Excise Taxes,2020-01-01,False,True,2026,7,92.461,105.995,32247.000,11.595,104.056,-1.939,-1.829,0.036,-0.006
+revenue,Excise Taxes,Excise Taxes,2020-03-01,True,False,2026,7,92.461,105.995,32247.000,11.595,104.056,-1.939,-1.829,0.036,-0.006
 revenue,Excise Taxes,Excise Taxes,1992-01-01,False,True,1999,8,52.298,70.414,9479.625,16.025,68.323,-2.091,-2.970,0.169,-0.022
 revenue,Excise Taxes,Excise Taxes,1993-01-01,False,True,2000,8,49.207,68.865,10117.075,10.783,59.990,-8.875,-12.888,0.107,-0.088
 revenue,Excise Taxes,Excise Taxes,1993-03-01,True,False,2000,8,49.207,68.865,10117.075,10.783,59.990,-8.875,-12.888,0.107,-0.088
@@ -3683,6 +3789,8 @@ revenue,Excise Taxes,Excise Taxes,2017-01-01,False,True,2024,8,113.899,101.426,2
 revenue,Excise Taxes,Excise Taxes,2017-06-01,True,False,2024,8,115.327,101.426,29014.700,-21.926,93.401,-8.025,-7.912,-0.076,-0.028
 revenue,Excise Taxes,Excise Taxes,2018-04-01,False,True,2025,8,120.857,105.937,30478.075,-24.948,95.909,-10.028,-9.466,-0.082,-0.033
 revenue,Excise Taxes,Excise Taxes,2018-05-01,True,False,2025,8,120.983,105.937,30478.075,-24.948,96.035,-9.902,-9.347,-0.082,-0.032
+revenue,Excise Taxes,Excise Taxes,2019-01-01,False,True,2026,8,126.624,105.995,32247.000,-26.672,99.952,-6.043,-5.701,-0.083,-0.019
+revenue,Excise Taxes,Excise Taxes,2019-05-01,True,False,2026,8,131.301,105.995,32247.000,-26.672,104.629,-1.366,-1.289,-0.083,-0.004
 revenue,Excise Taxes,Excise Taxes,1992-01-01,False,True,2000,9,52.738,68.865,10117.075,10.783,63.521,-5.344,-7.760,0.107,-0.053
 revenue,Excise Taxes,Excise Taxes,1993-01-01,False,True,2001,9,49.936,66.232,10525.725,12.316,62.252,-3.980,-6.009,0.117,-0.038
 revenue,Excise Taxes,Excise Taxes,1993-03-01,True,False,2001,9,49.936,66.232,10525.725,12.316,62.252,-3.980,-6.009,0.117,-0.038
@@ -3729,6 +3837,8 @@ revenue,Excise Taxes,Excise Taxes,2016-01-01,False,True,2024,9,116.021,101.426,2
 revenue,Excise Taxes,Excise Taxes,2016-03-01,True,False,2024,9,115.706,101.426,29014.700,-21.926,93.780,-7.646,-7.539,-0.076,-0.026
 revenue,Excise Taxes,Excise Taxes,2017-01-01,False,True,2025,9,115.893,105.937,30478.075,-24.417,91.476,-14.461,-13.651,-0.080,-0.047
 revenue,Excise Taxes,Excise Taxes,2017-06-01,True,False,2025,9,117.336,105.937,30478.075,-24.417,92.919,-13.018,-12.288,-0.080,-0.043
+revenue,Excise Taxes,Excise Taxes,2018-04-01,False,True,2026,9,123.282,105.995,32247.000,-26.672,96.610,-9.385,-8.854,-0.083,-0.029
+revenue,Excise Taxes,Excise Taxes,2018-05-01,True,False,2026,9,122.954,105.995,32247.000,-26.672,96.282,-9.713,-9.164,-0.083,-0.030
 revenue,Excise Taxes,Excise Taxes,1992-01-01,False,True,2001,10,53.716,66.232,10525.725,12.316,66.032,-0.200,-0.302,0.117,-0.002
 revenue,Excise Taxes,Excise Taxes,1993-01-01,False,True,2002,10,50.935,66.989,10828.875,14.729,65.664,-1.325,-1.978,0.136,-0.012
 revenue,Excise Taxes,Excise Taxes,1993-03-01,True,False,2002,10,50.935,66.989,10828.875,14.729,65.664,-1.325,-1.978,0.136,-0.012
@@ -3773,6 +3883,8 @@ revenue,Excise Taxes,Excise Taxes,2015-01-01,False,True,2024,10,116.848,101.426,
 revenue,Excise Taxes,Excise Taxes,2015-03-01,True,False,2024,10,114.994,101.426,29014.700,-21.944,93.050,-8.376,-8.258,-0.076,-0.029
 revenue,Excise Taxes,Excise Taxes,2016-01-01,False,True,2025,10,117.975,105.937,30478.075,-24.417,93.558,-12.379,-11.685,-0.080,-0.041
 revenue,Excise Taxes,Excise Taxes,2016-03-01,True,False,2025,10,117.582,105.937,30478.075,-24.417,93.165,-12.772,-12.056,-0.080,-0.042
+revenue,Excise Taxes,Excise Taxes,2017-01-01,False,True,2026,10,117.999,105.995,32247.000,-26.141,91.858,-14.137,-13.337,-0.081,-0.044
+revenue,Excise Taxes,Excise Taxes,2017-06-01,True,False,2026,10,119.454,105.995,32247.000,-26.141,93.313,-12.682,-11.965,-0.081,-0.039
 revenue,Excise Taxes,Excise Taxes,1992-01-01,False,True,2002,11,55.008,66.989,10828.875,14.729,69.737,2.748,4.102,0.136,0.025
 revenue,Excise Taxes,Excise Taxes,1993-01-01,False,True,2003,11,51.954,67.524,11278.750,14.404,66.358,-1.166,-1.727,0.128,-0.010
 revenue,Excise Taxes,Excise Taxes,1993-03-01,True,False,2003,11,51.954,67.524,11278.750,14.404,66.358,-1.166,-1.727,0.128,-0.010
@@ -3815,6 +3927,8 @@ revenue,Excise Taxes,Excise Taxes,2014-02-01,False,True,2024,11,119.775,101.426,
 revenue,Excise Taxes,Excise Taxes,2014-04-01,True,False,2024,11,120.411,101.426,29014.700,-21.613,98.798,-2.628,-2.591,-0.074,-0.009
 revenue,Excise Taxes,Excise Taxes,2015-01-01,False,True,2025,11,118.992,105.937,30478.075,-24.436,94.556,-11.381,-10.743,-0.080,-0.037
 revenue,Excise Taxes,Excise Taxes,2015-03-01,True,False,2025,11,116.195,105.937,30478.075,-24.436,91.759,-14.178,-13.383,-0.080,-0.047
+revenue,Excise Taxes,Excise Taxes,2016-01-01,False,True,2026,11,120.130,105.995,32247.000,-26.141,93.989,-12.006,-11.327,-0.081,-0.037
+revenue,Excise Taxes,Excise Taxes,2016-03-01,True,False,2026,11,119.576,105.995,32247.000,-26.141,93.435,-12.560,-11.850,-0.081,-0.039
 revenue,Estate and Gift Taxes,Estate and Gift Taxes,1982-02-01,False,True,1982,1,6.800,7.991,3313.350,0.000,6.800,-1.191,-14.904,0.000,-0.036
 revenue,Estate and Gift Taxes,Estate and Gift Taxes,1983-02-01,False,True,1983,1,6.400,6.053,3536.000,0.000,6.400,0.347,5.733,0.000,0.010
 revenue,Estate and Gift Taxes,Estate and Gift Taxes,1984-02-01,True,True,1984,1,5.900,6.010,3949.175,0.000,5.900,-0.110,-1.830,0.000,-0.003
@@ -3886,6 +4000,7 @@ revenue,Estate and Gift Taxes,Estate and Gift Taxes,2023-05-01,True,False,2023,1
 revenue,Estate and Gift Taxes,Estate and Gift Taxes,2024-02-01,False,True,2024,1,33.031,31.616,29014.700,0.000,33.031,1.415,4.476,0.000,0.005
 revenue,Estate and Gift Taxes,Estate and Gift Taxes,2024-06-01,True,False,2024,1,32.367,31.616,29014.700,0.000,32.367,0.751,2.375,0.000,0.003
 revenue,Estate and Gift Taxes,Estate and Gift Taxes,2025-01-01,True,True,2025,1,36.666,29.462,30478.075,0.000,36.666,7.204,24.452,0.000,0.024
+revenue,Estate and Gift Taxes,Estate and Gift Taxes,2026-02-01,True,True,2026,1,36.405,38.720,32247.000,0.000,36.405,-2.315,-5.979,0.000,-0.007
 revenue,Estate and Gift Taxes,Estate and Gift Taxes,1982-02-01,False,True,1983,2,6.400,6.053,3536.000,0.000,6.400,0.347,5.733,0.000,0.010
 revenue,Estate and Gift Taxes,Estate and Gift Taxes,1983-02-01,False,True,1984,2,6.000,6.010,3949.175,0.000,6.000,-0.010,-0.166,0.000,-0.000
 revenue,Estate and Gift Taxes,Estate and Gift Taxes,1984-02-01,True,True,1985,2,5.600,6.422,4265.125,0.000,5.600,-0.822,-12.800,0.000,-0.019
@@ -3956,6 +4071,7 @@ revenue,Estate and Gift Taxes,Estate and Gift Taxes,2023-02-01,False,True,2024,2
 revenue,Estate and Gift Taxes,Estate and Gift Taxes,2023-05-01,True,False,2024,2,24.765,31.616,29014.700,0.000,24.765,-6.851,-21.669,0.000,-0.024
 revenue,Estate and Gift Taxes,Estate and Gift Taxes,2024-02-01,False,True,2025,2,31.324,29.462,30478.075,0.000,31.324,1.862,6.320,0.000,0.006
 revenue,Estate and Gift Taxes,Estate and Gift Taxes,2024-06-01,True,False,2025,2,34.589,29.462,30478.075,0.000,34.589,5.127,17.402,0.000,0.017
+revenue,Estate and Gift Taxes,Estate and Gift Taxes,2025-01-01,True,True,2026,2,38.630,38.720,32247.000,-2.760,35.870,-2.850,-7.361,-0.009,-0.009
 revenue,Estate and Gift Taxes,Estate and Gift Taxes,1982-02-01,False,True,1984,3,5.900,6.010,3949.175,0.000,5.900,-0.110,-1.830,0.000,-0.003
 revenue,Estate and Gift Taxes,Estate and Gift Taxes,1983-02-01,False,True,1985,3,5.600,6.422,4265.125,0.000,5.600,-0.822,-12.800,0.000,-0.019
 revenue,Estate and Gift Taxes,Estate and Gift Taxes,1984-02-01,True,True,1986,3,5.100,6.958,4526.250,0.250,5.350,-1.608,-23.110,0.006,-0.036
@@ -4024,6 +4140,8 @@ revenue,Estate and Gift Taxes,Estate and Gift Taxes,2021-07-01,True,False,2023,3
 revenue,Estate and Gift Taxes,Estate and Gift Taxes,2022-05-01,True,True,2024,3,27.864,31.616,29014.700,0.000,27.864,-3.752,-11.867,0.000,-0.013
 revenue,Estate and Gift Taxes,Estate and Gift Taxes,2023-02-01,False,True,2025,3,24.362,29.462,30478.075,0.000,24.362,-5.100,-17.310,0.000,-0.017
 revenue,Estate and Gift Taxes,Estate and Gift Taxes,2023-05-01,True,False,2025,3,24.362,29.462,30478.075,0.000,24.362,-5.100,-17.310,0.000,-0.017
+revenue,Estate and Gift Taxes,Estate and Gift Taxes,2024-02-01,False,True,2026,3,30.618,38.720,32247.000,-2.760,27.858,-10.862,-28.053,-0.009,-0.034
+revenue,Estate and Gift Taxes,Estate and Gift Taxes,2024-06-01,True,False,2026,3,35.429,38.720,32247.000,-2.760,32.669,-6.051,-15.628,-0.009,-0.019
 revenue,Estate and Gift Taxes,Estate and Gift Taxes,1982-02-01,False,True,1985,4,5.400,6.422,4265.125,0.000,5.400,-1.022,-15.914,0.000,-0.024
 revenue,Estate and Gift Taxes,Estate and Gift Taxes,1983-02-01,False,True,1986,4,5.200,6.958,4526.250,0.250,5.450,-1.508,-21.673,0.006,-0.033
 revenue,Estate and Gift Taxes,Estate and Gift Taxes,1984-02-01,True,True,1987,4,4.600,7.493,4767.650,-0.266,4.334,-3.159,-42.159,-0.006,-0.066
@@ -4090,6 +4208,8 @@ revenue,Estate and Gift Taxes,Estate and Gift Taxes,2020-03-01,True,False,2023,4
 revenue,Estate and Gift Taxes,Estate and Gift Taxes,2021-02-01,False,True,2024,4,25.063,31.616,29014.700,0.000,25.063,-6.553,-20.727,0.000,-0.023
 revenue,Estate and Gift Taxes,Estate and Gift Taxes,2021-07-01,True,False,2024,4,28.292,31.616,29014.700,0.000,28.292,-3.324,-10.514,0.000,-0.011
 revenue,Estate and Gift Taxes,Estate and Gift Taxes,2022-05-01,True,True,2025,4,27.779,29.462,30478.075,0.000,27.779,-1.683,-5.712,0.000,-0.006
+revenue,Estate and Gift Taxes,Estate and Gift Taxes,2023-02-01,False,True,2026,4,25.985,38.720,32247.000,-2.760,23.225,-15.495,-40.018,-0.009,-0.048
+revenue,Estate and Gift Taxes,Estate and Gift Taxes,2023-05-01,True,False,2026,4,25.985,38.720,32247.000,-2.760,23.225,-15.495,-40.018,-0.009,-0.048
 revenue,Estate and Gift Taxes,Estate and Gift Taxes,1982-02-01,False,True,1986,5,4.900,6.958,4526.250,0.250,5.150,-1.808,-25.984,0.006,-0.040
 revenue,Estate and Gift Taxes,Estate and Gift Taxes,1983-02-01,False,True,1987,5,4.800,7.493,4767.650,-0.266,4.534,-2.959,-39.490,-0.006,-0.062
 revenue,Estate and Gift Taxes,Estate and Gift Taxes,1984-02-01,True,True,1988,5,4.300,7.594,5138.550,1.009,5.309,-2.285,-30.090,0.020,-0.044
@@ -4155,6 +4275,7 @@ revenue,Estate and Gift Taxes,Estate and Gift Taxes,2020-01-01,False,True,2024,5
 revenue,Estate and Gift Taxes,Estate and Gift Taxes,2020-03-01,True,False,2024,5,22.685,31.616,29014.700,0.000,22.685,-8.931,-28.248,0.000,-0.031
 revenue,Estate and Gift Taxes,Estate and Gift Taxes,2021-02-01,False,True,2025,5,25.764,29.462,30478.075,0.000,25.764,-3.698,-12.552,0.000,-0.012
 revenue,Estate and Gift Taxes,Estate and Gift Taxes,2021-07-01,True,False,2025,5,28.686,29.462,30478.075,0.000,28.686,-0.776,-2.634,0.000,-0.003
+revenue,Estate and Gift Taxes,Estate and Gift Taxes,2022-05-01,True,True,2026,5,29.073,38.720,32247.000,-2.760,26.313,-12.407,-32.043,-0.009,-0.038
 revenue,Estate and Gift Taxes,Estate and Gift Taxes,1982-02-01,False,True,1987,6,4.400,7.493,4767.650,-0.266,4.134,-3.359,-44.829,-0.006,-0.070
 revenue,Estate and Gift Taxes,Estate and Gift Taxes,1983-02-01,False,True,1988,6,4.400,7.594,5138.550,1.009,5.409,-2.185,-28.773,0.020,-0.043
 revenue,Estate and Gift Taxes,Estate and Gift Taxes,1984-02-01,True,True,1989,6,4.700,8.745,5554.675,0.566,5.266,-3.479,-39.783,0.010,-0.063
@@ -4218,6 +4339,8 @@ revenue,Estate and Gift Taxes,Estate and Gift Taxes,2019-01-01,False,True,2024,6
 revenue,Estate and Gift Taxes,Estate and Gift Taxes,2019-05-01,True,False,2024,6,22.017,31.616,29014.700,0.000,22.017,-9.599,-30.361,0.000,-0.033
 revenue,Estate and Gift Taxes,Estate and Gift Taxes,2020-01-01,False,True,2025,6,23.715,29.462,30478.075,0.000,23.715,-5.747,-19.506,0.000,-0.019
 revenue,Estate and Gift Taxes,Estate and Gift Taxes,2020-03-01,True,False,2025,6,23.715,29.462,30478.075,0.000,23.715,-5.747,-19.506,0.000,-0.019
+revenue,Estate and Gift Taxes,Estate and Gift Taxes,2021-02-01,False,True,2026,6,27.799,38.720,32247.000,-2.760,25.039,-13.681,-35.333,-0.009,-0.042
+revenue,Estate and Gift Taxes,Estate and Gift Taxes,2021-07-01,True,False,2026,6,30.245,38.720,32247.000,-2.760,27.485,-11.235,-29.016,-0.009,-0.035
 revenue,Estate and Gift Taxes,Estate and Gift Taxes,1992-01-01,False,True,1998,7,15.075,24.076,8930.800,0.611,15.686,-8.390,-34.848,0.007,-0.094
 revenue,Estate and Gift Taxes,Estate and Gift Taxes,1993-01-01,False,True,1999,7,15.082,27.782,9479.625,-0.948,14.134,-13.648,-49.125,-0.010,-0.144
 revenue,Estate and Gift Taxes,Estate and Gift Taxes,1993-03-01,True,False,1999,7,15.082,27.782,9479.625,-0.948,14.134,-13.648,-49.125,-0.010,-0.144
@@ -4268,6 +4391,8 @@ revenue,Estate and Gift Taxes,Estate and Gift Taxes,2018-04-01,False,True,2024,7
 revenue,Estate and Gift Taxes,Estate and Gift Taxes,2018-05-01,True,False,2024,7,22.770,31.616,29014.700,0.000,22.770,-8.846,-27.980,0.000,-0.030
 revenue,Estate and Gift Taxes,Estate and Gift Taxes,2019-01-01,False,True,2025,7,22.977,29.462,30478.075,0.000,22.977,-6.485,-22.011,0.000,-0.021
 revenue,Estate and Gift Taxes,Estate and Gift Taxes,2019-05-01,True,False,2025,7,22.977,29.462,30478.075,0.000,22.977,-6.485,-22.011,0.000,-0.021
+revenue,Estate and Gift Taxes,Estate and Gift Taxes,2020-01-01,False,True,2026,7,25.042,38.720,32247.000,-2.760,22.282,-16.438,-42.454,-0.009,-0.051
+revenue,Estate and Gift Taxes,Estate and Gift Taxes,2020-03-01,True,False,2026,7,25.042,38.720,32247.000,-2.760,22.282,-16.438,-42.454,-0.009,-0.051
 revenue,Estate and Gift Taxes,Estate and Gift Taxes,1992-01-01,False,True,1999,8,15.828,27.782,9479.625,-0.948,14.880,-12.902,-46.440,-0.010,-0.136
 revenue,Estate and Gift Taxes,Estate and Gift Taxes,1993-01-01,False,True,2000,8,15.836,29.010,10117.075,-1.370,14.466,-14.544,-50.134,-0.014,-0.144
 revenue,Estate and Gift Taxes,Estate and Gift Taxes,1993-03-01,True,False,2000,8,15.836,29.010,10117.075,-1.370,14.466,-14.544,-50.134,-0.014,-0.144
@@ -4316,6 +4441,8 @@ revenue,Estate and Gift Taxes,Estate and Gift Taxes,2017-01-01,False,True,2024,8
 revenue,Estate and Gift Taxes,Estate and Gift Taxes,2017-06-01,True,False,2024,8,29.240,31.616,29014.700,-9.466,19.774,-11.842,-37.456,-0.033,-0.041
 revenue,Estate and Gift Taxes,Estate and Gift Taxes,2018-04-01,False,True,2025,8,23.732,29.462,30478.075,0.000,23.732,-5.730,-19.449,0.000,-0.019
 revenue,Estate and Gift Taxes,Estate and Gift Taxes,2018-05-01,True,False,2025,8,23.732,29.462,30478.075,0.000,23.732,-5.730,-19.449,0.000,-0.019
+revenue,Estate and Gift Taxes,Estate and Gift Taxes,2019-01-01,False,True,2026,8,24.257,38.720,32247.000,-2.760,21.497,-17.223,-44.481,-0.009,-0.053
+revenue,Estate and Gift Taxes,Estate and Gift Taxes,2019-05-01,True,False,2026,8,24.257,38.720,32247.000,-2.760,21.497,-17.223,-44.481,-0.009,-0.053
 revenue,Estate and Gift Taxes,Estate and Gift Taxes,1992-01-01,False,True,2000,9,16.619,29.010,10117.075,-1.370,15.249,-13.761,-47.435,-0.014,-0.136
 revenue,Estate and Gift Taxes,Estate and Gift Taxes,1993-01-01,False,True,2001,9,16.628,28.400,10525.725,-1.949,14.679,-13.721,-48.313,-0.019,-0.130
 revenue,Estate and Gift Taxes,Estate and Gift Taxes,1993-03-01,True,False,2001,9,16.628,28.400,10525.725,-1.949,14.679,-13.721,-48.313,-0.019,-0.130
@@ -4362,6 +4489,8 @@ revenue,Estate and Gift Taxes,Estate and Gift Taxes,2016-01-01,False,True,2024,9
 revenue,Estate and Gift Taxes,Estate and Gift Taxes,2016-03-01,True,False,2024,9,27.139,31.616,29014.700,-9.466,17.673,-13.943,-44.101,-0.033,-0.048
 revenue,Estate and Gift Taxes,Estate and Gift Taxes,2017-01-01,False,True,2025,9,30.012,29.462,30478.075,-10.023,19.989,-9.473,-32.153,-0.033,-0.031
 revenue,Estate and Gift Taxes,Estate and Gift Taxes,2017-06-01,True,False,2025,9,30.723,29.462,30478.075,-10.023,20.700,-8.762,-29.740,-0.033,-0.029
+revenue,Estate and Gift Taxes,Estate and Gift Taxes,2018-04-01,False,True,2026,9,25.384,38.720,32247.000,-2.760,22.624,-16.096,-41.570,-0.009,-0.050
+revenue,Estate and Gift Taxes,Estate and Gift Taxes,2018-05-01,True,False,2026,9,25.384,38.720,32247.000,-2.760,22.624,-16.096,-41.570,-0.009,-0.050
 revenue,Estate and Gift Taxes,Estate and Gift Taxes,1992-01-01,False,True,2001,10,17.450,28.400,10525.725,-1.949,15.501,-12.899,-45.419,-0.019,-0.123
 revenue,Estate and Gift Taxes,Estate and Gift Taxes,1993-01-01,False,True,2002,10,17.459,26.507,10828.875,-2.278,15.181,-11.326,-42.728,-0.021,-0.105
 revenue,Estate and Gift Taxes,Estate and Gift Taxes,1993-03-01,True,False,2002,10,17.459,26.507,10828.875,-2.278,15.181,-11.326,-42.728,-0.021,-0.105
@@ -4406,6 +4535,8 @@ revenue,Estate and Gift Taxes,Estate and Gift Taxes,2015-01-01,False,True,2024,1
 revenue,Estate and Gift Taxes,Estate and Gift Taxes,2015-03-01,True,False,2024,10,27.484,31.616,29014.700,-9.466,18.018,-13.598,-43.010,-0.033,-0.047
 revenue,Estate and Gift Taxes,Estate and Gift Taxes,2016-01-01,False,True,2025,10,28.771,29.462,30478.075,-10.023,18.748,-10.714,-36.365,-0.033,-0.035
 revenue,Estate and Gift Taxes,Estate and Gift Taxes,2016-03-01,True,False,2025,10,28.634,29.462,30478.075,-10.023,18.611,-10.851,-36.830,-0.033,-0.036
+revenue,Estate and Gift Taxes,Estate and Gift Taxes,2017-01-01,False,True,2026,10,31.645,38.720,32247.000,-12.843,18.802,-19.918,-51.441,-0.040,-0.062
+revenue,Estate and Gift Taxes,Estate and Gift Taxes,2017-06-01,True,False,2026,10,32.298,38.720,32247.000,-12.843,19.455,-19.265,-49.755,-0.040,-0.060
 revenue,Estate and Gift Taxes,Estate and Gift Taxes,1992-01-01,False,True,2002,11,18.323,26.507,10828.875,-2.278,16.045,-10.462,-39.469,-0.021,-0.097
 revenue,Estate and Gift Taxes,Estate and Gift Taxes,1993-01-01,False,True,2003,11,18.332,21.959,11278.750,-9.820,8.512,-13.447,-61.237,-0.087,-0.119
 revenue,Estate and Gift Taxes,Estate and Gift Taxes,1993-03-01,True,False,2003,11,18.332,21.959,11278.750,-9.820,8.512,-13.447,-61.237,-0.087,-0.119
@@ -4448,6 +4579,8 @@ revenue,Estate and Gift Taxes,Estate and Gift Taxes,2014-02-01,False,True,2024,1
 revenue,Estate and Gift Taxes,Estate and Gift Taxes,2014-04-01,True,False,2024,11,33.280,31.616,29014.700,-9.466,23.814,-7.802,-24.677,-0.033,-0.027
 revenue,Estate and Gift Taxes,Estate and Gift Taxes,2015-01-01,False,True,2025,11,28.336,29.462,30478.075,-10.023,18.313,-11.149,-37.842,-0.033,-0.037
 revenue,Estate and Gift Taxes,Estate and Gift Taxes,2015-03-01,True,False,2025,11,28.336,29.462,30478.075,-10.023,18.313,-11.149,-37.842,-0.033,-0.037
+revenue,Estate and Gift Taxes,Estate and Gift Taxes,2016-01-01,False,True,2026,11,30.129,38.720,32247.000,-12.843,17.286,-21.434,-55.356,-0.040,-0.066
+revenue,Estate and Gift Taxes,Estate and Gift Taxes,2016-03-01,True,False,2026,11,29.980,38.720,32247.000,-12.843,17.137,-21.583,-55.741,-0.040,-0.067
 revenue,Miscellaneous Receipts,Miscellaneous Receipts,1982-02-01,False,True,1982,1,15.000,16.161,3313.350,0.000,15.000,-1.161,-7.184,0.000,-0.035
 revenue,Miscellaneous Receipts,Miscellaneous Receipts,1983-02-01,False,True,1983,1,15.000,15.600,3536.000,0.000,15.000,-0.600,-3.846,0.000,-0.017
 revenue,Miscellaneous Receipts,Miscellaneous Receipts,1984-02-01,True,True,1984,1,16.000,17.013,3949.175,0.000,16.000,-1.013,-5.954,0.000,-0.026
@@ -4519,6 +4652,7 @@ revenue,Miscellaneous Receipts,Miscellaneous Receipts,2023-05-01,True,False,2023
 revenue,Miscellaneous Receipts,Miscellaneous Receipts,2024-02-01,False,True,2024,1,36.071,44.946,29014.700,0.000,36.071,-8.875,-19.746,0.000,-0.031
 revenue,Miscellaneous Receipts,Miscellaneous Receipts,2024-06-01,True,False,2024,1,44.334,44.946,29014.700,0.000,44.334,-0.612,-1.362,0.000,-0.002
 revenue,Miscellaneous Receipts,Miscellaneous Receipts,2025-01-01,True,True,2025,1,50.287,49.729,30478.075,-0.530,49.757,0.028,0.056,-0.002,0.000
+revenue,Miscellaneous Receipts,Miscellaneous Receipts,2026-02-01,True,True,2026,1,51.936,46.657,32247.000,-0.003,51.933,5.276,11.308,-0.000,0.016
 revenue,Miscellaneous Receipts,Miscellaneous Receipts,1982-02-01,False,True,1983,2,16.000,15.600,3536.000,0.000,16.000,0.400,2.564,0.000,0.011
 revenue,Miscellaneous Receipts,Miscellaneous Receipts,1983-02-01,False,True,1984,2,13.000,17.013,3949.175,0.000,13.000,-4.013,-23.588,0.000,-0.102
 revenue,Miscellaneous Receipts,Miscellaneous Receipts,1984-02-01,True,True,1985,2,16.300,18.519,4265.125,0.015,16.315,-2.204,-11.901,0.000,-0.052
@@ -4589,6 +4723,7 @@ revenue,Miscellaneous Receipts,Miscellaneous Receipts,2023-02-01,False,True,2024
 revenue,Miscellaneous Receipts,Miscellaneous Receipts,2023-05-01,True,False,2024,2,38.693,44.946,29014.700,0.001,38.694,-6.252,-13.910,0.000,-0.022
 revenue,Miscellaneous Receipts,Miscellaneous Receipts,2024-02-01,False,True,2025,2,40.651,49.729,30478.075,4.476,45.127,-4.602,-9.254,0.015,-0.015
 revenue,Miscellaneous Receipts,Miscellaneous Receipts,2024-06-01,True,False,2025,2,53.275,49.729,30478.075,-0.524,52.751,3.022,6.077,-0.002,0.010
+revenue,Miscellaneous Receipts,Miscellaneous Receipts,2025-01-01,True,True,2026,2,56.988,46.657,32247.000,-0.239,56.749,10.092,21.630,-0.001,0.031
 revenue,Miscellaneous Receipts,Miscellaneous Receipts,1982-02-01,False,True,1984,3,18.000,17.013,3949.175,0.000,18.000,0.987,5.801,0.000,0.025
 revenue,Miscellaneous Receipts,Miscellaneous Receipts,1983-02-01,False,True,1985,3,14.000,18.519,4265.125,0.015,14.015,-4.504,-24.321,0.000,-0.106
 revenue,Miscellaneous Receipts,Miscellaneous Receipts,1984-02-01,True,True,1986,3,17.100,19.948,4526.250,0.015,17.115,-2.833,-14.202,0.000,-0.063
@@ -4657,6 +4792,8 @@ revenue,Miscellaneous Receipts,Miscellaneous Receipts,2021-07-01,True,False,2023
 revenue,Miscellaneous Receipts,Miscellaneous Receipts,2022-05-01,True,True,2024,3,57.224,44.946,29014.700,0.000,57.224,12.278,27.317,0.000,0.042
 revenue,Miscellaneous Receipts,Miscellaneous Receipts,2023-02-01,False,True,2025,3,40.965,49.729,30478.075,4.477,45.442,-4.287,-8.621,0.015,-0.014
 revenue,Miscellaneous Receipts,Miscellaneous Receipts,2023-05-01,True,False,2025,3,43.139,49.729,30478.075,4.477,47.616,-2.113,-4.249,0.015,-0.007
+revenue,Miscellaneous Receipts,Miscellaneous Receipts,2024-02-01,False,True,2026,3,44.297,46.657,32247.000,-0.228,44.069,-2.588,-5.547,-0.001,-0.008
+revenue,Miscellaneous Receipts,Miscellaneous Receipts,2024-06-01,True,False,2026,3,53.708,46.657,32247.000,-0.230,53.478,6.821,14.619,-0.001,0.021
 revenue,Miscellaneous Receipts,Miscellaneous Receipts,1982-02-01,False,True,1985,4,19.000,18.519,4265.125,0.015,19.015,0.496,2.678,0.000,0.012
 revenue,Miscellaneous Receipts,Miscellaneous Receipts,1983-02-01,False,True,1986,4,13.000,19.948,4526.250,0.015,13.015,-6.933,-34.755,0.000,-0.153
 revenue,Miscellaneous Receipts,Miscellaneous Receipts,1984-02-01,True,True,1987,4,18.000,19.451,4767.650,0.273,18.273,-1.178,-6.056,0.006,-0.025
@@ -4723,6 +4860,8 @@ revenue,Miscellaneous Receipts,Miscellaneous Receipts,2020-03-01,True,False,2023
 revenue,Miscellaneous Receipts,Miscellaneous Receipts,2021-02-01,False,True,2024,4,171.146,44.946,29014.700,0.128,171.274,126.328,281.066,0.000,0.435
 revenue,Miscellaneous Receipts,Miscellaneous Receipts,2021-07-01,True,False,2024,4,168.873,44.946,29014.700,0.128,169.001,124.055,276.009,0.000,0.428
 revenue,Miscellaneous Receipts,Miscellaneous Receipts,2022-05-01,True,True,2025,4,68.866,49.729,30478.075,4.478,73.344,23.615,47.487,0.015,0.077
+revenue,Miscellaneous Receipts,Miscellaneous Receipts,2023-02-01,False,True,2026,4,44.922,46.657,32247.000,-0.227,44.695,-1.962,-4.205,-0.001,-0.006
+revenue,Miscellaneous Receipts,Miscellaneous Receipts,2023-05-01,True,False,2026,4,47.748,46.657,32247.000,-0.227,47.521,0.864,1.852,-0.001,0.003
 revenue,Miscellaneous Receipts,Miscellaneous Receipts,1982-02-01,False,True,1986,5,19.000,19.948,4526.250,0.015,19.015,-0.933,-4.677,0.000,-0.021
 revenue,Miscellaneous Receipts,Miscellaneous Receipts,1983-02-01,False,True,1987,5,13.000,19.451,4767.650,0.273,13.273,-6.178,-31.762,0.006,-0.130
 revenue,Miscellaneous Receipts,Miscellaneous Receipts,1984-02-01,True,True,1988,5,19.000,20.195,5138.550,0.338,19.338,-0.857,-4.244,0.007,-0.017
@@ -4788,6 +4927,7 @@ revenue,Miscellaneous Receipts,Miscellaneous Receipts,2020-01-01,False,True,2024
 revenue,Miscellaneous Receipts,Miscellaneous Receipts,2020-03-01,True,False,2024,5,103.122,44.946,29014.700,0.559,103.681,58.735,130.679,0.002,0.202
 revenue,Miscellaneous Receipts,Miscellaneous Receipts,2021-02-01,False,True,2025,5,155.278,49.729,30478.075,4.598,159.876,110.147,221.495,0.015,0.361
 revenue,Miscellaneous Receipts,Miscellaneous Receipts,2021-07-01,True,False,2025,5,149.782,49.729,30478.075,4.598,154.380,104.651,210.443,0.015,0.343
+revenue,Miscellaneous Receipts,Miscellaneous Receipts,2022-05-01,True,True,2026,5,86.681,46.657,32247.000,0.872,87.553,40.896,87.652,0.003,0.127
 revenue,Miscellaneous Receipts,Miscellaneous Receipts,1982-02-01,False,True,1987,6,19.000,19.451,4767.650,0.273,19.273,-0.178,-0.915,0.006,-0.004
 revenue,Miscellaneous Receipts,Miscellaneous Receipts,1983-02-01,False,True,1988,6,13.000,20.195,5138.550,0.338,13.338,-6.857,-33.954,0.007,-0.133
 revenue,Miscellaneous Receipts,Miscellaneous Receipts,1984-02-01,True,True,1989,6,20.000,23.242,5554.675,0.219,20.219,-3.023,-13.007,0.004,-0.054
@@ -4851,6 +4991,8 @@ revenue,Miscellaneous Receipts,Miscellaneous Receipts,2019-01-01,False,True,2024
 revenue,Miscellaneous Receipts,Miscellaneous Receipts,2019-05-01,True,False,2024,6,111.372,44.946,29014.700,1.720,113.092,68.146,151.617,0.006,0.235
 revenue,Miscellaneous Receipts,Miscellaneous Receipts,2020-01-01,False,True,2025,6,108.177,49.729,30478.075,5.040,113.217,63.488,127.668,0.017,0.208
 revenue,Miscellaneous Receipts,Miscellaneous Receipts,2020-03-01,True,False,2025,6,108.299,49.729,30478.075,5.040,113.339,63.610,127.913,0.017,0.209
+revenue,Miscellaneous Receipts,Miscellaneous Receipts,2021-02-01,False,True,2026,6,138.886,46.657,32247.000,0.991,139.877,93.220,199.799,0.003,0.289
+revenue,Miscellaneous Receipts,Miscellaneous Receipts,2021-07-01,True,False,2026,6,141.254,46.657,32247.000,0.991,142.245,95.588,204.874,0.003,0.296
 revenue,Miscellaneous Receipts,Miscellaneous Receipts,1992-01-01,False,True,1998,7,29.652,32.588,8930.800,1.566,31.218,-1.370,-4.204,0.018,-0.015
 revenue,Miscellaneous Receipts,Miscellaneous Receipts,1993-01-01,False,True,1999,7,27.778,34.927,9479.625,2.189,29.967,-4.960,-14.201,0.023,-0.052
 revenue,Miscellaneous Receipts,Miscellaneous Receipts,1993-03-01,True,False,1999,7,26.498,34.927,9479.625,2.189,28.687,-6.240,-17.866,0.023,-0.066
@@ -4901,6 +5043,8 @@ revenue,Miscellaneous Receipts,Miscellaneous Receipts,2018-04-01,False,True,2024
 revenue,Miscellaneous Receipts,Miscellaneous Receipts,2018-05-01,True,False,2024,7,114.372,44.946,29014.700,1.777,116.149,71.203,158.419,0.006,0.245
 revenue,Miscellaneous Receipts,Miscellaneous Receipts,2019-01-01,False,True,2025,7,121.358,49.729,30478.075,5.415,126.773,77.044,154.928,0.018,0.253
 revenue,Miscellaneous Receipts,Miscellaneous Receipts,2019-05-01,True,False,2025,7,117.612,49.729,30478.075,5.391,123.003,73.274,147.347,0.018,0.240
+revenue,Miscellaneous Receipts,Miscellaneous Receipts,2020-01-01,False,True,2026,7,117.251,46.657,32247.000,1.440,118.691,72.034,154.391,0.004,0.223
+revenue,Miscellaneous Receipts,Miscellaneous Receipts,2020-03-01,True,False,2026,7,117.507,46.657,32247.000,1.440,118.947,72.290,154.939,0.004,0.224
 revenue,Miscellaneous Receipts,Miscellaneous Receipts,1992-01-01,False,True,1999,8,31.199,34.927,9479.625,2.189,33.388,-1.539,-4.406,0.023,-0.016
 revenue,Miscellaneous Receipts,Miscellaneous Receipts,1993-01-01,False,True,2000,8,28.824,42.799,10117.075,6.618,35.442,-7.357,-17.190,0.065,-0.073
 revenue,Miscellaneous Receipts,Miscellaneous Receipts,1993-03-01,True,False,2000,8,27.426,42.799,10117.075,6.618,34.044,-8.755,-20.456,0.065,-0.087
@@ -4949,6 +5093,8 @@ revenue,Miscellaneous Receipts,Miscellaneous Receipts,2017-01-01,False,True,2024
 revenue,Miscellaneous Receipts,Miscellaneous Receipts,2017-06-01,True,False,2024,8,119.038,44.946,29014.700,-4.284,114.754,69.808,155.315,-0.015,0.241
 revenue,Miscellaneous Receipts,Miscellaneous Receipts,2018-04-01,False,True,2025,8,120.602,49.729,30478.075,5.425,126.027,76.298,153.428,0.018,0.250
 revenue,Miscellaneous Receipts,Miscellaneous Receipts,2018-05-01,True,False,2025,8,121.877,49.729,30478.075,5.425,127.302,77.573,155.991,0.018,0.255
+revenue,Miscellaneous Receipts,Miscellaneous Receipts,2019-01-01,False,True,2026,8,128.920,46.657,32247.000,2.030,130.950,84.293,180.665,0.006,0.261
+revenue,Miscellaneous Receipts,Miscellaneous Receipts,2019-05-01,True,False,2026,8,124.875,46.657,32247.000,1.981,126.856,80.199,171.891,0.006,0.249
 revenue,Miscellaneous Receipts,Miscellaneous Receipts,1992-01-01,False,True,2000,9,32.817,42.799,10117.075,6.618,39.435,-3.364,-7.860,0.065,-0.033
 revenue,Miscellaneous Receipts,Miscellaneous Receipts,1993-01-01,False,True,2001,9,29.946,37.700,10525.725,-0.231,29.715,-7.985,-21.180,-0.002,-0.076
 revenue,Miscellaneous Receipts,Miscellaneous Receipts,1993-03-01,True,False,2001,9,28.419,37.700,10525.725,-0.231,28.188,-9.512,-25.231,-0.002,-0.090
@@ -4995,6 +5141,8 @@ revenue,Miscellaneous Receipts,Miscellaneous Receipts,2016-01-01,False,True,2024
 revenue,Miscellaneous Receipts,Miscellaneous Receipts,2016-03-01,True,False,2024,9,119.116,44.946,29014.700,-4.252,114.864,69.918,155.560,-0.015,0.241
 revenue,Miscellaneous Receipts,Miscellaneous Receipts,2017-01-01,False,True,2025,9,125.769,49.729,30478.075,-0.942,124.827,75.098,151.014,-0.003,0.246
 revenue,Miscellaneous Receipts,Miscellaneous Receipts,2017-06-01,True,False,2025,9,127.636,49.729,30478.075,-0.942,126.694,76.965,154.769,-0.003,0.253
+revenue,Miscellaneous Receipts,Miscellaneous Receipts,2018-04-01,False,True,2026,9,128.893,46.657,32247.000,2.039,130.932,84.275,180.627,0.006,0.261
+revenue,Miscellaneous Receipts,Miscellaneous Receipts,2018-05-01,True,False,2026,9,130.158,46.657,32247.000,2.039,132.197,85.540,183.338,0.006,0.265
 revenue,Miscellaneous Receipts,Miscellaneous Receipts,1992-01-01,False,True,2001,10,34.527,37.700,10525.725,-0.231,34.296,-3.404,-9.029,-0.002,-0.032
 revenue,Miscellaneous Receipts,Miscellaneous Receipts,1993-01-01,False,True,2002,10,31.118,33.889,10828.875,2.443,33.561,-0.328,-0.968,0.023,-0.003
 revenue,Miscellaneous Receipts,Miscellaneous Receipts,1993-03-01,True,False,2002,10,29.450,33.889,10828.875,2.443,31.893,-1.996,-5.890,0.023,-0.018
@@ -5039,6 +5187,8 @@ revenue,Miscellaneous Receipts,Miscellaneous Receipts,2015-01-01,False,True,2024
 revenue,Miscellaneous Receipts,Miscellaneous Receipts,2015-03-01,True,False,2024,10,121.360,44.946,29014.700,1.989,123.349,78.403,174.438,0.007,0.270
 revenue,Miscellaneous Receipts,Miscellaneous Receipts,2016-01-01,False,True,2025,10,135.822,49.729,30478.075,-0.885,134.937,85.208,171.345,-0.003,0.280
 revenue,Miscellaneous Receipts,Miscellaneous Receipts,2016-03-01,True,False,2025,10,127.783,49.729,30478.075,-0.910,126.873,77.144,155.129,-0.003,0.253
+revenue,Miscellaneous Receipts,Miscellaneous Receipts,2017-01-01,False,True,2026,10,134.362,46.657,32247.000,-4.419,129.943,83.286,178.507,-0.014,0.258
+revenue,Miscellaneous Receipts,Miscellaneous Receipts,2017-06-01,True,False,2026,10,137.311,46.657,32247.000,-4.419,132.892,86.235,184.828,-0.014,0.267
 revenue,Miscellaneous Receipts,Miscellaneous Receipts,1992-01-01,False,True,2002,11,36.334,33.889,10828.875,2.443,38.777,4.888,14.424,0.023,0.045
 revenue,Miscellaneous Receipts,Miscellaneous Receipts,1993-01-01,False,True,2003,11,32.344,34.514,11278.750,5.408,37.752,3.238,9.382,0.048,0.029
 revenue,Miscellaneous Receipts,Miscellaneous Receipts,1993-03-01,True,False,2003,11,30.522,34.514,11278.750,5.408,35.930,1.416,4.103,0.048,0.013
@@ -5081,3 +5231,5 @@ revenue,Miscellaneous Receipts,Miscellaneous Receipts,2014-02-01,False,True,2024
 revenue,Miscellaneous Receipts,Miscellaneous Receipts,2014-04-01,True,False,2024,11,128.930,44.946,29014.700,2.009,130.939,85.993,191.325,0.007,0.296
 revenue,Miscellaneous Receipts,Miscellaneous Receipts,2015-01-01,False,True,2025,11,134.914,49.729,30478.075,5.945,140.859,91.130,183.253,0.020,0.299
 revenue,Miscellaneous Receipts,Miscellaneous Receipts,2015-03-01,True,False,2025,11,129.049,49.729,30478.075,5.874,134.923,85.194,171.317,0.019,0.280
+revenue,Miscellaneous Receipts,Miscellaneous Receipts,2016-01-01,False,True,2026,11,142.500,46.657,32247.000,-4.361,138.139,91.482,196.073,-0.014,0.284
+revenue,Miscellaneous Receipts,Miscellaneous Receipts,2016-03-01,True,False,2026,11,134.408,46.657,32247.000,-4.387,130.021,83.364,178.674,-0.014,0.259

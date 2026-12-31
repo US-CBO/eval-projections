@@ -27,6 +27,7 @@ outlay,Discretionary,Defense Discretionary,2022,752.1,25572.0,2.9
 outlay,Discretionary,Defense Discretionary,2023,806.2,27403.3,2.9
 outlay,Discretionary,Defense Discretionary,2024,850.7,29014.7,2.9
 outlay,Discretionary,Defense Discretionary,2025,893.6,30478.1,2.9
+outlay,Discretionary,Defense Discretionary,2026,898.8,32247.0,2.8
 outlay,Discretionary,Nondefense Discretionary,1998,281.7,8930.8,3.2
 outlay,Discretionary,Nondefense Discretionary,1999,296.6,9479.6,3.1
 outlay,Discretionary,Nondefense Discretionary,2000,319.7,10117.1,3.2
@@ -55,6 +56,7 @@ outlay,Discretionary,Nondefense Discretionary,2022,912.0,25572.0,3.6
 outlay,Discretionary,Nondefense Discretionary,2023,911.9,27403.3,3.3
 outlay,Discretionary,Nondefense Discretionary,2024,959.5,29014.7,3.3
 outlay,Discretionary,Nondefense Discretionary,2025,981.5,30478.1,3.2
+outlay,Discretionary,Nondefense Discretionary,2026,899.1,32247.0,2.8
 outlay,Discretionary,Total Discretionary,1992,533.8,6416.2,8.3
 outlay,Discretionary,Total Discretionary,1993,539.8,6775.3,8.0
 outlay,Discretionary,Total Discretionary,1994,541.3,7176.9,7.5
@@ -89,6 +91,7 @@ outlay,Discretionary,Total Discretionary,2022,1664.1,25572.0,6.5
 outlay,Discretionary,Total Discretionary,2023,1718.1,27403.3,6.3
 outlay,Discretionary,Total Discretionary,2024,1810.2,29014.7,6.2
 outlay,Discretionary,Total Discretionary,2025,1875.1,30478.1,6.2
+outlay,Discretionary,Total Discretionary,2026,1797.9,32247.0,5.6
 outlay,Mandatory,Medicaid,1992,67.8,6416.2,1.1
 outlay,Mandatory,Medicaid,1993,75.8,6775.3,1.1
 outlay,Mandatory,Medicaid,1994,82.0,7176.9,1.1
@@ -123,6 +126,7 @@ outlay,Mandatory,Medicaid,2022,591.9,25572.0,2.3
 outlay,Mandatory,Medicaid,2023,615.8,27403.3,2.2
 outlay,Mandatory,Medicaid,2024,617.5,29014.7,2.1
 outlay,Mandatory,Medicaid,2025,668.1,30478.1,2.2
+outlay,Mandatory,Medicaid,2026,723.0,32247.0,2.2
 outlay,Mandatory,Medicare,1992,116.2,6416.2,1.8
 outlay,Mandatory,Medicare,1993,127.9,6775.3,1.9
 outlay,Mandatory,Medicare,1994,141.8,7176.9,2.0
@@ -157,6 +161,7 @@ outlay,Mandatory,Medicare,2022,747.2,25572.0,2.9
 outlay,Mandatory,Medicare,2023,839.1,27403.3,3.1
 outlay,Mandatory,Medicare,2024,865.3,29014.7,3.0
 outlay,Mandatory,Medicare,2025,987.7,30478.1,3.2
+outlay,Mandatory,Medicare,2026,1064.6,32247.0,3.3
 outlay,Mandatory,Other Mandatory,1992,179.2,6416.2,2.8
 outlay,Mandatory,Other Mandatory,1993,165.3,6775.3,2.4
 outlay,Mandatory,Other Mandatory,1994,176.7,7176.9,2.5
@@ -191,6 +196,7 @@ outlay,Mandatory,Other Mandatory,2022,1207.0,25572.0,4.7
 outlay,Mandatory,Other Mandatory,2023,1288.4,27403.3,4.7
 outlay,Mandatory,Other Mandatory,2024,1114.4,29014.7,3.8
 outlay,Mandatory,Other Mandatory,2025,941.5,30478.1,3.1
+outlay,Mandatory,Other Mandatory,2026,1099.7,32247.0,3.4
 outlay,Mandatory,Social Security,1992,285.2,6416.2,4.4
 outlay,Mandatory,Social Security,1993,302.0,6775.3,4.5
 outlay,Mandatory,Social Security,1994,316.9,7176.9,4.4
@@ -225,6 +231,7 @@ outlay,Mandatory,Social Security,2022,1212.5,25572.0,4.7
 outlay,Mandatory,Social Security,2023,1348.0,27403.3,4.9
 outlay,Mandatory,Social Security,2024,1454.4,29014.7,5.0
 outlay,Mandatory,Social Security,2025,1575.1,30478.1,5.2
+outlay,Mandatory,Social Security,2026,1661.2,32247.0,5.2
 outlay,Mandatory,Student Loan Foregiveness,2022,378.7,25572.0,1.5
 outlay,Mandatory,Student Loan Foregiveness,2023,-333.0,27403.3,-1.2
 outlay,Mandatory,Total Mandatory,1992,648.4,6416.2,10.1
@@ -261,6 +268,7 @@ outlay,Mandatory,Total Mandatory,2022,3758.7,25572.0,14.7
 outlay,Mandatory,Total Mandatory,2023,4091.3,27403.3,14.9
 outlay,Mandatory,Total Mandatory,2024,4051.5,29014.7,14.0
 outlay,Mandatory,Total Mandatory,2025,4172.3,30478.1,13.7
+outlay,Mandatory,Total Mandatory,2026,4548.4,32247.0,14.1
 outlay,Net Interest,Net Interest,1992,199.3,6416.2,3.1
 outlay,Net Interest,Net Interest,1993,198.7,6775.3,2.9
 outlay,Net Interest,Net Interest,1994,202.9,7176.9,2.8
@@ -295,6 +303,7 @@ outlay,Net Interest,Net Interest,2022,475.9,25572.0,1.9
 outlay,Net Interest,Net Interest,2023,658.3,27403.3,2.4
 outlay,Net Interest,Net Interest,2024,879.9,29014.7,3.0
 outlay,Net Interest,Net Interest,2025,970.1,30478.1,3.2
+outlay,Net Interest,Net Interest,2026,1051.8,32247.0,3.3
 outlay,Total,Total,1984,851.8,3949.2,21.6
 outlay,Total,Total,1985,946.3,4265.1,22.2
 outlay,Total,Total,1986,990.4,4526.2,21.9
@@ -337,3 +346,4 @@ outlay,Total,Total,2022,5898.7,25572.0,23.1
 outlay,Total,Total,2023,6467.7,27403.3,23.6
 outlay,Total,Total,2024,6741.6,29014.7,23.2
 outlay,Total,Total,2025,7017.5,30478.1,23.0
+outlay,Total,Total,2026,7398.1,32247.0,22.9

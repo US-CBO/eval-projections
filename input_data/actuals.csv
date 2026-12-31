@@ -41,6 +41,7 @@ debt,Total,Total,2022,24253.445
 debt,Total,Total,2023,26235.592
 debt,Total,Total,2024,28195.575
 debt,Total,Total,2025,30172.402
+debt,Total,Total,2026,32245.399
 deficit,Total,Total,1984,-185.367
 deficit,Total,Total,1985,-212.307
 deficit,Total,Total,1986,-221.227
@@ -83,6 +84,7 @@ deficit,Total,Total,2022,-1001.346
 deficit,Total,Total,2023,-2026.716
 deficit,Total,Total,2024,-1821.705
 deficit,Total,Total,2025,-1781.084
+deficit,Total,Total,2026,-1994.757
 outlay,Discretionary,Defense Discretionary,1998,270.25
 outlay,Discretionary,Defense Discretionary,1999,275.463
 outlay,Discretionary,Defense Discretionary,2000,294.965
@@ -111,6 +113,7 @@ outlay,Discretionary,Defense Discretionary,2022,752.131
 outlay,Discretionary,Defense Discretionary,2023,806.191
 outlay,Discretionary,Defense Discretionary,2024,850.721
 outlay,Discretionary,Defense Discretionary,2025,893.581
+outlay,Discretionary,Defense Discretionary,2026,898.821
 outlay,Discretionary,Nondefense Discretionary,1998,281.745
 outlay,Discretionary,Nondefense Discretionary,1999,296.65
 outlay,Discretionary,Nondefense Discretionary,2000,319.661
@@ -139,6 +142,7 @@ outlay,Discretionary,Nondefense Discretionary,2022,911.987
 outlay,Discretionary,Nondefense Discretionary,2023,911.939
 outlay,Discretionary,Nondefense Discretionary,2024,959.475
 outlay,Discretionary,Nondefense Discretionary,2025,981.512
+outlay,Discretionary,Nondefense Discretionary,2026,899.122
 outlay,Discretionary,Total Discretionary,1992,533.803
 outlay,Discretionary,Total Discretionary,1993,539.753
 outlay,Discretionary,Total Discretionary,1994,541.34
@@ -173,6 +177,7 @@ outlay,Discretionary,Total Discretionary,2022,1664.118
 outlay,Discretionary,Total Discretionary,2023,1718.13
 outlay,Discretionary,Total Discretionary,2024,1810.196
 outlay,Discretionary,Total Discretionary,2025,1875.093
+outlay,Discretionary,Total Discretionary,2026,1797.943
 outlay,Mandatory,Fannie Freddie,2008,0.0
 outlay,Mandatory,Fannie Freddie,2009,91.264
 outlay,Mandatory,Fannie Freddie,2010,40.458
@@ -191,6 +196,7 @@ outlay,Mandatory,Fannie Freddie,2022,-5.836
 outlay,Mandatory,Fannie Freddie,2023,-6.234
 outlay,Mandatory,Fannie Freddie,2024,-6.328
 outlay,Mandatory,Fannie Freddie,2025,-6.4
+outlay,Mandatory,Fannie Freddie,2026,-6.431
 outlay,Mandatory,Medicaid,1992,67.827
 outlay,Mandatory,Medicaid,1993,75.774
 outlay,Mandatory,Medicaid,1994,82.034
@@ -225,6 +231,7 @@ outlay,Mandatory,Medicaid,2022,591.949
 outlay,Mandatory,Medicaid,2023,615.772
 outlay,Mandatory,Medicaid,2024,617.517
 outlay,Mandatory,Medicaid,2025,668.134
+outlay,Mandatory,Medicaid,2026,722.965
 outlay,Mandatory,Medicare,1992,116.178
 outlay,Mandatory,Medicare,1993,127.902
 outlay,Mandatory,Medicare,1994,141.833
@@ -259,6 +266,7 @@ outlay,Mandatory,Medicare,2022,747.195
 outlay,Mandatory,Medicare,2023,839.114
 outlay,Mandatory,Medicare,2024,865.254
 outlay,Mandatory,Medicare,2025,987.656
+outlay,Mandatory,Medicare,2026,1064.565
 outlay,Mandatory,Other Mandatory,1992,179.21
 outlay,Mandatory,Other Mandatory,1993,165.259
 outlay,Mandatory,Other Mandatory,1994,176.7
@@ -293,6 +301,7 @@ outlay,Mandatory,Other Mandatory,2022,1207.049
 outlay,Mandatory,Other Mandatory,2023,1288.42
 outlay,Mandatory,Other Mandatory,2024,1114.361
 outlay,Mandatory,Other Mandatory,2025,941.453
+outlay,Mandatory,Other Mandatory,2026,1099.678
 outlay,Mandatory,Social Security,1992,285.167
 outlay,Mandatory,Social Security,1993,301.985
 outlay,Mandatory,Social Security,1994,316.913
@@ -327,6 +336,7 @@ outlay,Mandatory,Social Security,2022,1212.487
 outlay,Mandatory,Social Security,2023,1347.961
 outlay,Mandatory,Social Security,2024,1454.382
 outlay,Mandatory,Social Security,2025,1575.104
+outlay,Mandatory,Social Security,2026,1661.171
 outlay,Mandatory,Student Loan Foregiveness,2022,378.661
 outlay,Mandatory,Student Loan Foregiveness,2023,-333.015
 outlay,Mandatory,Total Mandatory,1992,648.382
@@ -363,6 +373,7 @@ outlay,Mandatory,Total Mandatory,2022,3758.68
 outlay,Mandatory,Total Mandatory,2023,4091.267
 outlay,Mandatory,Total Mandatory,2024,4051.514
 outlay,Mandatory,Total Mandatory,2025,4172.347
+outlay,Mandatory,Total Mandatory,2026,4548.379
 outlay,Net Interest,Net Interest,1992,199.344
 outlay,Net Interest,Net Interest,1993,198.713
 outlay,Net Interest,Net Interest,1994,202.932
@@ -397,6 +408,7 @@ outlay,Net Interest,Net Interest,2022,475.887
 outlay,Net Interest,Net Interest,2023,658.267
 outlay,Net Interest,Net Interest,2024,879.879
 outlay,Net Interest,Net Interest,2025,970.065
+outlay,Net Interest,Net Interest,2026,1051.763
 outlay,Total,Total,1984,851.805
 outlay,Total,Total,1985,946.344
 outlay,Total,Total,1986,990.382
@@ -439,6 +451,7 @@ outlay,Total,Total,2022,5898.685
 outlay,Total,Total,2023,6467.664
 outlay,Total,Total,2024,6741.589
 outlay,Total,Total,2025,7017.505
+outlay,Total,Total,2026,7398.085
 revenue,Corporate Income Taxes,Corporate Income Taxes,1982,49.207
 revenue,Corporate Income Taxes,Corporate Income Taxes,1983,37.022
 revenue,Corporate Income Taxes,Corporate Income Taxes,1984,56.893
@@ -483,6 +496,7 @@ revenue,Corporate Income Taxes,Corporate Income Taxes,2022,424.865
 revenue,Corporate Income Taxes,Corporate Income Taxes,2023,419.584
 revenue,Corporate Income Taxes,Corporate Income Taxes,2024,529.867
 revenue,Corporate Income Taxes,Corporate Income Taxes,2025,452.089
+revenue,Corporate Income Taxes,Corporate Income Taxes,2026,381.415
 revenue,Customs Duties,Customs Duties,1982,8.854
 revenue,Customs Duties,Customs Duties,1983,8.655
 revenue,Customs Duties,Customs Duties,1984,11.37
@@ -527,6 +541,7 @@ revenue,Customs Duties,Customs Duties,2022,99.908
 revenue,Customs Duties,Customs Duties,2023,80.338
 revenue,Customs Duties,Customs Duties,2024,77.036
 revenue,Customs Duties,Customs Duties,2025,194.866
+revenue,Customs Duties,Customs Duties,2026,173.219
 revenue,Estate and Gift Taxes,Estate and Gift Taxes,1982,7.991
 revenue,Estate and Gift Taxes,Estate and Gift Taxes,1983,6.053
 revenue,Estate and Gift Taxes,Estate and Gift Taxes,1984,6.01
@@ -571,6 +586,7 @@ revenue,Estate and Gift Taxes,Estate and Gift Taxes,2022,32.55
 revenue,Estate and Gift Taxes,Estate and Gift Taxes,2023,33.668
 revenue,Estate and Gift Taxes,Estate and Gift Taxes,2024,31.616
 revenue,Estate and Gift Taxes,Estate and Gift Taxes,2025,29.462
+revenue,Estate and Gift Taxes,Estate and Gift Taxes,2026,38.72
 revenue,Excise Taxes,Excise Taxes,1982,36.311
 revenue,Excise Taxes,Excise Taxes,1983,35.3
 revenue,Excise Taxes,Excise Taxes,1984,37.361
@@ -615,6 +631,7 @@ revenue,Excise Taxes,Excise Taxes,2022,87.728
 revenue,Excise Taxes,Excise Taxes,2023,75.802
 revenue,Excise Taxes,Excise Taxes,2024,101.426
 revenue,Excise Taxes,Excise Taxes,2025,105.937
+revenue,Excise Taxes,Excise Taxes,2026,105.995
 revenue,Individual Income Taxes,Individual Income Taxes,1982,297.744
 revenue,Individual Income Taxes,Individual Income Taxes,1983,288.938
 revenue,Individual Income Taxes,Individual Income Taxes,1984,298.415
@@ -659,6 +676,7 @@ revenue,Individual Income Taxes,Individual Income Taxes,2022,2632.146
 revenue,Individual Income Taxes,Individual Income Taxes,2023,2176.481
 revenue,Individual Income Taxes,Individual Income Taxes,2024,2426.067
 revenue,Individual Income Taxes,Individual Income Taxes,2025,2656.044
+revenue,Individual Income Taxes,Individual Income Taxes,2026,2845.527
 revenue,Miscellaneous Receipts,Miscellaneous Receipts,1982,16.161
 revenue,Miscellaneous Receipts,Miscellaneous Receipts,1983,15.6
 revenue,Miscellaneous Receipts,Miscellaneous Receipts,1984,17.013
@@ -703,6 +721,7 @@ revenue,Miscellaneous Receipts,Miscellaneous Receipts,2022,136.615
 revenue,Miscellaneous Receipts,Miscellaneous Receipts,2023,40.619
 revenue,Miscellaneous Receipts,Miscellaneous Receipts,2024,44.946
 revenue,Miscellaneous Receipts,Miscellaneous Receipts,2025,49.729
+revenue,Miscellaneous Receipts,Miscellaneous Receipts,2026,46.657
 revenue,Payroll Taxes,Payroll Taxes,1982,201.498
 revenue,Payroll Taxes,Payroll Taxes,1983,208.994
 revenue,Payroll Taxes,Payroll Taxes,1984,239.376
@@ -747,6 +766,7 @@ revenue,Payroll Taxes,Payroll Taxes,2022,1483.527
 revenue,Payroll Taxes,Payroll Taxes,2023,1614.456
 revenue,Payroll Taxes,Payroll Taxes,2024,1708.926
 revenue,Payroll Taxes,Payroll Taxes,2025,1748.294
+revenue,Payroll Taxes,Payroll Taxes,2026,1811.795
 revenue,Total,Total,1982,617.766
 revenue,Total,Total,1983,600.562
 revenue,Total,Total,1984,666.438
@@ -791,3 +811,4 @@ revenue,Total,Total,2022,4897.339
 revenue,Total,Total,2023,4440.948
 revenue,Total,Total,2024,4919.884
 revenue,Total,Total,2025,5236.421
+revenue,Total,Total,2026,5403.328

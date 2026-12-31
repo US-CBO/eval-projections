@@ -423,17 +423,17 @@ debt,Total,Total,2025-01-01,True,False,2032,8,44371.755
 debt,Total,Total,2025-01-01,True,False,2033,9,46985.029
 debt,Total,Total,2025-01-01,True,False,2034,10,49555.504
 debt,Total,Total,2025-01-01,True,False,2035,11,52055.866
-debt,Total,Total,2026-02-01,False,False,2026,1,32095.165
-debt,Total,Total,2026-02-01,False,False,2027,2,34004.52
-debt,Total,Total,2026-02-01,False,False,2028,3,36092.745
-debt,Total,Total,2026-02-01,False,False,2029,4,38102.757
-debt,Total,Total,2026-02-01,False,False,2030,5,40279.639
-debt,Total,Total,2026-02-01,False,False,2031,6,42528.336
-debt,Total,Total,2026-02-01,False,False,2032,7,44922.49
-debt,Total,Total,2026-02-01,False,False,2033,8,47644.187
-debt,Total,Total,2026-02-01,False,False,2034,9,50393.853
-debt,Total,Total,2026-02-01,False,False,2035,10,53103.223
-debt,Total,Total,2026-02-01,False,False,2036,11,56152.391
+debt,Total,Total,2026-02-01,True,False,2026,1,32095.165
+debt,Total,Total,2026-02-01,True,False,2027,2,34004.52
+debt,Total,Total,2026-02-01,True,False,2028,3,36092.745
+debt,Total,Total,2026-02-01,True,False,2029,4,38102.757
+debt,Total,Total,2026-02-01,True,False,2030,5,40279.639
+debt,Total,Total,2026-02-01,True,False,2031,6,42528.336
+debt,Total,Total,2026-02-01,True,False,2032,7,44922.49
+debt,Total,Total,2026-02-01,True,False,2033,8,47644.187
+debt,Total,Total,2026-02-01,True,False,2034,9,50393.853
+debt,Total,Total,2026-02-01,True,False,2035,10,53103.223
+debt,Total,Total,2026-02-01,True,False,2036,11,56152.391
 deficit,Total,Total,1984-02-01,True,False,1984,1,-204.6
 deficit,Total,Total,1984-02-01,True,False,1985,2,-212.0
 deficit,Total,Total,1984-02-01,True,False,1986,3,-231.2
@@ -1418,17 +1418,17 @@ deficit,Total,Total,2025-01-01,True,False,2032,8,-2362.472
 deficit,Total,Total,2025-01-01,True,False,2033,9,-2626.989
 deficit,Total,Total,2025-01-01,True,False,2034,10,-2585.557
 deficit,Total,Total,2025-01-01,True,False,2035,11,-2518.547
-deficit,Total,Total,2026-02-01,False,False,2026,1,-1859.16
-deficit,Total,Total,2026-02-01,False,False,2027,2,-1883.267
-deficit,Total,Total,2026-02-01,False,False,2028,3,-2075.275
-deficit,Total,Total,2026-02-01,False,False,2029,4,-2014.344
-deficit,Total,Total,2026-02-01,False,False,2030,5,-2193.929
-deficit,Total,Total,2026-02-01,False,False,2031,6,-2278.039
-deficit,Total,Total,2026-02-01,False,False,2032,7,-2431.437
-deficit,Total,Total,2026-02-01,False,False,2033,8,-2770.255
-deficit,Total,Total,2026-02-01,False,False,2034,9,-2807.346
-deficit,Total,Total,2026-02-01,False,False,2035,10,-2766.892
-deficit,Total,Total,2026-02-01,False,False,2036,11,-3102.467
+deficit,Total,Total,2026-02-01,True,False,2026,1,-1859.16
+deficit,Total,Total,2026-02-01,True,False,2027,2,-1883.267
+deficit,Total,Total,2026-02-01,True,False,2028,3,-2075.275
+deficit,Total,Total,2026-02-01,True,False,2029,4,-2014.344
+deficit,Total,Total,2026-02-01,True,False,2030,5,-2193.929
+deficit,Total,Total,2026-02-01,True,False,2031,6,-2278.039
+deficit,Total,Total,2026-02-01,True,False,2032,7,-2431.437
+deficit,Total,Total,2026-02-01,True,False,2033,8,-2770.255
+deficit,Total,Total,2026-02-01,True,False,2034,9,-2807.346
+deficit,Total,Total,2026-02-01,True,False,2035,10,-2766.892
+deficit,Total,Total,2026-02-01,True,False,2036,11,-3102.467
 outlay,Discretionary,Defense Discretionary,1998-01-01,False,False,1998,1,268.788
 outlay,Discretionary,Defense Discretionary,1998-01-01,False,False,1999,2,274.772
 outlay,Discretionary,Defense Discretionary,1998-01-01,False,False,2000,3,284.016
@@ -2243,17 +2243,17 @@ outlay,Discretionary,Defense Discretionary,2025-01-01,True,False,2032,8,984.506
 outlay,Discretionary,Defense Discretionary,2025-01-01,True,False,2033,9,1013.374
 outlay,Discretionary,Defense Discretionary,2025-01-01,True,False,2034,10,1029.488
 outlay,Discretionary,Defense Discretionary,2025-01-01,True,False,2035,11,1046.767
-outlay,Discretionary,Defense Discretionary,2026-02-01,False,False,2026,1,884.513
-outlay,Discretionary,Defense Discretionary,2026-02-01,False,False,2027,2,901.101
-outlay,Discretionary,Defense Discretionary,2026-02-01,False,False,2028,3,928.172
-outlay,Discretionary,Defense Discretionary,2026-02-01,False,False,2029,4,938.416
-outlay,Discretionary,Defense Discretionary,2026-02-01,False,False,2030,5,965.808
-outlay,Discretionary,Defense Discretionary,2026-02-01,False,False,2031,6,985.535
-outlay,Discretionary,Defense Discretionary,2026-02-01,False,False,2032,7,1006.461
-outlay,Discretionary,Defense Discretionary,2026-02-01,False,False,2033,8,1034.483
-outlay,Discretionary,Defense Discretionary,2026-02-01,False,False,2034,9,1050.676
-outlay,Discretionary,Defense Discretionary,2026-02-01,False,False,2035,10,1068.288
-outlay,Discretionary,Defense Discretionary,2026-02-01,False,False,2036,11,1100.0
+outlay,Discretionary,Defense Discretionary,2026-02-01,True,False,2026,1,884.513
+outlay,Discretionary,Defense Discretionary,2026-02-01,True,False,2027,2,901.101
+outlay,Discretionary,Defense Discretionary,2026-02-01,True,False,2028,3,928.172
+outlay,Discretionary,Defense Discretionary,2026-02-01,True,False,2029,4,938.416
+outlay,Discretionary,Defense Discretionary,2026-02-01,True,False,2030,5,965.808
+outlay,Discretionary,Defense Discretionary,2026-02-01,True,False,2031,6,985.535
+outlay,Discretionary,Defense Discretionary,2026-02-01,True,False,2032,7,1006.461
+outlay,Discretionary,Defense Discretionary,2026-02-01,True,False,2033,8,1034.483
+outlay,Discretionary,Defense Discretionary,2026-02-01,True,False,2034,9,1050.676
+outlay,Discretionary,Defense Discretionary,2026-02-01,True,False,2035,10,1068.288
+outlay,Discretionary,Defense Discretionary,2026-02-01,True,False,2036,11,1100.0
 outlay,Discretionary,Nondefense Discretionary,1998-01-01,False,False,1998,1,288.411
 outlay,Discretionary,Nondefense Discretionary,1998-01-01,False,False,1999,2,286.355
 outlay,Discretionary,Nondefense Discretionary,1998-01-01,False,False,2000,3,280.782
@@ -3068,17 +3068,17 @@ outlay,Discretionary,Nondefense Discretionary,2025-01-01,True,False,2032,8,1190.
 outlay,Discretionary,Nondefense Discretionary,2025-01-01,True,False,2033,9,1216.035
 outlay,Discretionary,Nondefense Discretionary,2025-01-01,True,False,2034,10,1241.84
 outlay,Discretionary,Nondefense Discretionary,2025-01-01,True,False,2035,11,1268.333
-outlay,Discretionary,Nondefense Discretionary,2026-02-01,False,False,2026,1,995.791
-outlay,Discretionary,Nondefense Discretionary,2026-02-01,False,False,2027,2,980.538
-outlay,Discretionary,Nondefense Discretionary,2026-02-01,False,False,2028,3,1000.582
-outlay,Discretionary,Nondefense Discretionary,2026-02-01,False,False,2029,4,1009.988
-outlay,Discretionary,Nondefense Discretionary,2026-02-01,False,False,2030,5,1022.825
-outlay,Discretionary,Nondefense Discretionary,2026-02-01,False,False,2031,6,1038.879
-outlay,Discretionary,Nondefense Discretionary,2026-02-01,False,False,2032,7,1056.775
-outlay,Discretionary,Nondefense Discretionary,2026-02-01,False,False,2033,8,1076.499
-outlay,Discretionary,Nondefense Discretionary,2026-02-01,False,False,2034,9,1096.334
-outlay,Discretionary,Nondefense Discretionary,2026-02-01,False,False,2035,10,1119.003
-outlay,Discretionary,Nondefense Discretionary,2026-02-01,False,False,2036,11,1144.008
+outlay,Discretionary,Nondefense Discretionary,2026-02-01,True,False,2026,1,995.791
+outlay,Discretionary,Nondefense Discretionary,2026-02-01,True,False,2027,2,980.538
+outlay,Discretionary,Nondefense Discretionary,2026-02-01,True,False,2028,3,1000.582
+outlay,Discretionary,Nondefense Discretionary,2026-02-01,True,False,2029,4,1009.988
+outlay,Discretionary,Nondefense Discretionary,2026-02-01,True,False,2030,5,1022.825
+outlay,Discretionary,Nondefense Discretionary,2026-02-01,True,False,2031,6,1038.879
+outlay,Discretionary,Nondefense Discretionary,2026-02-01,True,False,2032,7,1056.775
+outlay,Discretionary,Nondefense Discretionary,2026-02-01,True,False,2033,8,1076.499
+outlay,Discretionary,Nondefense Discretionary,2026-02-01,True,False,2034,9,1096.334
+outlay,Discretionary,Nondefense Discretionary,2026-02-01,True,False,2035,10,1119.003
+outlay,Discretionary,Nondefense Discretionary,2026-02-01,True,False,2036,11,1144.008
 outlay,Discretionary,Total Discretionary,1992-01-01,False,False,1992,1,542.029
 outlay,Discretionary,Total Discretionary,1992-01-01,False,False,1993,2,538.463
 outlay,Discretionary,Total Discretionary,1992-01-01,False,False,1994,3,531.436
@@ -4015,17 +4015,17 @@ outlay,Discretionary,Total Discretionary,2025-01-01,True,False,2032,8,2174.697
 outlay,Discretionary,Total Discretionary,2025-01-01,True,False,2033,9,2229.409
 outlay,Discretionary,Total Discretionary,2025-01-01,True,False,2034,10,2271.328
 outlay,Discretionary,Total Discretionary,2025-01-01,True,False,2035,11,2315.1
-outlay,Discretionary,Total Discretionary,2026-02-01,False,False,2026,1,1880.304
-outlay,Discretionary,Total Discretionary,2026-02-01,False,False,2027,2,1881.639
-outlay,Discretionary,Total Discretionary,2026-02-01,False,False,2028,3,1928.754
-outlay,Discretionary,Total Discretionary,2026-02-01,False,False,2029,4,1948.404
-outlay,Discretionary,Total Discretionary,2026-02-01,False,False,2030,5,1988.633
-outlay,Discretionary,Total Discretionary,2026-02-01,False,False,2031,6,2024.414
-outlay,Discretionary,Total Discretionary,2026-02-01,False,False,2032,7,2063.236
-outlay,Discretionary,Total Discretionary,2026-02-01,False,False,2033,8,2110.982
-outlay,Discretionary,Total Discretionary,2026-02-01,False,False,2034,9,2147.01
-outlay,Discretionary,Total Discretionary,2026-02-01,False,False,2035,10,2187.291
-outlay,Discretionary,Total Discretionary,2026-02-01,False,False,2036,11,2244.008
+outlay,Discretionary,Total Discretionary,2026-02-01,True,False,2026,1,1880.304
+outlay,Discretionary,Total Discretionary,2026-02-01,True,False,2027,2,1881.639
+outlay,Discretionary,Total Discretionary,2026-02-01,True,False,2028,3,1928.754
+outlay,Discretionary,Total Discretionary,2026-02-01,True,False,2029,4,1948.404
+outlay,Discretionary,Total Discretionary,2026-02-01,True,False,2030,5,1988.633
+outlay,Discretionary,Total Discretionary,2026-02-01,True,False,2031,6,2024.414
+outlay,Discretionary,Total Discretionary,2026-02-01,True,False,2032,7,2063.236
+outlay,Discretionary,Total Discretionary,2026-02-01,True,False,2033,8,2110.982
+outlay,Discretionary,Total Discretionary,2026-02-01,True,False,2034,9,2147.01
+outlay,Discretionary,Total Discretionary,2026-02-01,True,False,2035,10,2187.291
+outlay,Discretionary,Total Discretionary,2026-02-01,True,False,2036,11,2244.008
 outlay,Mandatory,Fannie Freddie,2008-03-01,True,False,2008,1,0.0
 outlay,Mandatory,Fannie Freddie,2008-03-01,True,False,2009,2,0.0
 outlay,Mandatory,Fannie Freddie,2008-03-01,True,False,2010,3,0.0
@@ -4499,17 +4499,17 @@ outlay,Mandatory,Fannie Freddie,2025-01-01,True,False,2032,8,8.11
 outlay,Mandatory,Fannie Freddie,2025-01-01,True,False,2033,9,10.31
 outlay,Mandatory,Fannie Freddie,2025-01-01,True,False,2034,10,11.693
 outlay,Mandatory,Fannie Freddie,2025-01-01,True,False,2035,11,12.831
-outlay,Mandatory,Fannie Freddie,2026-02-01,False,False,2026,1,-6.457
-outlay,Mandatory,Fannie Freddie,2026-02-01,False,False,2027,2,3.936
-outlay,Mandatory,Fannie Freddie,2026-02-01,False,False,2028,3,4.383
-outlay,Mandatory,Fannie Freddie,2026-02-01,False,False,2029,4,5.371
-outlay,Mandatory,Fannie Freddie,2026-02-01,False,False,2030,5,6.713
-outlay,Mandatory,Fannie Freddie,2026-02-01,False,False,2031,6,7.656
-outlay,Mandatory,Fannie Freddie,2026-02-01,False,False,2032,7,7.981
-outlay,Mandatory,Fannie Freddie,2026-02-01,False,False,2033,8,10.48
-outlay,Mandatory,Fannie Freddie,2026-02-01,False,False,2034,9,11.154
-outlay,Mandatory,Fannie Freddie,2026-02-01,False,False,2035,10,12.142
-outlay,Mandatory,Fannie Freddie,2026-02-01,False,False,2036,11,12.92
+outlay,Mandatory,Fannie Freddie,2026-02-01,True,False,2026,1,-6.457
+outlay,Mandatory,Fannie Freddie,2026-02-01,True,False,2027,2,3.936
+outlay,Mandatory,Fannie Freddie,2026-02-01,True,False,2028,3,4.383
+outlay,Mandatory,Fannie Freddie,2026-02-01,True,False,2029,4,5.371
+outlay,Mandatory,Fannie Freddie,2026-02-01,True,False,2030,5,6.713
+outlay,Mandatory,Fannie Freddie,2026-02-01,True,False,2031,6,7.656
+outlay,Mandatory,Fannie Freddie,2026-02-01,True,False,2032,7,7.981
+outlay,Mandatory,Fannie Freddie,2026-02-01,True,False,2033,8,10.48
+outlay,Mandatory,Fannie Freddie,2026-02-01,True,False,2034,9,11.154
+outlay,Mandatory,Fannie Freddie,2026-02-01,True,False,2035,10,12.142
+outlay,Mandatory,Fannie Freddie,2026-02-01,True,False,2036,11,12.92
 outlay,Mandatory,Medicaid,1992-01-01,False,False,1992,1,68.254
 outlay,Mandatory,Medicaid,1992-01-01,False,False,1993,2,79.621
 outlay,Mandatory,Medicaid,1992-01-01,False,False,1994,3,89.152
@@ -5446,17 +5446,17 @@ outlay,Mandatory,Medicaid,2025-01-01,True,False,2032,8,910.184
 outlay,Mandatory,Medicaid,2025-01-01,True,False,2033,9,947.565
 outlay,Mandatory,Medicaid,2025-01-01,True,False,2034,10,985.659
 outlay,Mandatory,Medicaid,2025-01-01,True,False,2035,11,1025.287
-outlay,Mandatory,Medicaid,2026-02-01,False,False,2026,1,707.865
-outlay,Mandatory,Medicaid,2026-02-01,False,False,2027,2,726.198
-outlay,Mandatory,Medicaid,2026-02-01,False,False,2028,3,746.038
-outlay,Mandatory,Medicaid,2026-02-01,False,False,2029,4,753.511
-outlay,Mandatory,Medicaid,2026-02-01,False,False,2030,5,776.778
-outlay,Mandatory,Medicaid,2026-02-01,False,False,2031,6,803.767
-outlay,Mandatory,Medicaid,2026-02-01,False,False,2032,7,833.971
-outlay,Mandatory,Medicaid,2026-02-01,False,False,2033,8,870.449
-outlay,Mandatory,Medicaid,2026-02-01,False,False,2034,9,905.377
-outlay,Mandatory,Medicaid,2026-02-01,False,False,2035,10,941.145
-outlay,Mandatory,Medicaid,2026-02-01,False,False,2036,11,980.505
+outlay,Mandatory,Medicaid,2026-02-01,True,False,2026,1,707.865
+outlay,Mandatory,Medicaid,2026-02-01,True,False,2027,2,726.198
+outlay,Mandatory,Medicaid,2026-02-01,True,False,2028,3,746.038
+outlay,Mandatory,Medicaid,2026-02-01,True,False,2029,4,753.511
+outlay,Mandatory,Medicaid,2026-02-01,True,False,2030,5,776.778
+outlay,Mandatory,Medicaid,2026-02-01,True,False,2031,6,803.767
+outlay,Mandatory,Medicaid,2026-02-01,True,False,2032,7,833.971
+outlay,Mandatory,Medicaid,2026-02-01,True,False,2033,8,870.449
+outlay,Mandatory,Medicaid,2026-02-01,True,False,2034,9,905.377
+outlay,Mandatory,Medicaid,2026-02-01,True,False,2035,10,941.145
+outlay,Mandatory,Medicaid,2026-02-01,True,False,2036,11,980.505
 outlay,Mandatory,Medicare,1992-01-01,False,False,1992,1,128.261
 outlay,Mandatory,Medicare,1992-01-01,False,False,1993,2,142.147
 outlay,Mandatory,Medicare,1992-01-01,False,False,1994,3,157.921
@@ -6393,17 +6393,17 @@ outlay,Mandatory,Medicare,2025-01-01,True,False,2032,8,1434.776
 outlay,Mandatory,Medicare,2025-01-01,True,False,2033,9,1653.024
 outlay,Mandatory,Medicare,2025-01-01,True,False,2034,10,1655.358
 outlay,Mandatory,Medicare,2025-01-01,True,False,2035,11,1634.493
-outlay,Mandatory,Medicare,2026-02-01,False,False,2026,1,1062.951
-outlay,Mandatory,Medicare,2026-02-01,False,False,2027,2,1139.919
-outlay,Mandatory,Medicare,2026-02-01,False,False,2028,3,1284.49
-outlay,Mandatory,Medicare,2026-02-01,False,False,2029,4,1203.992
-outlay,Mandatory,Medicare,2026-02-01,False,False,2030,5,1356.139
-outlay,Mandatory,Medicare,2026-02-01,False,False,2031,6,1436.782
-outlay,Mandatory,Medicare,2026-02-01,False,False,2032,7,1526.204
-outlay,Mandatory,Medicare,2026-02-01,False,False,2033,8,1755.16
-outlay,Mandatory,Medicare,2026-02-01,False,False,2034,9,1759.254
-outlay,Mandatory,Medicare,2026-02-01,False,False,2035,10,1732.821
-outlay,Mandatory,Medicare,2026-02-01,False,False,2036,11,1969.605
+outlay,Mandatory,Medicare,2026-02-01,True,False,2026,1,1062.951
+outlay,Mandatory,Medicare,2026-02-01,True,False,2027,2,1139.919
+outlay,Mandatory,Medicare,2026-02-01,True,False,2028,3,1284.49
+outlay,Mandatory,Medicare,2026-02-01,True,False,2029,4,1203.992
+outlay,Mandatory,Medicare,2026-02-01,True,False,2030,5,1356.139
+outlay,Mandatory,Medicare,2026-02-01,True,False,2031,6,1436.782
+outlay,Mandatory,Medicare,2026-02-01,True,False,2032,7,1526.204
+outlay,Mandatory,Medicare,2026-02-01,True,False,2033,8,1755.16
+outlay,Mandatory,Medicare,2026-02-01,True,False,2034,9,1759.254
+outlay,Mandatory,Medicare,2026-02-01,True,False,2035,10,1732.821
+outlay,Mandatory,Medicare,2026-02-01,True,False,2036,11,1969.605
 outlay,Mandatory,Other Mandatory,1992-01-01,False,False,1992,1,230.539
 outlay,Mandatory,Other Mandatory,1992-01-01,False,False,1993,2,231.631
 outlay,Mandatory,Other Mandatory,1992-01-01,False,False,1994,3,196.117
@@ -7340,17 +7340,17 @@ outlay,Mandatory,Other Mandatory,2025-01-01,True,False,2032,8,1146.577
 outlay,Mandatory,Other Mandatory,2025-01-01,True,False,2033,9,1197.499
 outlay,Mandatory,Other Mandatory,2025-01-01,True,False,2034,10,1177.342
 outlay,Mandatory,Other Mandatory,2025-01-01,True,False,2035,11,1168.693
-outlay,Mandatory,Other Mandatory,2026-02-01,False,False,2026,1,1099.038
-outlay,Mandatory,Other Mandatory,2026-02-01,False,False,2027,2,1144.011
-outlay,Mandatory,Other Mandatory,2026-02-01,False,False,2028,3,1094.521
-outlay,Mandatory,Other Mandatory,2026-02-01,False,False,2029,4,1125.189
-outlay,Mandatory,Other Mandatory,2026-02-01,False,False,2030,5,1152.773
-outlay,Mandatory,Other Mandatory,2026-02-01,False,False,2031,6,1144.41
-outlay,Mandatory,Other Mandatory,2026-02-01,False,False,2032,7,1168.922
-outlay,Mandatory,Other Mandatory,2026-02-01,False,False,2033,8,1232.205
-outlay,Mandatory,Other Mandatory,2026-02-01,False,False,2034,9,1241.469
-outlay,Mandatory,Other Mandatory,2026-02-01,False,False,2035,10,1226.581
-outlay,Mandatory,Other Mandatory,2026-02-01,False,False,2036,11,1318.228
+outlay,Mandatory,Other Mandatory,2026-02-01,True,False,2026,1,1099.038
+outlay,Mandatory,Other Mandatory,2026-02-01,True,False,2027,2,1144.011
+outlay,Mandatory,Other Mandatory,2026-02-01,True,False,2028,3,1094.521
+outlay,Mandatory,Other Mandatory,2026-02-01,True,False,2029,4,1125.189
+outlay,Mandatory,Other Mandatory,2026-02-01,True,False,2030,5,1152.773
+outlay,Mandatory,Other Mandatory,2026-02-01,True,False,2031,6,1144.41
+outlay,Mandatory,Other Mandatory,2026-02-01,True,False,2032,7,1168.922
+outlay,Mandatory,Other Mandatory,2026-02-01,True,False,2033,8,1232.205
+outlay,Mandatory,Other Mandatory,2026-02-01,True,False,2034,9,1241.469
+outlay,Mandatory,Other Mandatory,2026-02-01,True,False,2035,10,1226.581
+outlay,Mandatory,Other Mandatory,2026-02-01,True,False,2036,11,1318.228
 outlay,Mandatory,Social Security,1992-01-01,False,False,1992,1,284.558
 outlay,Mandatory,Social Security,1992-01-01,False,False,1993,2,300.629
 outlay,Mandatory,Social Security,1992-01-01,False,False,1994,3,317.708
@@ -8287,17 +8287,17 @@ outlay,Mandatory,Social Security,2025-01-01,True,False,2032,8,2288.683
 outlay,Mandatory,Social Security,2025-01-01,True,False,2033,9,2399.465
 outlay,Mandatory,Social Security,2025-01-01,True,False,2034,10,2510.597
 outlay,Mandatory,Social Security,2025-01-01,True,False,2035,11,2623.808
-outlay,Mandatory,Social Security,2026-02-01,False,False,2026,1,1665.942
-outlay,Mandatory,Social Security,2026-02-01,False,False,2027,2,1768.983
-outlay,Mandatory,Social Security,2026-02-01,False,False,2028,3,1875.116
-outlay,Mandatory,Social Security,2026-02-01,False,False,2029,4,1978.541
-outlay,Mandatory,Social Security,2026-02-01,False,False,2030,5,2082.769
-outlay,Mandatory,Social Security,2026-02-01,False,False,2031,6,2189.776
-outlay,Mandatory,Social Security,2026-02-01,False,False,2032,7,2298.339
-outlay,Mandatory,Social Security,2026-02-01,False,False,2033,8,2408.571
-outlay,Mandatory,Social Security,2026-02-01,False,False,2034,9,2519.408
-outlay,Mandatory,Social Security,2026-02-01,False,False,2035,10,2631.845
-outlay,Mandatory,Social Security,2026-02-01,False,False,2036,11,2746.54
+outlay,Mandatory,Social Security,2026-02-01,True,False,2026,1,1665.942
+outlay,Mandatory,Social Security,2026-02-01,True,False,2027,2,1768.983
+outlay,Mandatory,Social Security,2026-02-01,True,False,2028,3,1875.116
+outlay,Mandatory,Social Security,2026-02-01,True,False,2029,4,1978.541
+outlay,Mandatory,Social Security,2026-02-01,True,False,2030,5,2082.769
+outlay,Mandatory,Social Security,2026-02-01,True,False,2031,6,2189.776
+outlay,Mandatory,Social Security,2026-02-01,True,False,2032,7,2298.339
+outlay,Mandatory,Social Security,2026-02-01,True,False,2033,8,2408.571
+outlay,Mandatory,Social Security,2026-02-01,True,False,2034,9,2519.408
+outlay,Mandatory,Social Security,2026-02-01,True,False,2035,10,2631.845
+outlay,Mandatory,Social Security,2026-02-01,True,False,2036,11,2746.54
 outlay,Mandatory,Total Mandatory,1992-01-01,False,False,1992,1,711.612
 outlay,Mandatory,Total Mandatory,1992-01-01,False,False,1993,2,754.028
 outlay,Mandatory,Total Mandatory,1992-01-01,False,False,1994,3,760.898
@@ -9234,17 +9234,17 @@ outlay,Mandatory,Total Mandatory,2025-01-01,True,False,2032,8,5780.22
 outlay,Mandatory,Total Mandatory,2025-01-01,True,False,2033,9,6197.553
 outlay,Mandatory,Total Mandatory,2025-01-01,True,False,2034,10,6328.956
 outlay,Mandatory,Total Mandatory,2025-01-01,True,False,2035,11,6452.281
-outlay,Mandatory,Total Mandatory,2026-02-01,False,False,2026,1,4535.796
-outlay,Mandatory,Total Mandatory,2026-02-01,False,False,2027,2,4779.111
-outlay,Mandatory,Total Mandatory,2026-02-01,False,False,2028,3,5000.165
-outlay,Mandatory,Total Mandatory,2026-02-01,False,False,2029,4,5061.233
-outlay,Mandatory,Total Mandatory,2026-02-01,False,False,2030,5,5368.459
-outlay,Mandatory,Total Mandatory,2026-02-01,False,False,2031,6,5574.735
-outlay,Mandatory,Total Mandatory,2026-02-01,False,False,2032,7,5827.436
-outlay,Mandatory,Total Mandatory,2026-02-01,False,False,2033,8,6266.385
-outlay,Mandatory,Total Mandatory,2026-02-01,False,False,2034,9,6425.508
-outlay,Mandatory,Total Mandatory,2026-02-01,False,False,2035,10,6532.392
-outlay,Mandatory,Total Mandatory,2026-02-01,False,False,2036,11,7014.878
+outlay,Mandatory,Total Mandatory,2026-02-01,True,False,2026,1,4535.796
+outlay,Mandatory,Total Mandatory,2026-02-01,True,False,2027,2,4779.111
+outlay,Mandatory,Total Mandatory,2026-02-01,True,False,2028,3,5000.165
+outlay,Mandatory,Total Mandatory,2026-02-01,True,False,2029,4,5061.233
+outlay,Mandatory,Total Mandatory,2026-02-01,True,False,2030,5,5368.459
+outlay,Mandatory,Total Mandatory,2026-02-01,True,False,2031,6,5574.735
+outlay,Mandatory,Total Mandatory,2026-02-01,True,False,2032,7,5827.436
+outlay,Mandatory,Total Mandatory,2026-02-01,True,False,2033,8,6266.385
+outlay,Mandatory,Total Mandatory,2026-02-01,True,False,2034,9,6425.508
+outlay,Mandatory,Total Mandatory,2026-02-01,True,False,2035,10,6532.392
+outlay,Mandatory,Total Mandatory,2026-02-01,True,False,2036,11,7014.878
 outlay,Net Interest,Net Interest,1992-01-01,False,False,1992,1,200.645
 outlay,Net Interest,Net Interest,1992-01-01,False,False,1993,2,212.718
 outlay,Net Interest,Net Interest,1992-01-01,False,False,1994,3,230.766
@@ -10181,17 +10181,17 @@ outlay,Net Interest,Net Interest,2025-01-01,True,False,2032,8,1513.903
 outlay,Net Interest,Net Interest,2025-01-01,True,False,2033,9,1604.542
 outlay,Net Interest,Net Interest,2025-01-01,True,False,2034,10,1693.559
 outlay,Net Interest,Net Interest,2025-01-01,True,False,2035,11,1782.585
-outlay,Net Interest,Net Interest,2026-02-01,False,False,2026,1,1038.976
-outlay,Net Interest,Net Interest,2026-02-01,False,False,2027,2,1107.715
-outlay,Net Interest,Net Interest,2026-02-01,False,False,2028,3,1217.824
-outlay,Net Interest,Net Interest,2026-02-01,False,False,2029,4,1324.496
-outlay,Net Interest,Net Interest,2026-02-01,False,False,2030,5,1431.836
-outlay,Net Interest,Net Interest,2026-02-01,False,False,2031,6,1548.383
-outlay,Net Interest,Net Interest,2026-02-01,False,False,2032,7,1670.447
-outlay,Net Interest,Net Interest,2026-02-01,False,False,2033,8,1784.364
-outlay,Net Interest,Net Interest,2026-02-01,False,False,2034,9,1903.751
-outlay,Net Interest,Net Interest,2026-02-01,False,False,2035,10,2019.072
-outlay,Net Interest,Net Interest,2026-02-01,False,False,2036,11,2144.336
+outlay,Net Interest,Net Interest,2026-02-01,True,False,2026,1,1038.976
+outlay,Net Interest,Net Interest,2026-02-01,True,False,2027,2,1107.715
+outlay,Net Interest,Net Interest,2026-02-01,True,False,2028,3,1217.824
+outlay,Net Interest,Net Interest,2026-02-01,True,False,2029,4,1324.496
+outlay,Net Interest,Net Interest,2026-02-01,True,False,2030,5,1431.836
+outlay,Net Interest,Net Interest,2026-02-01,True,False,2031,6,1548.383
+outlay,Net Interest,Net Interest,2026-02-01,True,False,2032,7,1670.447
+outlay,Net Interest,Net Interest,2026-02-01,True,False,2033,8,1784.364
+outlay,Net Interest,Net Interest,2026-02-01,True,False,2034,9,1903.751
+outlay,Net Interest,Net Interest,2026-02-01,True,False,2035,10,2019.072
+outlay,Net Interest,Net Interest,2026-02-01,True,False,2036,11,2144.336
 outlay,Total,Total,1984-02-01,True,False,1984,1,867.6
 outlay,Total,Total,1984-02-01,True,False,1985,2,944.9
 outlay,Total,Total,1984-02-01,True,False,1986,3,1026.0
@@ -11176,17 +11176,17 @@ outlay,Total,Total,2025-01-01,True,False,2032,8,9468.82
 outlay,Total,Total,2025-01-01,True,False,2033,9,10031.504
 outlay,Total,Total,2025-01-01,True,False,2034,10,10293.843
 outlay,Total,Total,2025-01-01,True,False,2035,11,10549.966
-outlay,Total,Total,2026-02-01,False,False,2026,1,7455.076
-outlay,Total,Total,2026-02-01,False,False,2027,2,7768.465
-outlay,Total,Total,2026-02-01,False,False,2028,3,8146.743
-outlay,Total,Total,2026-02-01,False,False,2029,4,8334.133
-outlay,Total,Total,2026-02-01,False,False,2030,5,8788.928
-outlay,Total,Total,2026-02-01,False,False,2031,6,9147.532
-outlay,Total,Total,2026-02-01,False,False,2032,7,9561.119
-outlay,Total,Total,2026-02-01,False,False,2033,8,10161.731
-outlay,Total,Total,2026-02-01,False,False,2034,9,10476.269
-outlay,Total,Total,2026-02-01,False,False,2035,10,10738.755
-outlay,Total,Total,2026-02-01,False,False,2036,11,11403.222
+outlay,Total,Total,2026-02-01,True,False,2026,1,7455.076
+outlay,Total,Total,2026-02-01,True,False,2027,2,7768.465
+outlay,Total,Total,2026-02-01,True,False,2028,3,8146.743
+outlay,Total,Total,2026-02-01,True,False,2029,4,8334.133
+outlay,Total,Total,2026-02-01,True,False,2030,5,8788.928
+outlay,Total,Total,2026-02-01,True,False,2031,6,9147.532
+outlay,Total,Total,2026-02-01,True,False,2032,7,9561.119
+outlay,Total,Total,2026-02-01,True,False,2033,8,10161.731
+outlay,Total,Total,2026-02-01,True,False,2034,9,10476.269
+outlay,Total,Total,2026-02-01,True,False,2035,10,10738.755
+outlay,Total,Total,2026-02-01,True,False,2036,11,11403.222
 revenue,Corporate Income Taxes,Corporate Income Taxes,1982-02-01,False,True,1982,1,50.0
 revenue,Corporate Income Taxes,Corporate Income Taxes,1982-02-01,False,True,1983,2,51.0
 revenue,Corporate Income Taxes,Corporate Income Taxes,1982-02-01,False,True,1984,3,62.0
@@ -12318,17 +12318,17 @@ revenue,Corporate Income Taxes,Corporate Income Taxes,2025-01-01,True,True,2032,
 revenue,Corporate Income Taxes,Corporate Income Taxes,2025-01-01,True,True,2033,9,493.134
 revenue,Corporate Income Taxes,Corporate Income Taxes,2025-01-01,True,True,2034,10,503.378
 revenue,Corporate Income Taxes,Corporate Income Taxes,2025-01-01,True,True,2035,11,517.115
-revenue,Corporate Income Taxes,Corporate Income Taxes,2026-02-01,False,True,2026,1,403.979
-revenue,Corporate Income Taxes,Corporate Income Taxes,2026-02-01,False,True,2027,2,419.298
-revenue,Corporate Income Taxes,Corporate Income Taxes,2026-02-01,False,True,2028,3,432.534
-revenue,Corporate Income Taxes,Corporate Income Taxes,2026-02-01,False,True,2029,4,451.539
-revenue,Corporate Income Taxes,Corporate Income Taxes,2026-02-01,False,True,2030,5,477.34
-revenue,Corporate Income Taxes,Corporate Income Taxes,2026-02-01,False,True,2031,6,493.465
-revenue,Corporate Income Taxes,Corporate Income Taxes,2026-02-01,False,True,2032,7,509.962
-revenue,Corporate Income Taxes,Corporate Income Taxes,2026-02-01,False,True,2033,8,525.923
-revenue,Corporate Income Taxes,Corporate Income Taxes,2026-02-01,False,True,2034,9,539.067
-revenue,Corporate Income Taxes,Corporate Income Taxes,2026-02-01,False,True,2035,10,551.906
-revenue,Corporate Income Taxes,Corporate Income Taxes,2026-02-01,False,True,2036,11,575.645
+revenue,Corporate Income Taxes,Corporate Income Taxes,2026-02-01,True,True,2026,1,403.979
+revenue,Corporate Income Taxes,Corporate Income Taxes,2026-02-01,True,True,2027,2,419.298
+revenue,Corporate Income Taxes,Corporate Income Taxes,2026-02-01,True,True,2028,3,432.534
+revenue,Corporate Income Taxes,Corporate Income Taxes,2026-02-01,True,True,2029,4,451.539
+revenue,Corporate Income Taxes,Corporate Income Taxes,2026-02-01,True,True,2030,5,477.34
+revenue,Corporate Income Taxes,Corporate Income Taxes,2026-02-01,True,True,2031,6,493.465
+revenue,Corporate Income Taxes,Corporate Income Taxes,2026-02-01,True,True,2032,7,509.962
+revenue,Corporate Income Taxes,Corporate Income Taxes,2026-02-01,True,True,2033,8,525.923
+revenue,Corporate Income Taxes,Corporate Income Taxes,2026-02-01,True,True,2034,9,539.067
+revenue,Corporate Income Taxes,Corporate Income Taxes,2026-02-01,True,True,2035,10,551.906
+revenue,Corporate Income Taxes,Corporate Income Taxes,2026-02-01,True,True,2036,11,575.645
 revenue,Customs Duties,Customs Duties,1982-02-01,False,True,1982,1,8.8
 revenue,Customs Duties,Customs Duties,1982-02-01,False,True,1983,2,9.1
 revenue,Customs Duties,Customs Duties,1982-02-01,False,True,1984,3,9.4
@@ -13460,17 +13460,17 @@ revenue,Customs Duties,Customs Duties,2025-01-01,True,True,2032,8,97.294
 revenue,Customs Duties,Customs Duties,2025-01-01,True,True,2033,9,99.806
 revenue,Customs Duties,Customs Duties,2025-01-01,True,True,2034,10,102.332
 revenue,Customs Duties,Customs Duties,2025-01-01,True,True,2035,11,104.805
-revenue,Customs Duties,Customs Duties,2026-02-01,False,True,2026,1,418.388
-revenue,Customs Duties,Customs Duties,2026-02-01,False,True,2027,2,421.103
-revenue,Customs Duties,Customs Duties,2026-02-01,False,True,2028,3,423.59
-revenue,Customs Duties,Customs Duties,2026-02-01,False,True,2029,4,417.458
-revenue,Customs Duties,Customs Duties,2026-02-01,False,True,2030,5,412.427
-revenue,Customs Duties,Customs Duties,2026-02-01,False,True,2031,6,405.242
-revenue,Customs Duties,Customs Duties,2026-02-01,False,True,2032,7,389.307
-revenue,Customs Duties,Customs Duties,2026-02-01,False,True,2033,8,382.307
-revenue,Customs Duties,Customs Duties,2026-02-01,False,True,2034,9,381.592
-revenue,Customs Duties,Customs Duties,2026-02-01,False,True,2035,10,390.098
-revenue,Customs Duties,Customs Duties,2026-02-01,False,True,2036,11,402.356
+revenue,Customs Duties,Customs Duties,2026-02-01,True,True,2026,1,418.388
+revenue,Customs Duties,Customs Duties,2026-02-01,True,True,2027,2,421.103
+revenue,Customs Duties,Customs Duties,2026-02-01,True,True,2028,3,423.59
+revenue,Customs Duties,Customs Duties,2026-02-01,True,True,2029,4,417.458
+revenue,Customs Duties,Customs Duties,2026-02-01,True,True,2030,5,412.427
+revenue,Customs Duties,Customs Duties,2026-02-01,True,True,2031,6,405.242
+revenue,Customs Duties,Customs Duties,2026-02-01,True,True,2032,7,389.307
+revenue,Customs Duties,Customs Duties,2026-02-01,True,True,2033,8,382.307
+revenue,Customs Duties,Customs Duties,2026-02-01,True,True,2034,9,381.592
+revenue,Customs Duties,Customs Duties,2026-02-01,True,True,2035,10,390.098
+revenue,Customs Duties,Customs Duties,2026-02-01,True,True,2036,11,402.356
 revenue,Estate and Gift Taxes,Estate and Gift Taxes,1982-02-01,False,True,1982,1,6.8
 revenue,Estate and Gift Taxes,Estate and Gift Taxes,1982-02-01,False,True,1983,2,6.4
 revenue,Estate and Gift Taxes,Estate and Gift Taxes,1982-02-01,False,True,1984,3,5.9
@@ -14602,17 +14602,17 @@ revenue,Estate and Gift Taxes,Estate and Gift Taxes,2025-01-01,True,True,2032,8,
 revenue,Estate and Gift Taxes,Estate and Gift Taxes,2025-01-01,True,True,2033,9,70.93
 revenue,Estate and Gift Taxes,Estate and Gift Taxes,2025-01-01,True,True,2034,10,75.564
 revenue,Estate and Gift Taxes,Estate and Gift Taxes,2025-01-01,True,True,2035,11,81.318
-revenue,Estate and Gift Taxes,Estate and Gift Taxes,2026-02-01,False,True,2026,1,36.405
-revenue,Estate and Gift Taxes,Estate and Gift Taxes,2026-02-01,False,True,2027,2,35.207
-revenue,Estate and Gift Taxes,Estate and Gift Taxes,2026-02-01,False,True,2028,3,35.861
-revenue,Estate and Gift Taxes,Estate and Gift Taxes,2026-02-01,False,True,2029,4,35.609
-revenue,Estate and Gift Taxes,Estate and Gift Taxes,2026-02-01,False,True,2030,5,36.166
-revenue,Estate and Gift Taxes,Estate and Gift Taxes,2026-02-01,False,True,2031,6,37.441
-revenue,Estate and Gift Taxes,Estate and Gift Taxes,2026-02-01,False,True,2032,7,39.228
-revenue,Estate and Gift Taxes,Estate and Gift Taxes,2026-02-01,False,True,2033,8,41.391
-revenue,Estate and Gift Taxes,Estate and Gift Taxes,2026-02-01,False,True,2034,9,43.989
-revenue,Estate and Gift Taxes,Estate and Gift Taxes,2026-02-01,False,True,2035,10,47.152
-revenue,Estate and Gift Taxes,Estate and Gift Taxes,2026-02-01,False,True,2036,11,50.675
+revenue,Estate and Gift Taxes,Estate and Gift Taxes,2026-02-01,True,True,2026,1,36.405
+revenue,Estate and Gift Taxes,Estate and Gift Taxes,2026-02-01,True,True,2027,2,35.207
+revenue,Estate and Gift Taxes,Estate and Gift Taxes,2026-02-01,True,True,2028,3,35.861
+revenue,Estate and Gift Taxes,Estate and Gift Taxes,2026-02-01,True,True,2029,4,35.609
+revenue,Estate and Gift Taxes,Estate and Gift Taxes,2026-02-01,True,True,2030,5,36.166
+revenue,Estate and Gift Taxes,Estate and Gift Taxes,2026-02-01,True,True,2031,6,37.441
+revenue,Estate and Gift Taxes,Estate and Gift Taxes,2026-02-01,True,True,2032,7,39.228
+revenue,Estate and Gift Taxes,Estate and Gift Taxes,2026-02-01,True,True,2033,8,41.391
+revenue,Estate and Gift Taxes,Estate and Gift Taxes,2026-02-01,True,True,2034,9,43.989
+revenue,Estate and Gift Taxes,Estate and Gift Taxes,2026-02-01,True,True,2035,10,47.152
+revenue,Estate and Gift Taxes,Estate and Gift Taxes,2026-02-01,True,True,2036,11,50.675
 revenue,Excise Taxes,Excise Taxes,1982-02-01,False,True,1982,1,41.0
 revenue,Excise Taxes,Excise Taxes,1982-02-01,False,True,1983,2,40.0
 revenue,Excise Taxes,Excise Taxes,1982-02-01,False,True,1984,3,40.0
@@ -15744,17 +15744,17 @@ revenue,Excise Taxes,Excise Taxes,2025-01-01,True,True,2032,8,95.295
 revenue,Excise Taxes,Excise Taxes,2025-01-01,True,True,2033,9,95.779
 revenue,Excise Taxes,Excise Taxes,2025-01-01,True,True,2034,10,95.177
 revenue,Excise Taxes,Excise Taxes,2025-01-01,True,True,2035,11,97.59
-revenue,Excise Taxes,Excise Taxes,2026-02-01,False,True,2026,1,108.344
-revenue,Excise Taxes,Excise Taxes,2026-02-01,False,True,2027,2,108.196
-revenue,Excise Taxes,Excise Taxes,2026-02-01,False,True,2028,3,106.722
-revenue,Excise Taxes,Excise Taxes,2026-02-01,False,True,2029,4,108.028
-revenue,Excise Taxes,Excise Taxes,2026-02-01,False,True,2030,5,110.013
-revenue,Excise Taxes,Excise Taxes,2026-02-01,False,True,2031,6,109.556
-revenue,Excise Taxes,Excise Taxes,2026-02-01,False,True,2032,7,110.831
-revenue,Excise Taxes,Excise Taxes,2026-02-01,False,True,2033,8,112.45
-revenue,Excise Taxes,Excise Taxes,2026-02-01,False,True,2034,9,112.929
-revenue,Excise Taxes,Excise Taxes,2026-02-01,False,True,2035,10,116.393
-revenue,Excise Taxes,Excise Taxes,2026-02-01,False,True,2036,11,118.642
+revenue,Excise Taxes,Excise Taxes,2026-02-01,True,True,2026,1,108.344
+revenue,Excise Taxes,Excise Taxes,2026-02-01,True,True,2027,2,108.196
+revenue,Excise Taxes,Excise Taxes,2026-02-01,True,True,2028,3,106.722
+revenue,Excise Taxes,Excise Taxes,2026-02-01,True,True,2029,4,108.028
+revenue,Excise Taxes,Excise Taxes,2026-02-01,True,True,2030,5,110.013
+revenue,Excise Taxes,Excise Taxes,2026-02-01,True,True,2031,6,109.556
+revenue,Excise Taxes,Excise Taxes,2026-02-01,True,True,2032,7,110.831
+revenue,Excise Taxes,Excise Taxes,2026-02-01,True,True,2033,8,112.45
+revenue,Excise Taxes,Excise Taxes,2026-02-01,True,True,2034,9,112.929
+revenue,Excise Taxes,Excise Taxes,2026-02-01,True,True,2035,10,116.393
+revenue,Excise Taxes,Excise Taxes,2026-02-01,True,True,2036,11,118.642
 revenue,Individual Income Taxes,Individual Income Taxes,1982-02-01,False,True,1982,1,300.0
 revenue,Individual Income Taxes,Individual Income Taxes,1982-02-01,False,True,1983,2,303.0
 revenue,Individual Income Taxes,Individual Income Taxes,1982-02-01,False,True,1984,3,316.0
@@ -16886,17 +16886,17 @@ revenue,Individual Income Taxes,Individual Income Taxes,2025-01-01,True,True,203
 revenue,Individual Income Taxes,Individual Income Taxes,2025-01-01,True,True,2033,9,4036.699
 revenue,Individual Income Taxes,Individual Income Taxes,2025-01-01,True,True,2034,10,4220.347
 revenue,Individual Income Taxes,Individual Income Taxes,2025-01-01,True,True,2035,11,4412.832
-revenue,Individual Income Taxes,Individual Income Taxes,2026-02-01,False,True,2026,1,2751.291
-revenue,Individual Income Taxes,Individual Income Taxes,2026-02-01,False,True,2027,2,2947.025
-revenue,Individual Income Taxes,Individual Income Taxes,2026-02-01,False,True,2028,3,3044.174
-revenue,Individual Income Taxes,Individual Income Taxes,2026-02-01,False,True,2029,4,3193.323
-revenue,Individual Income Taxes,Individual Income Taxes,2026-02-01,False,True,2030,5,3338.979
-revenue,Individual Income Taxes,Individual Income Taxes,2026-02-01,False,True,2031,6,3461.053
-revenue,Individual Income Taxes,Individual Income Taxes,2026-02-01,False,True,2032,7,3594.393
-revenue,Individual Income Taxes,Individual Income Taxes,2026-02-01,False,True,2033,8,3743.854
-revenue,Individual Income Taxes,Individual Income Taxes,2026-02-01,False,True,2034,9,3902.609
-revenue,Individual Income Taxes,Individual Income Taxes,2026-02-01,False,True,2035,10,4071.909
-revenue,Individual Income Taxes,Individual Income Taxes,2026-02-01,False,True,2036,11,4248.998
+revenue,Individual Income Taxes,Individual Income Taxes,2026-02-01,True,True,2026,1,2751.291
+revenue,Individual Income Taxes,Individual Income Taxes,2026-02-01,True,True,2027,2,2947.025
+revenue,Individual Income Taxes,Individual Income Taxes,2026-02-01,True,True,2028,3,3044.174
+revenue,Individual Income Taxes,Individual Income Taxes,2026-02-01,True,True,2029,4,3193.323
+revenue,Individual Income Taxes,Individual Income Taxes,2026-02-01,True,True,2030,5,3338.979
+revenue,Individual Income Taxes,Individual Income Taxes,2026-02-01,True,True,2031,6,3461.053
+revenue,Individual Income Taxes,Individual Income Taxes,2026-02-01,True,True,2032,7,3594.393
+revenue,Individual Income Taxes,Individual Income Taxes,2026-02-01,True,True,2033,8,3743.854
+revenue,Individual Income Taxes,Individual Income Taxes,2026-02-01,True,True,2034,9,3902.609
+revenue,Individual Income Taxes,Individual Income Taxes,2026-02-01,True,True,2035,10,4071.909
+revenue,Individual Income Taxes,Individual Income Taxes,2026-02-01,True,True,2036,11,4248.998
 revenue,Miscellaneous Receipts,Miscellaneous Receipts,1982-02-01,False,True,1982,1,15.0
 revenue,Miscellaneous Receipts,Miscellaneous Receipts,1982-02-01,False,True,1983,2,16.0
 revenue,Miscellaneous Receipts,Miscellaneous Receipts,1982-02-01,False,True,1984,3,18.0
@@ -18028,17 +18028,17 @@ revenue,Miscellaneous Receipts,Miscellaneous Receipts,2025-01-01,True,True,2032,
 revenue,Miscellaneous Receipts,Miscellaneous Receipts,2025-01-01,True,True,2033,9,189.637
 revenue,Miscellaneous Receipts,Miscellaneous Receipts,2025-01-01,True,True,2034,10,201.177
 revenue,Miscellaneous Receipts,Miscellaneous Receipts,2025-01-01,True,True,2035,11,212.577
-revenue,Miscellaneous Receipts,Miscellaneous Receipts,2026-02-01,False,True,2026,1,51.936
-revenue,Miscellaneous Receipts,Miscellaneous Receipts,2026-02-01,False,True,2027,2,57.705
-revenue,Miscellaneous Receipts,Miscellaneous Receipts,2026-02-01,False,True,2028,3,58.426
-revenue,Miscellaneous Receipts,Miscellaneous Receipts,2026-02-01,False,True,2029,4,65.366
-revenue,Miscellaneous Receipts,Miscellaneous Receipts,2026-02-01,False,True,2030,5,88.517
-revenue,Miscellaneous Receipts,Miscellaneous Receipts,2026-02-01,False,True,2031,6,146.431
-revenue,Miscellaneous Receipts,Miscellaneous Receipts,2026-02-01,False,True,2032,7,184.405
-revenue,Miscellaneous Receipts,Miscellaneous Receipts,2026-02-01,False,True,2033,8,196.989
-revenue,Miscellaneous Receipts,Miscellaneous Receipts,2026-02-01,False,True,2034,9,211.065
-revenue,Miscellaneous Receipts,Miscellaneous Receipts,2026-02-01,False,True,2035,10,224.396
-revenue,Miscellaneous Receipts,Miscellaneous Receipts,2026-02-01,False,True,2036,11,238.373
+revenue,Miscellaneous Receipts,Miscellaneous Receipts,2026-02-01,True,True,2026,1,51.936
+revenue,Miscellaneous Receipts,Miscellaneous Receipts,2026-02-01,True,True,2027,2,57.705
+revenue,Miscellaneous Receipts,Miscellaneous Receipts,2026-02-01,True,True,2028,3,58.426
+revenue,Miscellaneous Receipts,Miscellaneous Receipts,2026-02-01,True,True,2029,4,65.366
+revenue,Miscellaneous Receipts,Miscellaneous Receipts,2026-02-01,True,True,2030,5,88.517
+revenue,Miscellaneous Receipts,Miscellaneous Receipts,2026-02-01,True,True,2031,6,146.431
+revenue,Miscellaneous Receipts,Miscellaneous Receipts,2026-02-01,True,True,2032,7,184.405
+revenue,Miscellaneous Receipts,Miscellaneous Receipts,2026-02-01,True,True,2033,8,196.989
+revenue,Miscellaneous Receipts,Miscellaneous Receipts,2026-02-01,True,True,2034,9,211.065
+revenue,Miscellaneous Receipts,Miscellaneous Receipts,2026-02-01,True,True,2035,10,224.396
+revenue,Miscellaneous Receipts,Miscellaneous Receipts,2026-02-01,True,True,2036,11,238.373
 revenue,Payroll Taxes,Payroll Taxes,1982-02-01,False,True,1982,1,209.0
 revenue,Payroll Taxes,Payroll Taxes,1982-02-01,False,True,1983,2,227.0
 revenue,Payroll Taxes,Payroll Taxes,1982-02-01,False,True,1984,3,250.0
@@ -19170,17 +19170,17 @@ revenue,Payroll Taxes,Payroll Taxes,2025-01-01,True,True,2032,8,2329.39
 revenue,Payroll Taxes,Payroll Taxes,2025-01-01,True,True,2033,9,2418.53
 revenue,Payroll Taxes,Payroll Taxes,2025-01-01,True,True,2034,10,2510.311
 revenue,Payroll Taxes,Payroll Taxes,2025-01-01,True,True,2035,11,2605.182
-revenue,Payroll Taxes,Payroll Taxes,2026-02-01,False,True,2026,1,1825.573
-revenue,Payroll Taxes,Payroll Taxes,2026-02-01,False,True,2027,2,1896.664
-revenue,Payroll Taxes,Payroll Taxes,2026-02-01,False,True,2028,3,1970.161
-revenue,Payroll Taxes,Payroll Taxes,2026-02-01,False,True,2029,4,2048.466
-revenue,Payroll Taxes,Payroll Taxes,2026-02-01,False,True,2030,5,2131.557
-revenue,Payroll Taxes,Payroll Taxes,2026-02-01,False,True,2031,6,2216.305
-revenue,Payroll Taxes,Payroll Taxes,2026-02-01,False,True,2032,7,2301.556
-revenue,Payroll Taxes,Payroll Taxes,2026-02-01,False,True,2033,8,2388.562
-revenue,Payroll Taxes,Payroll Taxes,2026-02-01,False,True,2034,9,2477.672
-revenue,Payroll Taxes,Payroll Taxes,2026-02-01,False,True,2035,10,2570.009
-revenue,Payroll Taxes,Payroll Taxes,2026-02-01,False,True,2036,11,2666.066
+revenue,Payroll Taxes,Payroll Taxes,2026-02-01,True,True,2026,1,1825.573
+revenue,Payroll Taxes,Payroll Taxes,2026-02-01,True,True,2027,2,1896.664
+revenue,Payroll Taxes,Payroll Taxes,2026-02-01,True,True,2028,3,1970.161
+revenue,Payroll Taxes,Payroll Taxes,2026-02-01,True,True,2029,4,2048.466
+revenue,Payroll Taxes,Payroll Taxes,2026-02-01,True,True,2030,5,2131.557
+revenue,Payroll Taxes,Payroll Taxes,2026-02-01,True,True,2031,6,2216.305
+revenue,Payroll Taxes,Payroll Taxes,2026-02-01,True,True,2032,7,2301.556
+revenue,Payroll Taxes,Payroll Taxes,2026-02-01,True,True,2033,8,2388.562
+revenue,Payroll Taxes,Payroll Taxes,2026-02-01,True,True,2034,9,2477.672
+revenue,Payroll Taxes,Payroll Taxes,2026-02-01,True,True,2035,10,2570.009
+revenue,Payroll Taxes,Payroll Taxes,2026-02-01,True,True,2036,11,2666.066
 revenue,Total,Total,1982-02-01,False,True,1982,1,631.0
 revenue,Total,Total,1982-02-01,False,True,1983,2,652.0
 revenue,Total,Total,1982-02-01,False,True,1984,3,701.0
@@ -20330,14 +20330,14 @@ revenue,Total,Total,2025-01-01,True,True,2032,8,7106.348
 revenue,Total,Total,2025-01-01,True,True,2033,9,7404.515
 revenue,Total,Total,2025-01-01,True,True,2034,10,7708.286
 revenue,Total,Total,2025-01-01,True,True,2035,11,8031.419
-revenue,Total,Total,2026-02-01,False,True,2026,1,5595.916
-revenue,Total,Total,2026-02-01,False,True,2027,2,5885.198
-revenue,Total,Total,2026-02-01,False,True,2028,3,6071.468
-revenue,Total,Total,2026-02-01,False,True,2029,4,6319.789
-revenue,Total,Total,2026-02-01,False,True,2030,5,6594.999
-revenue,Total,Total,2026-02-01,False,True,2031,6,6869.493
-revenue,Total,Total,2026-02-01,False,True,2032,7,7129.682
-revenue,Total,Total,2026-02-01,False,True,2033,8,7391.476
-revenue,Total,Total,2026-02-01,False,True,2034,9,7668.923
-revenue,Total,Total,2026-02-01,False,True,2035,10,7971.863
-revenue,Total,Total,2026-02-01,False,True,2036,11,8300.755
+revenue,Total,Total,2026-02-01,True,True,2026,1,5595.916
+revenue,Total,Total,2026-02-01,True,True,2027,2,5885.198
+revenue,Total,Total,2026-02-01,True,True,2028,3,6071.468
+revenue,Total,Total,2026-02-01,True,True,2029,4,6319.789
+revenue,Total,Total,2026-02-01,True,True,2030,5,6594.999
+revenue,Total,Total,2026-02-01,True,True,2031,6,6869.493
+revenue,Total,Total,2026-02-01,True,True,2032,7,7129.682
+revenue,Total,Total,2026-02-01,True,True,2033,8,7391.476
+revenue,Total,Total,2026-02-01,True,True,2034,9,7668.923
+revenue,Total,Total,2026-02-01,True,True,2035,10,7971.863
+revenue,Total,Total,2026-02-01,True,True,2036,11,8300.755
